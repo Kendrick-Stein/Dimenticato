@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "articleId": "2026-11-29-en-where-a-new-forest-may-grow",
+  "lang": "en",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "main-idea",
+      "prompt": "What is the main difference between the two parts of the plan in the text?",
+      "promptZh": "文中介绍的两部分计划主要有什么区别？",
+      "options": [
+        "One sets out plans for an existing forest; the other changes its name.",
+        "One concerns the area of a new national forest; the other aims to create woods for public visits.",
+        "One opens an existing forest to visitors; the other builds a road between two towns.",
+        "One moves a forest across a river; the other sets dates for people to visit it."
+      ],
+      "answerIndex": 1,
+      "evidence": [
+        "s2",
+        "s3",
+        "s8",
+        "s9"
+      ],
+      "explanationZh": "前一部分介绍拟议国家森林及其范围，后一部分另有让公众能探访新林地的目标。"
+    },
+    {
+      "id": "q2",
+      "kind": "detail",
+      "prompt": "Where is land included in the area for the national forest as shown now?",
+      "promptZh": "目前地图上拟纳入国家森林的土地在哪里？",
+      "options": [
+        "Along the River Thames.",
+        "Along the River Trent.",
+        "Along the River Great Ouse.",
+        "Along the River Severn."
+      ],
+      "answerIndex": 2,
+      "evidence": [
+        "s4",
+        "s5"
+      ],
+      "explanationZh": "文中说当前拟议范围还包括大乌斯河沿岸的土地。"
+    },
+    {
+      "id": "q3",
+      "kind": "inference",
+      "prompt": "Someone reads about March 2027 and March 2030. What should they expect first?",
+      "promptZh": "有人读到 2027 年 3 月和 2030 年 3 月，应当预期哪件事先发生？",
+      "options": [
+        "More details about the national forest’s name and area.",
+        "A report on how many people have visited the new woods.",
+        "A decision about who will look after the new woods.",
+        "A new date for talks about the national forest."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s7",
+        "s9"
+      ],
+      "explanationZh": "2027 年 3 月预计先公布名称和范围；到 2030 年 3 月的新公共林地是另一项较晚目标。"
+    }
+  ]
+}

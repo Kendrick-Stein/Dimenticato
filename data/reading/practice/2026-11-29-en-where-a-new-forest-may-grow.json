@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-11-29-en-where-a-new-forest-may-grow",
+  "lang": "en",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s1",
+      "start": 36,
+      "answer": "announced",
+      "options": [
+        "announce",
+        "announcing",
+        "announcement",
+        "announced"
+      ],
+      "explanation": "句首明确是 2026 年 11 月 26 日，句子缺谓语；用 announce 的一般过去式 announced。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s3",
+      "start": 19,
+      "answer": "shown",
+      "options": [
+        "shows",
+        "showing",
+        "shown",
+        "show"
+      ],
+      "explanation": "has 后接过去分词 shown，表示政府已展示了拟议范围。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s4",
+      "start": 20,
+      "answer": "includes",
+      "options": [
+        "including",
+        "includes",
+        "include",
+        "inclusion"
+      ],
+      "explanation": "主语 The area 是第三人称单数，句子缺谓语；一般现在时用 includes。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s9",
+      "start": 44,
+      "answer": "visit",
+      "options": [
+        "visit",
+        "visited",
+        "visiting",
+        "visits"
+      ],
+      "explanation": "can 后面接动词原形 visit；此处表示公众可以探访。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s10",
+      "start": 22,
+      "answer": "look after",
+      "options": [
+        "looks after",
+        "looked after",
+        "looking after",
+        "look after"
+      ],
+      "explanation": "will 后接动词原形词组 look after，意为照管。"
+    }
+  ]
+}

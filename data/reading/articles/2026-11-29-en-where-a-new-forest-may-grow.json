@@ -1,0 +1,254 @@
+{
+  "schema": 1,
+  "id": "2026-11-29-en-where-a-new-forest-may-grow",
+  "storyId": "defra-trees-action-plan-2026-11-26",
+  "lang": "en",
+  "date": "2026-11-29",
+  "category": "environment",
+  "topics": [
+    "社区绿化",
+    "林地开放"
+  ],
+  "title": "Where a new forest may grow",
+  "titleZh": "新森林可能建在哪里",
+  "summaryZh": "英格兰公布了第二片新国家森林的拟议范围，最终名称和边界还待商议；另有面向公众的新林地目标。",
+  "level": "A2",
+  "levelReason": "编辑估计 A2：用地图、河流和两个明确日期说明计划；多为短句，少量项目用语有逐句支持。非官方认证。",
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "Department for Environment, Food & Rural Affairs; Forestry Commission; The Rt Hon Dame Angela Eagle DBE MP / GOV.UK",
+    "author": "Department for Environment, Food & Rural Affairs; Forestry Commission; The Rt Hon Dame Angela Eagle DBE MP",
+    "title": "Millions more trees on the way for communities across the country",
+    "url": "https://www.gov.uk/government/news/millions-more-trees-on-the-way-for-communities-across-the-country",
+    "publishedAt": "2026-11-26",
+    "lang": "en"
+  },
+  "license": {
+    "name": "Open Government Licence v3.0",
+    "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "evidenceUrl": "https://www.gov.uk/government/news/millions-more-trees-on-the-way-for-communities-across-the-country"
+  },
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. © Crown copyright 2026. Adapted from Department for Environment, Food & Rural Affairs; Forestry Commission; The Rt Hon Dame Angela Eagle DBE MP / GOV.UK, “Millions more trees on the way for communities across the country”, 26 November 2026.",
+  "adaptation": "依据 GOV.UK 上以英语发布的机构新闻稿作同语言分级改写，另配逐句中文和原创练习；区分已公布计划与未来目标、拟议范围。只用机构叙述，不复用人物引语、照片、标识、第三方材料或外链内容。",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "On 26 November 2026, the government announced a new plan for trees in England.",
+      "zh": "2026 年 11 月 26 日，政府公布了英格兰的一项树木新计划。",
+      "glosses": [
+        {
+          "surface": "announced",
+          "lemma": "announce",
+          "zh": "公布"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "text": "One part of the plan is about a second new national forest in England.",
+      "zh": "计划的一部分涉及英格兰第二片新国家森林。",
+      "glosses": []
+    },
+    {
+      "id": "s3",
+      "text": "The government has shown the area it would like to use, but the final line on the map is not ready.",
+      "zh": "政府已公布希望纳入的范围，但地图上最终的边界还未定。",
+      "glosses": [
+        {
+          "surface": "shown",
+          "lemma": "show",
+          "zh": "展示；公布"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "The area on the map includes places near Bedford and Milton Keynes, as well as towns like Sandy and Biggleswade.",
+      "zh": "地图上的范围包括贝德福德和米尔顿凯恩斯附近的一些地方，也包括桑迪和比格尔斯威德之类的城镇。",
+      "glosses": [
+        {
+          "surface": "includes",
+          "lemma": "include",
+          "zh": "包括"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "It also includes land along the River Great Ouse.",
+      "zh": "它还包括大乌斯河沿岸的一些土地。",
+      "glosses": []
+    },
+    {
+      "id": "s6",
+      "text": "The Forest of Marston Vale Trust will help make the new forest a reality.",
+      "zh": "马斯顿谷森林信托基金会将协助把这片新森林建起来。",
+      "glosses": [
+        {
+          "surface": "reality",
+          "lemma": "reality",
+          "zh": "现实"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "The final name and area are due to be announced in March 2027, after talks with local people and groups.",
+      "zh": "最终名称和范围预计在与当地居民及团体商议后，于 2027 年 3 月公布。",
+      "glosses": [
+        {
+          "surface": "talks",
+          "lemma": "talk",
+          "zh": "商议；会谈"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "The plan sets another goal for public woodland across England.",
+      "zh": "该计划还为英格兰各地的公共林地设定了另一项目标。",
+      "glosses": [
+        {
+          "surface": "woodland",
+          "lemma": "woodland",
+          "zh": "林地"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "It aims to create new woods that people can visit by March 2030.",
+      "zh": "目标是在 2030 年 3 月之前建成公众可以探访的新林地。",
+      "glosses": [
+        {
+          "surface": "visit",
+          "lemma": "visit",
+          "zh": "探访"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "Forestry England will look after these new woods.",
+      "zh": "英格兰林业局将负责管理这些新林地。",
+      "glosses": [
+        {
+          "surface": "look after",
+          "lemma": "look after",
+          "zh": "照管"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "text": "The two dates describe different steps in the plan.",
+      "zh": "这两个日期对应计划中的不同步骤。",
+      "glosses": []
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "announced",
+        "lemma": "announce",
+        "zh": "公布",
+        "sentenceId": "s1"
+      },
+      {
+        "text": "shown",
+        "lemma": "show",
+        "zh": "展示；公布",
+        "sentenceId": "s3"
+      },
+      {
+        "text": "includes",
+        "lemma": "include",
+        "zh": "包括",
+        "sentenceId": "s4"
+      },
+      {
+        "text": "reality",
+        "lemma": "reality",
+        "zh": "现实",
+        "sentenceId": "s6"
+      },
+      {
+        "text": "talks",
+        "lemma": "talk",
+        "zh": "商议；会谈",
+        "sentenceId": "s7"
+      },
+      {
+        "text": "woodland",
+        "lemma": "woodland",
+        "zh": "林地",
+        "sentenceId": "s8"
+      },
+      {
+        "text": "visit",
+        "lemma": "visit",
+        "zh": "探访",
+        "sentenceId": "s9"
+      },
+      {
+        "text": "look after",
+        "lemma": "look after",
+        "zh": "照管",
+        "sentenceId": "s10"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "is not ready",
+        "zh": "还没有确定／还没准备好",
+        "sentenceId": "s3"
+      },
+      {
+        "text": "make the new forest a reality",
+        "zh": "让新森林成为现实",
+        "sentenceId": "s6"
+      },
+      {
+        "text": "look after",
+        "zh": "照管",
+        "sentenceId": "s10"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s7",
+        "note": "be due to be announced 表示按计划或预期将公布，并非已经公布。"
+      },
+      {
+        "sentenceId": "s9",
+        "note": "by March 2030 指到该月份之前或最迟到该时，不是只在该月发生。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "Would you like a new wood by a river or near a town? Why?",
+        "zh": "你希望新树林建在河边，还是城镇附近？为什么？"
+      },
+      {
+        "text": "If you could choose a name for a new forest, what would you call it?",
+        "zh": "如果可以给一片新森林起名，你会怎么叫它？"
+      }
+    ],
+    "expressions": [
+      {
+        "text": "land along the River Great Ouse",
+        "zh": "大乌斯河沿线的土地",
+        "note": "用 along 来说沿河或沿路的位置。",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "look after",
+        "zh": "照管",
+        "note": "可用于人、动物或地方。",
+        "sentenceId": "s10"
+      }
+    ]
+  }
+}

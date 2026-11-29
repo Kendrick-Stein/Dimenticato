@@ -1,0 +1,222 @@
+{
+  "schema": 1,
+  "id": "2026-11-29-it-cineriuso-dal-set",
+  "storyId": "torino-cineriuso-comunicato-500-2026-11-24",
+  "lang": "it",
+  "date": "2026-11-29",
+  "category": "environment",
+  "topics": [
+    "电影道具",
+    "物品再利用"
+  ],
+  "title": "Quando un oggetto lascia il set",
+  "titleZh": "电影拍完，道具去哪儿？",
+  "summaryZh": "影视团队拍完戏后，留下的道具能去哪里？从一把假想的椅子看都灵计划怎样用线上目录对接片场和本地协会。",
+  "level": "A2",
+  "levelReason": "编辑估计 A2：以具体物件和日常动作串起短句，配中文解释未来时、假设和少量项目词汇。",
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "Città di Torino",
+    "author": "Ufficio stampa Giunta comunale",
+    "title": "Ridurre, riusare, riparare: sedici progetti per dare nuova vita a materiali e risorse",
+    "url": "https://www.comune.torino.it/novita/comunicati/ridurre-riusare-riparare-sedici-progetti-per-dare-nuova-vita-materiali-risorse",
+    "publishedAt": "2026-11-24",
+    "lang": "it"
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": "Fonte: Città di Torino - www.comune.torino.it, comunicato n. 500 (24 novembre 2026), CC BY 4.0. Adattamento didattico e traduzione cinese: Dimenticato.",
+  "adaptation": "2026 年 11 月 29 日整理。依据都灵市意大利语通稿改写，目录机制与市府较早说明、项目机构资料交叉核对。椅子和布料是设想的用途，不表示已经发生；未使用第三方图像、引语或正文。",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "Quando finiscono le riprese di un film, sul set restano spesso sedie, vestiti e altri oggetti.",
+      "zh": "一部电影拍完后，片场常会留下椅子、衣服和其他物品。",
+      "glosses": [
+        {
+          "surface": "riprese",
+          "lemma": "ripresa",
+          "zh": "拍摄；这里指一部电影的摄制工作"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "text": "La produzione li ha usati per raccontare una storia.",
+      "zh": "摄制团队曾用这些东西来讲故事。",
+      "glosses": []
+    },
+    {
+      "id": "s3",
+      "text": "Anche se sono ancora in buono stato, adesso il team deve liberare lo spazio.",
+      "zh": "即使东西还完好，团队现在也得腾出空间。",
+      "glosses": [
+        {
+          "surface": "liberare",
+          "lemma": "liberare",
+          "zh": "腾出"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "A Torino il progetto CineRiuso vuole dare una seconda vita a questi materiali.",
+      "zh": "在都灵，CineRiuso 项目想让这些物品得到再利用。",
+      "glosses": []
+    },
+    {
+      "id": "s5",
+      "text": "L’idea è creare un catalogo online.",
+      "zh": "他们打算建立一个线上目录。",
+      "glosses": [
+        {
+          "surface": "catalogo",
+          "lemma": "catalogo",
+          "zh": "目录"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "Una casa di produzione potrà indicare quali oggetti mette a disposizione.",
+      "zh": "影视制作公司可以列出自己愿意提供的物品。",
+      "glosses": []
+    },
+    {
+      "id": "s7",
+      "text": "Un’associazione della città potrà cercare nel catalogo gli oggetti che le servono.",
+      "zh": "当地的协会可以在目录里找自己需要的东西。",
+      "glosses": []
+    },
+    {
+      "id": "s8",
+      "text": "Per esempio, una sedia usata in un film potrebbe finire in una sala dove si fanno attività di quartiere.",
+      "zh": "比如，一把电影里用过的椅子，可能会被搬到举办社区活动的房间。",
+      "glosses": [
+        {
+          "surface": "sedia",
+          "lemma": "sedia",
+          "zh": "椅子"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "Un pezzo di stoffa potrebbe servire per fare un nuovo oggetto a mano.",
+      "zh": "一块布也可以拿来做新的手工制品。",
+      "glosses": []
+    },
+    {
+      "id": "s10",
+      "text": "CineRiuso fa parte di Torino Circolare, un programma della città.",
+      "zh": "CineRiuso 是都灵市 Torino Circolare 计划的一部分。",
+      "glosses": []
+    },
+    {
+      "id": "s11",
+      "text": "Il 24 novembre il Comune ha annunciato il suo debutto ufficiale.",
+      "zh": "11 月 24 日，市政府发布了该计划正式亮相的消息。",
+      "glosses": []
+    },
+    {
+      "id": "s12",
+      "text": "I diversi progetti provano modi nuovi per ridurre i rifiuti.",
+      "zh": "这些项目尝试用不同的新办法减少垃圾。",
+      "glosses": [
+        {
+          "surface": "rifiuti",
+          "lemma": "rifiuto",
+          "zh": "垃圾；废弃物"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "text": "Il progetto del cinema parte da una domanda semplice: chi potrebbe usare un oggetto quando non serve più sul set?",
+      "zh": "电影行业的这个项目从一个简单的问题出发：一件物品在片场用不上了，谁还能用它？",
+      "glosses": []
+    },
+    {
+      "id": "s14",
+      "text": "Il catalogo servirà a mettere in contatto chi offre gli oggetti e chi li cerca.",
+      "zh": "这个目录会把提供物品的人和寻找物品的人联系起来。",
+      "glosses": []
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "riprese",
+        "lemma": "ripresa",
+        "zh": "拍摄；这里指一部电影的摄制工作",
+        "sentenceId": "s1"
+      },
+      {
+        "text": "liberare",
+        "lemma": "liberare",
+        "zh": "腾出",
+        "sentenceId": "s3"
+      },
+      {
+        "text": "catalogo",
+        "lemma": "catalogo",
+        "zh": "目录",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "sedia",
+        "lemma": "sedia",
+        "zh": "椅子",
+        "sentenceId": "s8"
+      },
+      {
+        "text": "rifiuti",
+        "lemma": "rifiuto",
+        "zh": "垃圾；废弃物",
+        "sentenceId": "s12"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "in buono stato",
+        "zh": "状态良好；完好",
+        "sentenceId": "s3"
+      },
+      {
+        "text": "mette a disposizione",
+        "zh": "提供给他人使用",
+        "sentenceId": "s6",
+        "note": "mettere a disposizione 是原形；mette 是第三人称单数。"
+      },
+      {
+        "text": "mettere in contatto",
+        "zh": "让（双方）取得联系",
+        "sentenceId": "s14"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s8",
+        "note": "potrebbe + 不定式表示可能发生的情况；这里不是说椅子已经送出。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "Hai un oggetto in casa che non usi più? Chi potrebbe usarlo?",
+        "zh": "你家里有没有不再使用的物品？谁可能用得上它？"
+      }
+    ],
+    "expressions": [
+      {
+        "text": "dare una seconda vita",
+        "zh": "让物品获得第二次生命；重新利用",
+        "sentenceId": "s4",
+        "note": "后接 a + 物品，表示让它获得新用途。"
+      }
+    ]
+  }
+}

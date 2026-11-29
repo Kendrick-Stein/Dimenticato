@@ -2,6 +2,23 @@
   "schema": 1,
   "articles": [
     {
+      "id": "2026-11-29-en-where-a-new-forest-may-grow",
+      "lang": "en",
+      "date": "2026-11-29",
+      "title": "Where a new forest may grow",
+      "titleZh": "新森林可能建在哪里",
+      "summaryZh": "英格兰公布了第二片新国家森林的拟议范围，最终名称和边界还待商议；另有面向公众的新林地目标。",
+      "level": "A2",
+      "category": "environment",
+      "topics": [
+        "社区绿化",
+        "林地开放"
+      ],
+      "sourceLang": "en",
+      "sourcePublishedAt": "2026-11-26",
+      "contentType": "native-adaptation"
+    },
+    {
       "id": "2026-11-28-fr-smic-en-decembre",
       "lang": "fr",
       "date": "2026-11-28",
@@ -16,6 +33,23 @@
       ],
       "sourceLang": "fr",
       "sourcePublishedAt": "2026-11-26",
+      "contentType": "native-adaptation"
+    },
+    {
+      "id": "2026-11-29-it-cineriuso-dal-set",
+      "lang": "it",
+      "date": "2026-11-29",
+      "title": "Quando un oggetto lascia il set",
+      "titleZh": "电影拍完，道具去哪儿？",
+      "summaryZh": "影视团队拍完戏后，留下的道具能去哪里？从一把假想的椅子看都灵计划怎样用线上目录对接片场和本地协会。",
+      "level": "A2",
+      "category": "environment",
+      "topics": [
+        "电影道具",
+        "物品再利用"
+      ],
+      "sourceLang": "it",
+      "sourcePublishedAt": "2026-11-24",
       "contentType": "native-adaptation"
     },
     {

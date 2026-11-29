@@ -1,0 +1,142 @@
+{
+  "date": "2026-11-29",
+  "status": "passed-editorial-technical-and-private-browser-prepublication-gates",
+  "baseline": "9d4bc2414b4a9cb8242680bff4e9a2671e12a139",
+  "scope": {
+    "reading": [
+      "2026-11-29-it-cineriuso-dal-set",
+      "2026-11-29-en-where-a-new-forest-may-grow"
+    ],
+    "listening": [
+      "de-nachrichtenleicht-vdk-weihnachtsmaerkte-2026-11-23"
+    ]
+  },
+  "reading": [
+    {
+      "id": "2026-11-29-it-cineriuso-dal-set",
+      "storyId": "torino-cineriuso-comunicato-500-2026-11-24",
+      "source": "https://www.comune.torino.it/novita/comunicati/ridurre-riusare-riparare-sedici-progetti-per-dare-nuova-vita-materiali-risorse",
+      "originalDate": "2026-11-24",
+      "tier": "A2 (editorial estimate)",
+      "bodyWords": 179,
+      "sentencePairs": 14,
+      "normalizedBodySha256": "d3374e39a6154940b50c5ab1d95e3decd1781bdb7adff7c8e195acc777164ac9",
+      "rights": "Municipal institutional prose only, under CC BY 4.0. No source quotations or third-party text or images copied. The Nov 24 release marks official debut of wider programme, not launch of catalogue; July notice and lead organization independently confirm intended mechanism. Chair and cloth are hypothetical.",
+      "rightsEvidence": "https://www.comune.torino.it/note-legali",
+      "corroboration": [
+        "https://www.comune.torino.it/novita/comunicati/dalla-materia-scarto-al-valore-condiviso-al-via-nuovo-living-lab-torino",
+        "https://associazionemicrolab.it/cineriuso/"
+      ],
+      "independentReview": {
+        "scope": "Separate reviewer first answered masked items using the article; final keys checked against reviewed results and references. Exact final files are hashed.",
+        "maskedInputSha256": "70b0b781cb08f140790c881316f4e3a1e354d7f06d56f189333ddc31d0ef42c5",
+        "practiceAnswerIndices": [
+          2,
+          0,
+          3,
+          1,
+          2
+        ],
+        "comprehensionAnswerIndices": [
+          2,
+          1,
+          3
+        ],
+        "comprehensionEvidence": [
+          [
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s13",
+            "s14"
+          ],
+          [
+            "s1",
+            "s3"
+          ],
+          [
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s14"
+          ]
+        ],
+        "exactSha256": {
+          "articles": "b98861544f7948f268c0ca585cd3ca4325321e246dc28dbdeedfe8627118781f",
+          "practice": "a1bba1e5220a0392f94f3fcb9b9b4eed476d90d4315eb7da00e3009c5c62faa9",
+          "comprehension": "a59fd0f13dbf49b1dd128794def02cde1bf3bad876ccda200454dde400341b9a"
+        }
+      }
+    },
+    {
+      "id": "2026-11-29-en-where-a-new-forest-may-grow",
+      "storyId": "defra-trees-action-plan-2026-11-26",
+      "source": "https://www.gov.uk/government/news/millions-more-trees-on-the-way-for-communities-across-the-country",
+      "originalDate": "2026-11-26",
+      "tier": "A2 (editorial estimate)",
+      "bodyWords": 152,
+      "sentencePairs": 11,
+      "normalizedBodySha256": "bf1ec7c06192785f2530d7f688f572e8735ae8974aa757f575b3c32f87aa16db",
+      "rights": "Text only: Crown copyright, Open Government Licence 3.0. Defra is a named institutional publisher. Exclude photographs, third-party quotes and promotional forecasts as observed outcomes.",
+      "rightsEvidence": "https://www.gov.uk/help/terms-conditions",
+      "independentReview": {
+        "scope": "Separate reviewer first answered masked items using the article; final keys checked against reviewed results and references. Exact final files are hashed.",
+        "maskedInputSha256": "741e0b6ffc3d50b9b9110baf94d02a08ce44fd0a414ab97ba5ada9f1d41c8bb1",
+        "practiceAnswerIndices": [
+          3,
+          2,
+          1,
+          0,
+          3
+        ],
+        "comprehensionAnswerIndices": [
+          1,
+          2,
+          0
+        ],
+        "comprehensionEvidence": [
+          [
+            "s2",
+            "s3",
+            "s8",
+            "s9"
+          ],
+          [
+            "s4",
+            "s5"
+          ],
+          [
+            "s7",
+            "s9"
+          ]
+        ],
+        "exactSha256": {
+          "articles": "dfec5b2a12ff368e38dcf4d67da6bb407181b201450caab815df0e890d09952b",
+          "practice": "b1f9b7ec440af49db7f702be091a0a962ec54ce8991aa40bd3ed787edc34c5cd",
+          "comprehension": "c249741ec5816bc614ea953e90cfbef887686d262191bd3347057aca45677e6a"
+        },
+        "maskedClozeSha256": "363fd89189b388b22fdb3f2ad2386057bc1af4a75d2eee9d8d75c4ea4f98bd3b"
+      },
+      "corroboration": "https://defraenvironment.blog.gov.uk/2026/11/27/national-tree-week-why-trees-near-you-matter/"
+    }
+  ],
+  "listening": {
+    "id": "de-nachrichtenleicht-vdk-weihnachtsmaerkte-2026-11-23",
+    "source": "https://www.nachrichtenleicht.de/vdk-weihnachtsmarkt-102.html",
+    "originalDate": "2026-11-23",
+    "evidence": "Exact official publisher article and its explicitly linked Hören asset; public MP3 verified at 56.189438 seconds, not listened to. Original link only, no quote, embed or quiz."
+  },
+  "deduplication": "Pinned main, source registry, candidate pool, existing reading, listening and editorial reviews searched for exact lead and story identity, no open PR. Unresolved historic write targets untouched; these recent new identities are independent.",
+  "coverage": {
+    "reading": "2 approved A2 editions; no other tier cleared the combined editorial and technical gates in this batch.",
+    "listening": "One DE publisher link; no new FR/IT/EN listening."
+  },
+  "prepublication": {
+    "automated": "47 harnesses — 490003 passed, 0 failed, 0 known issues",
+    "browser": "375px: Italian article, terms, bilingual toggle, both quizzes, evidence, reset and history; German route, original link and popup, no overflow or runtime error\n1280px: Italian article, terms, bilingual toggle, both quizzes, evidence, reset and history; German route, original link and popup, no overflow or runtime error\n375px: English article, bilingual toggle, both quizzes, evidence, first-answer lock and no overflow or runtime error\n1280px: English article, bilingual toggle, both quizzes, evidence, first-answer lock and no overflow or runtime error",
+    "browserBoundary": "Private Chromium, mobile emulation and desktop, same release candidate data. Popup destination verified intercepting navigation in Chromium; publisher content and linked audio metadata verified over normal HTTPS. No physical mobile or audio quality claim."
+  }
+}

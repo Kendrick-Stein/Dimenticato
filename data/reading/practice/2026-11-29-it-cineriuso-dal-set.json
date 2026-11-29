@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-11-29-it-cineriuso-dal-set",
+  "lang": "it",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s1",
+      "start": 20,
+      "answer": "riprese",
+      "options": [
+        "ripresa",
+        "ripresi",
+        "riprese",
+        "riprendere"
+      ],
+      "explanation": "le 要求阴性复数；finire le riprese 指结束拍摄。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s3",
+      "start": 57,
+      "answer": "liberare",
+      "options": [
+        "liberare",
+        "libera",
+        "liberato",
+        "liberando"
+      ],
+      "explanation": "情态动词 deve 后接动词原形；liberare lo spazio 指腾出空间。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s5",
+      "start": 19,
+      "answer": "catalogo",
+      "options": [
+        "cataloghi",
+        "catalogare",
+        "cataloghiamo",
+        "catalogo"
+      ],
+      "explanation": "un 后需要阳性单数名词；un catalogo online 是线上目录。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s8",
+      "start": 17,
+      "answer": "sedia",
+      "options": [
+        "sedie",
+        "sedia",
+        "sedile",
+        "sedersi"
+      ],
+      "explanation": "una 与 usata 都是阴性单数；sedia 是椅子，sedile 是阳性名词。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s12",
+      "start": 52,
+      "answer": "rifiuti",
+      "options": [
+        "rifiuto",
+        "rifiutare",
+        "rifiuti",
+        "rifiutato"
+      ],
+      "explanation": "i 之后用复数名词 rifiuti；ridurre i rifiuti 指减少废弃物。"
+    }
+  ]
+}

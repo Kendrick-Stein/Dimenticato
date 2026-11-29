@@ -687,6 +687,23 @@
       "requiredPublisherNames": [
         "Service Public / Direction de l’information légale et administrative (DILA)"
       ]
+    },
+    {
+      "id": "comune-torino-comunicato-500",
+      "name": "Città di Torino",
+      "url": "https://www.comune.torino.it/",
+      "languages": [
+        "it"
+      ],
+      "allowedUrlPrefixes": [
+        "https://www.comune.torino.it/novita/comunicati/ridurre-riusare-riparare-sedici-progetti-per-dare-nuova-vita-materiali-risorse"
+      ],
+      "rightsPolicyUrl": "https://www.comune.torino.it/note-legali",
+      "articleReviewRequired": true,
+      "conditions": "The exact canonical Comunicato n. 500 only. Verify original municipal prose and CC BY 4.0; exclude quoted, embedded and third-party material. Credit Città di Torino, link the source and licence, and mark adaptation.",
+      "requiredPublisherNames": [
+        "Città di Torino"
+      ]
     }
   ],
   "archiveOnly": {

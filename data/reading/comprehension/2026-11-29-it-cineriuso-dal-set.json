@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "articleId": "2026-11-29-it-cineriuso-dal-set",
+  "lang": "it",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "main-idea",
+      "prompt": "Che cosa vuole fare CineRiuso?",
+      "promptZh": "CineRiuso 想做什么？",
+      "options": [
+        "Organizzare un mercatino dove le associazioni vendono i loro mobili.",
+        "Aprire un laboratorio che ripara i mobili per le case di produzione.",
+        "Aiutare a trovare un nuovo uso per gli oggetti rimasti sul set.",
+        "Prestare alle case di produzione gli oggetti usati nelle attività di quartiere."
+      ],
+      "answerIndex": 2,
+      "evidence": [
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s13",
+        "s14"
+      ],
+      "explanationZh": "项目面对的是拍摄后留下的物品，计划用目录让有物品的影视制作公司与需要物品的协会对接。"
+    },
+    {
+      "id": "q2",
+      "kind": "cause",
+      "prompt": "Perché alcuni oggetti in buono stato possono restare senza un uso sul set?",
+      "promptZh": "为什么有些完好的物品在片场可能不再有用途？",
+      "options": [
+        "Perché il set usa già altri mobili per il prossimo film.",
+        "Perché le riprese sono finite e il team deve liberare lo spazio.",
+        "Perché il team deve lasciare i vestiti in magazzino.",
+        "Perché alcuni oggetti vanno riparati prima di usarli."
+      ],
+      "answerIndex": 1,
+      "evidence": [
+        "s1",
+        "s3"
+      ],
+      "explanationZh": "拍摄已经结束，团队必须腾出场地。东西并不是坏了，而是片场不再需要它们。"
+    },
+    {
+      "id": "q3",
+      "kind": "inference",
+      "prompt": "Un’associazione cerca sedie per una sala. Come userebbe il catalogo?",
+      "promptZh": "一个协会想给活动室找椅子。它会怎么使用目录？",
+      "options": [
+        "Per inserire le proprie sedie e offrirle alle case di produzione.",
+        "Per chiedere alla città di comprare sedie nuove per il quartiere.",
+        "Per trovare un set dove organizzare le proprie attività.",
+        "Per cercare sedie che una casa di produzione può mettere a disposizione."
+      ],
+      "answerIndex": 3,
+      "evidence": [
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s14"
+      ],
+      "explanationZh": "影视制作公司通过目录提供物品，协会通过目录找自己需要的物品。椅子是假想的应用例子。"
+    }
+  ]
+}

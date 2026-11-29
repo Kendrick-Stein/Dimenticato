@@ -3,6 +3,41 @@
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
     {
+      "id": "de-nachrichtenleicht-vdk-weihnachtsmaerkte-2026-11-23",
+      "lang": "de",
+      "title": "Barrierefreie Weihnachtsmärkte: Was fordert der VdK?",
+      "titleZh": "圣诞市集怎样做得更无障碍？",
+      "provider": "Deutschlandfunk · nachrichtenleicht",
+      "url": "https://www.nachrichtenleicht.de/vdk-weihnachtsmarkt-102.html",
+      "level": "未分级",
+      "levelBasis": "editorial",
+      "levelLabel": "官方简明德语 · 非 CEFR 分级",
+      "kind": "news",
+      "addedAt": "2026-11-29",
+      "sourcePublishedAt": "2026-11-23",
+      "duration": "56 秒",
+      "evidenceStatus": "metadata_only",
+      "summaryZh": "德国社会福利协会 VdK 呼吁让圣诞市集对残障访客更友好。",
+      "guideZh": "第一遍听谁提出建议。第二遍记两项具体改进，再试着用一句德语说出其中一项。想先练听力的话，打开原页后先点 Hören，暂时别往下读。",
+      "verificationZh": "核对了发布方单篇页面的日期和 56 秒音频入口；未核听音轨，所以不附听力理解题。",
+      "vocabularyLabel": "听前了解的主题词（按标准德语拼写）",
+      "vocabulary": [
+        {
+          "text": "barrierefrei",
+          "zh": "无障碍的"
+        },
+        {
+          "text": "der Rollstuhl",
+          "zh": "轮椅"
+        },
+        {
+          "text": "schriftliche Informationen",
+          "zh": "书面信息"
+        }
+      ],
+      "questions": []
+    },
+    {
       "id": "de-tagesschau-einfache-sprache-2026-11-27",
       "lang": "de",
       "title": "tagesschau in Einfacher Sprache, 27.11.2026",
