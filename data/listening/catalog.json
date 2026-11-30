@@ -3,6 +3,48 @@
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
     {
+      "id": "it-rsi-facile-2026-11-30",
+      "lang": "it",
+      "title": "Notizie in lingua facile · 30 novembre 2026",
+      "titleZh": "RSI 简明新闻｜11 月 30 日词汇与表达",
+      "provider": "RSI · Rete Uno",
+      "url": "https://www.rsi.ch/rete-uno/programmi/informazione/notizie-in-lingua-facile/Notizie-in-lingua-facile--4209159.html",
+      "level": "未分级",
+      "levelBasis": "editorial",
+      "levelLabel": "简明意语新闻 · 非 CEFR 分级",
+      "kind": "news",
+      "addedAt": "2026-11-30",
+      "sourcePublishedAt": "2026-11-30",
+      "duration": "约 3 分钟",
+      "evidenceStatus": "metadata_only",
+      "guideZh": "下面是本期值得记的词和表达。请到 RSI 原站收听音频，并在播放器下方查看意大利语文字稿。",
+      "verificationZh": "核对了 RSI 官方单集日期、时长、录音入口和意大利语稿件。未核验播放或音质；仅提供官方链接及词语释义。",
+      "vocabularyLabel": "原站稿件中的词",
+      "vocabulary": [
+        {
+          "text": "essere a capo di",
+          "zh": "负责；领导（某个机构或团队）"
+        },
+        {
+          "text": "raggiungere un accordo",
+          "zh": "达成协议"
+        },
+        {
+          "text": "la fusione aziendale",
+          "zh": "企业合并"
+        },
+        {
+          "text": "la trattativa",
+          "zh": "谈判；协商"
+        },
+        {
+          "text": "prendere una decisione",
+          "zh": "作出决定"
+        }
+      ],
+      "questions": []
+    },
+    {
       "id": "fr-tv5-francais-cambodge-2026-11-27",
       "lang": "fr",
       "title": "Le français séduit-il encore au Cambodge ?",
