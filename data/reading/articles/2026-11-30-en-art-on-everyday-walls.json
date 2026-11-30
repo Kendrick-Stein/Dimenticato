@@ -1,0 +1,297 @@
+{
+  "schema": 1,
+  "id": "2026-11-30-en-art-on-everyday-walls",
+  "storyId": "govuk-dcms-art-works-everywhere-2026-11-27",
+  "lang": "en",
+  "date": "2026-11-30",
+  "category": "culture",
+  "topics": [
+    "公共艺术",
+    "校园和医院"
+  ],
+  "title": "Art on everyday walls",
+  "titleZh": "当艺术走进教室和病房",
+  "summaryZh": "英格兰计划把 2,000 件作品带进学校和医疗机构，由当地师生、医护和患者参与选择。",
+  "level": "B1",
+  "levelReason": "编辑估计 B1：需理解项目目标、两条合作渠道、当地选择权和启动案例之间的区别。",
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "Department for Digital, Culture, Media and Sport / GOV.UK",
+    "author": "Department for Digital, Culture, Media and Sport and Baroness Mackenzie of Sherwood CBE",
+    "title": "Artworks from government buildings to transform classrooms and hospital spaces",
+    "url": "https://www.gov.uk/government/news/artworks-from-government-buildings-to-transform-classrooms-and-hospital-spaces",
+    "publishedAt": "2026-11-27",
+    "lang": "en"
+  },
+  "license": {
+    "name": "Open Government Licence v3.0",
+    "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "attribution": "Contains public sector information from the Department for Digital, Culture, Media and Sport, 27 November 2026, licensed under the Open Government Licence v3.0. Educational adaptation and Chinese translation: Dimenticato.",
+  "adaptation": "2026 年 11 月 30 日整理。只根据 GOV.UK 发布机构撰写的报道部分改写；不使用艺术作品图像或第三方引语。开头与用于讨论的例子是教学场景。",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "Imagine walking into a hospital and stopping to look at a picture while you wait for an appointment.",
+      "zh": "想象一下，你走进医院，在等候就诊时停下来看一幅画。",
+      "glosses": [
+        {
+          "surface": "appointment",
+          "lemma": "appointment",
+          "zh": "预约就诊"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "text": "An arts programme in England wants to make moments like this more common in places that people already visit.",
+      "zh": "英格兰的一项艺术计划，希望让这样的时刻在大家平常就会去的地方多一些。",
+      "glosses": [
+        {
+          "surface": "common",
+          "lemma": "common",
+          "zh": "常见的"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "Many works in the Government Art Collection have been shown in government offices and embassies.",
+      "zh": "英国政府艺术收藏中的许多作品曾在政府办公场所和使馆展出。",
+      "glosses": [
+        {
+          "surface": "embassies",
+          "lemma": "embassies",
+          "zh": "使馆"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "The new programme, Art Works Everywhere, plans to bring 2,000 pieces to schools and health services in England by spring 2027.",
+      "zh": "新项目 Art Works Everywhere（艺术无处不在）计划到 2027 年春季把 2,000 件作品带进英格兰的学校和医疗机构。",
+      "glosses": [
+        {
+          "surface": "pieces",
+          "lemma": "pieces",
+          "zh": "作品"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "The plan gives priority to areas where people have had fewer chances to see art.",
+      "zh": "这项计划优先考虑过去接触艺术机会较少的地区。",
+      "glosses": [
+        {
+          "surface": "priority",
+          "lemma": "priority",
+          "zh": "优先考虑"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "The collection will work with Art UK on the school part of the project.",
+      "zh": "政府艺术收藏机构将与 Art UK 合作开展学校部分的项目。",
+      "glosses": [
+        {
+          "surface": "collection",
+          "lemma": "collection",
+          "zh": "此处指管理该艺术收藏的机构"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "One thousand works are planned for up to 500 state schools, where pupils can use them as a starting point for looking closely and sharing their ideas.",
+      "zh": "计划将 1,000 件作品带进最多 500 所公立学校，学生可以借这些作品练习仔细观察和表达想法。",
+      "glosses": [
+        {
+          "surface": "pupils",
+          "lemma": "pupils",
+          "zh": "中小学生"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "The other thousand are for up to 400 NHS hospitals and other healthcare settings, in partnership with a charity called CW+.",
+      "zh": "另外 1,000 件作品将通过与慈善机构 CW+ 合作，送往最多 400 家英国国民医疗服务体系的医院及其他医疗场所。",
+      "glosses": [
+        {
+          "surface": "charity",
+          "lemma": "charity",
+          "zh": "慈善机构"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "The aim there is to make places where people receive care feel more welcoming.",
+      "zh": "医疗场所这部分的目标，是让人们接受照护的地方给人更亲切的感觉。",
+      "glosses": [
+        {
+          "surface": "welcoming",
+          "lemma": "welcoming",
+          "zh": "让人感到受欢迎的、亲切的"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "A new Art UK website tool will let teachers and NHS staff choose what to display, with suggestions from pupils and patient groups.",
+      "zh": "借助 Art UK 的新线上工具，教师和国民医疗服务体系的工作人员可以选出展品，学生和患者小组也能提供建议。",
+      "glosses": [
+        {
+          "surface": "display",
+          "lemma": "display",
+          "zh": "展出"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "text": "A local view or a familiar landmark could give people something to talk about even if they do not usually visit an art gallery.",
+      "zh": "一幅本地风景画，或一件描绘熟悉地标的作品，都可能让平时不逛美术馆的人有话可聊。",
+      "glosses": [
+        {
+          "surface": "landmark",
+          "lemma": "landmark",
+          "zh": "地标"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "text": "The November announcement did not mean every school or hospital already had new art on the walls.",
+      "zh": "11 月发布这项消息，并不意味着每所学校和医院的墙上已经挂了新的艺术品。",
+      "glosses": [
+        {
+          "surface": "announcement",
+          "lemma": "announcement",
+          "zh": "公告；消息的发布"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "text": "But examples were already on display at a hospital and a school in Stoke-on-Trent, where the arts minister met pupils, patients and staff.",
+      "zh": "不过，特伦特河畔斯托克的一家医院和一所学校已经展出了部分作品，艺术事务大臣也在那里见了学生、患者和工作人员。",
+      "glosses": [
+        {
+          "surface": "met",
+          "lemma": "met",
+          "zh": "见了，会见了"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "text": "The works on offer include original prints and photographs, from several centuries of British art.",
+      "zh": "可借展的作品包括英国多个世纪的艺术创作，其中有原版版画和摄影作品。",
+      "glosses": [
+        {
+          "surface": "prints",
+          "lemma": "prints",
+          "zh": "版画"
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "text": "The programme will also give teachers and NHS staff information about the works and advice on how to show them.",
+      "zh": "项目还会为教师和国民医疗服务体系的工作人员提供作品资料和布展建议。",
+      "glosses": [
+        {
+          "surface": "advice",
+          "lemma": "advice",
+          "zh": "建议"
+        }
+      ]
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "sentenceId": "s3",
+        "text": "embassies",
+        "zh": "使馆"
+      },
+      {
+        "sentenceId": "s6",
+        "text": "collection",
+        "zh": "这里指管理艺术收藏的机构"
+      },
+      {
+        "sentenceId": "s11",
+        "text": "landmark",
+        "zh": "地标"
+      },
+      {
+        "text": "common",
+        "zh": "常见的",
+        "sentenceId": "s2"
+      },
+      {
+        "text": "priority",
+        "zh": "优先地位",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "welcoming",
+        "zh": "让人感到受欢迎的",
+        "sentenceId": "s9"
+      },
+      {
+        "text": "choose",
+        "zh": "选择",
+        "sentenceId": "s10"
+      },
+      {
+        "text": "mean",
+        "zh": "意味着",
+        "sentenceId": "s12"
+      }
+    ],
+    "phrases": [
+      {
+        "sentenceId": "s5",
+        "text": "gives priority to",
+        "zh": "优先考虑"
+      },
+      {
+        "sentenceId": "s7",
+        "text": "a starting point",
+        "zh": "一个起点、切入点"
+      },
+      {
+        "sentenceId": "s13",
+        "text": "on display",
+        "zh": "在展出"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s10",
+        "note": "let somebody do something 中动词用原形；with suggestions from 补充说明意见来自谁。"
+      },
+      {
+        "sentenceId": "s12",
+        "note": "did not mean… 区分消息发布与计划落实。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "If your school or clinic could borrow one piece of art, what would you put on the wall and why?",
+        "zh": "假如你的学校或诊所可以借一件艺术品，你想把什么挂上墙？为什么？"
+      },
+      {
+        "text": "Should the people who use a public space get a say in how it looks?",
+        "zh": "使用公共空间的人，应该参与决定它的样子吗？"
+      }
+    ]
+  }
+}

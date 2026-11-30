@@ -2,6 +2,23 @@
   "schema": 1,
   "articles": [
     {
+      "id": "2026-11-30-en-art-on-everyday-walls",
+      "lang": "en",
+      "date": "2026-11-30",
+      "title": "Art on everyday walls",
+      "titleZh": "当艺术走进教室和病房",
+      "summaryZh": "英格兰计划把 2,000 件作品带进学校和医疗机构，由当地师生、医护和患者参与选择。",
+      "level": "B1",
+      "category": "culture",
+      "topics": [
+        "公共艺术",
+        "校园和医院"
+      ],
+      "sourceLang": "en",
+      "sourcePublishedAt": "2026-11-27",
+      "contentType": "native-adaptation"
+    },
+    {
       "id": "2026-11-29-en-where-a-new-forest-may-grow",
       "lang": "en",
       "date": "2026-11-29",

@@ -3,6 +3,82 @@
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
     {
+      "id": "fr-tv5-francais-cambodge-2026-11-27",
+      "lang": "fr",
+      "title": "Le français séduit-il encore au Cambodge ?",
+      "titleZh": "在柬埔寨，还有人想学法语吗？",
+      "provider": "TV5MONDE EDU · Regards sur l’actualité",
+      "url": "https://apprendre.tv5monde.com/fr/exercices/a2-elementaire/le-francais-seduit-il-encore-au-cambodge",
+      "level": "A2",
+      "levelBasis": "provider",
+      "levelLabel": "原站练习标为 A2",
+      "kind": "lesson",
+      "addedAt": "2026-11-30",
+      "sourcePublishedAt": "2026-11-27",
+      "duration": "约 2 分钟",
+      "evidenceStatus": "official_transcript",
+      "summaryZh": "听一段金边的法语报道，留意受访者各自怎样接触法语，以及在哪些地方会用到它。",
+      "guideZh": "打开原站，从第一项进入视频。第一遍先不开字幕，记下听到的城市名和学习领域；第二遍区分旁白、受访者的亲身经历和个人观点。原站标注练习开放至 2027 年 11 月 27 日。",
+      "verificationZh": "题目按原站播放器的官方法语字幕核对；已核对视频入口和文件响应，未验收音质。",
+      "vocabularyLabel": "听力关键词",
+      "vocabulary": [
+        {
+          "text": "un sommet",
+          "zh": "峰会"
+        },
+        {
+          "text": "dès l’enfance",
+          "zh": "从童年起"
+        },
+        {
+          "text": "l’archéologie",
+          "zh": "考古学"
+        },
+        {
+          "text": "créer des passerelles",
+          "zh": "搭建沟通桥梁"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Quel domaine la jeune femme a-t-elle étudié à Lyon ?",
+          "options": [
+            "Le tourisme.",
+            "L’archéologie.",
+            "Le droit des affaires.",
+            "L’informatique."
+          ],
+          "answerIndex": 2,
+          "explanationZh": "00:46–00:54：旁白介绍了她接触法国文化以及后来在里昂学商业法的经历。"
+        },
+        {
+          "id": "q2",
+          "prompt": "Pour les études d’archéologie, à quoi le français sert-il d’après le témoignage ?",
+          "options": [
+            "À consulter des livres et des documents.",
+            "À préparer un séjour scolaire à Lyon.",
+            "À passer un entretien dans un musée.",
+            "À écrire un guide pour les touristes."
+          ],
+          "answerIndex": 0,
+          "explanationZh": "01:31–01:36：学考古的人提到，不少书和资料用法语写成。"
+        },
+        {
+          "id": "q3",
+          "prompt": "Quel contraste le reportage présente-t-il vers la fin ?",
+          "options": [
+            "Il y a plus de cours de français, mais moins de livres en français.",
+            "Le français est très répandu, mais les jeunes s’y intéressent de moins en moins.",
+            "Les jeunes apprennent surtout le français au travail, pas dans des cours.",
+            "Le français est peu parlé dans le pays, mais il intéresse encore des jeunes."
+          ],
+          "answerIndex": 3,
+          "explanationZh": "01:20–01:31：报道先谈法语使用者占比低，再说仍有一些年轻人对法语感兴趣。"
+        }
+      ]
+    },
+    {
       "id": "de-nachrichtenleicht-vdk-weihnachtsmaerkte-2026-11-23",
       "lang": "de",
       "title": "Barrierefreie Weihnachtsmärkte: Was fordert der VdK?",

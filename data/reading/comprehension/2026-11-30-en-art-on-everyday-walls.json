@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "articleId": "2026-11-30-en-art-on-everyday-walls",
+  "lang": "en",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "main-idea",
+      "prompt": "What change is the new programme trying to make?",
+      "promptZh": "新项目想带来怎样的变化？",
+      "options": [
+        "Help people in schools and healthcare settings encounter art in places they already use.",
+        "Send art to regional galleries so teachers and patients can arrange visits.",
+        "Help schools and hospitals put their own art online for the public to see.",
+        "Move works between government offices so more towns can host them."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s2",
+        "s3",
+        "s4",
+        "s9"
+      ],
+      "explanationZh": "计划把原来常见于政府办公场所或使馆的公共收藏带到日常可到达的学校和医疗场所。"
+    },
+    {
+      "id": "q2",
+      "kind": "detail",
+      "prompt": "How is the planned group of 2,000 artworks divided?",
+      "promptZh": "计划中的 2,000 件作品如何分配？",
+      "options": [
+        "Schools will receive more works than healthcare settings.",
+        "Healthcare settings will receive more works than schools.",
+        "The two groups will receive equal numbers of works.",
+        "Only the healthcare group has a fixed number of works."
+      ],
+      "answerIndex": 2,
+      "evidence": [
+        "s7",
+        "s8"
+      ],
+      "explanationZh": "两个渠道各安排 1,000 件，并不是按参与机构数量平均折算。"
+    },
+    {
+      "id": "q3",
+      "kind": "inference",
+      "prompt": "A pupil has a suggestion for the picture on a school wall. How can the pupil take part?",
+      "promptZh": "一名学生对学校墙上该挂什么画有想法。可以怎么参与？",
+      "options": [
+        "Choose the picture directly on the Art UK tool without involving a teacher.",
+        "Give a suggestion that teachers can consider when they pick the picture.",
+        "Ask the partner charity to pick the picture for the school.",
+        "Wait for the school to receive its picture before making any suggestion."
+      ],
+      "answerIndex": 1,
+      "evidence": [
+        "s10"
+      ],
+      "explanationZh": "学生可以提出建议；负责选择的是教师（医疗场所则是医护一方的工作人员）。"
+    },
+    {
+      "id": "q4",
+      "kind": "detail",
+      "prompt": "What had already happened in Stoke-on-Trent at the time of the announcement?",
+      "promptZh": "发布消息时，特伦特河畔斯托克已经发生了什么？",
+      "options": [
+        "A hospital had announced which works it would show at a later date.",
+        "Pupils had chosen works online but their school had not displayed them yet.",
+        "A town gallery had shown examples for both local institutions to borrow.",
+        "A local school and hospital already had examples on display."
+      ],
+      "answerIndex": 3,
+      "evidence": [
+        "s12",
+        "s13"
+      ],
+      "explanationZh": "原文区分全盘计划与已落实的个别展出案例。"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-11-30-en-art-on-everyday-walls",
+  "lang": "en",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s2",
+      "start": 66,
+      "answer": "common",
+      "options": [
+        "commonly",
+        "common",
+        "commonness",
+        "commoner"
+      ],
+      "explanation": "make + 宾语 + 形容词；more common 表示变得更常见。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s5",
+      "start": 15,
+      "answer": "priority",
+      "options": [
+        "prioritise",
+        "prior",
+        "prioritised",
+        "priority"
+      ],
+      "explanation": "give priority to 是“优先考虑”；动词 gives 后这里需要名词 priority。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s9",
+      "start": 68,
+      "answer": "welcoming",
+      "options": [
+        "welcoming",
+        "clinical",
+        "crowded",
+        "formal"
+      ],
+      "explanation": "四个形容词都能接在 feel more 后面，但只有 welcoming 与中文“让人觉得更亲切”相符。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s10",
+      "start": 58,
+      "answer": "choose",
+      "options": [
+        "choosing",
+        "chose",
+        "choose",
+        "chosen"
+      ],
+      "explanation": "let teachers and NHS staff 后接动词原形 choose。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s12",
+      "start": 34,
+      "answer": "mean",
+      "options": [
+        "mean",
+        "meaning",
+        "meant",
+        "means"
+      ],
+      "explanation": "助动词 did 已带过去时，后面接原形 mean。"
+    }
+  ]
+}

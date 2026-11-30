@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-30",
+  "status": "passed-editorial-technical-and-private-browser-prepublication-gates",
+  "baseline": "2f570ea40f512c4d292bd11de729ca9202e2a403",
+  "scope": {
+    "reading": [
+      "2026-11-30-en-art-on-everyday-walls"
+    ],
+    "listening": [
+      "fr-tv5-francais-cambodge-2026-11-27"
+    ]
+  },
+  "reading": [
+    {
+      "id": "2026-11-30-en-art-on-everyday-walls",
+      "storyId": "govuk-dcms-art-works-everywhere-2026-11-27",
+      "source": "https://www.gov.uk/government/news/artworks-from-government-buildings-to-transform-classrooms-and-hospital-spaces",
+      "originalDate": "2026-11-27",
+      "tier": "B1 (editorial estimate)",
+      "bodyWords": 287,
+      "sentencePairs": 15,
+      "normalizedBodySha256": "e620e501ecf3fdc7924266a2781013ac4edf8a7eef58ecfc429a68abdbd4127a",
+      "rights": "Named DCMS institutional narrative only, OGL 3.0, no third-party quotations or artwork images. The article distinguishes targets by spring 2027 from two examples already installed in Stoke-on-Trent; patient groups and pupils contribute suggestions while staff pick the works. The opening illustration and the possible landmark conversation expressly hypothetical.",
+      "rightsEvidence": "https://www.gov.uk/help/terms-conditions",
+      "independentReview": {
+        "scope": "Independently solved masked items; after reviewing and improving wording and distractors, second blind pass against final mask agreed with the keys and evidence. The primary source was cross-checked.",
+        "maskedInputSha256": "6731040461fc80c67a2d3e1d27a1b34984d2ffb162e3708556c7963e2392bde6",
+        "practiceAnswerIndices": [
+          1,
+          3,
+          0,
+          2,
+          0
+        ],
+        "comprehensionAnswerIndices": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "comprehensionEvidence": [
+          [
+            "s2",
+            "s3",
+            "s4",
+            "s9"
+          ],
+          [
+            "s7",
+            "s8"
+          ],
+          [
+            "s10"
+          ],
+          [
+            "s12",
+            "s13"
+          ]
+        ],
+        "exactSha256": {
+          "articles": "78d3c159d1851829da21981cc7c1ea751699513057db6e6a8689bef022c79090",
+          "practice": "bb214a87c871a2cdbe1a2aa20e36c839d3adf1d2cca7e2e85e623df4a25dce29",
+          "comprehension": "583a0c8b9bebd87b5c14be34074ac1844153415290e13defe1ed256c48829ffd"
+        }
+      }
+    }
+  ],
+  "listening": {
+    "id": "fr-tv5-francais-cambodge-2026-11-27",
+    "source": "https://apprendre.tv5monde.com/fr/exercices/a2-elementaire/le-francais-seduit-il-encore-au-cambodge",
+    "originalDate": "2026-11-27",
+    "level": "A2 as labelled by the provider for the learning material",
+    "evidence": "Matched the TV5MONDE series date and its first exercise video to the official matched French VTT. Original link and video file HTTPS response checked; no audio-quality check. No media, transcript, embedded player or provider exercises reproduced.",
+    "captionFileSha256": "7b3cbdbe1307bd30f7cd1f9c9ced3ab2f96693d2aa929a45da25ca3a91d0f695",
+    "independentReview": {
+      "maskedInputSha256": "24f1c3896255db359e7ad3e3fdeaa70b48164c4b0856eb2edc077654fdd73df4",
+      "answerIndices": [
+        2,
+        0,
+        3
+      ],
+      "cueRanges": [
+        "00:51–00:54",
+        "01:31–01:37",
+        "01:20–01:31"
+      ],
+      "catalogSha256": "de951b67e26e2030153a8f9e9628a985efd38e085584092f98db99e5ccc29791"
+    }
+  },
+  "deduplication": "No source, normalized body, series or story match in the published set, reserve or known prior checkpoints. Both exact source identities were first published November 27, after the November 7 missing-batch cutoff. Zero open pull requests verified via the repository pulls API. Older or uncertain overlapping drafts and the candidates target kept private and unchanged.",
+  "coverage": {
+    "reading": "One English B1 article. No other tier cleared the combined publication gates this round.",
+    "listening": "One French A2 source with three independently reviewed questions; no new EN/IT/DE entry this batch."
+  },
+  "prepublication": {
+    "automated": "47 harnesses — 490104 passed, 0 failed, 0 known issues",
+    "browser": [
+      "375px en: catalog and article; translation, both quizzes, evidence and lock/reset; exact data requests and no overflow",
+      "375px FR listening: catalog, exact deep link, outbound popup destination stub, no embed, unanswered/score/explanations/reset, no overflow or runtime error",
+      "1280px en: catalog and article; translation, both quizzes, evidence and lock/reset; exact data requests and no overflow",
+      "1280px FR listening: catalog, exact deep link, outbound popup destination stub, no embed, unanswered/score/explanations/reset, no overflow or runtime error"
+    ],
+    "boundary": "Private Chromium desktop and mobile emulation at tested widths. Links agreed with ordinary public HTTPS responses outside the UI test; no physical phone or publisher playback-quality claim."
+  }
+}
