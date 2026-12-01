@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-01-it-acqua-sotto-le-faglie",
+  "lang": "it",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s3",
+      "start": 17,
+      "answer": "frattura",
+      "options": [
+        "fratturata",
+        "fratturano",
+        "frattura",
+        "fratture"
+      ],
+      "explanation": "una 后要接阴性单数名词；frattura 在本文指岩石中的裂隙。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s5",
+      "start": 53,
+      "answer": "permanenti",
+      "options": [
+        "permanenti",
+        "permanente",
+        "permanenza",
+        "permangono"
+      ],
+      "explanation": "stazioni 是阴性复数；这里表示永久观测站，形容词写成 permanenti。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s7",
+      "start": 41,
+      "answer": "rilevano",
+      "options": [
+        "rileva",
+        "rilevare",
+        "rilevato",
+        "rilevano"
+      ],
+      "explanation": "主语 gli strumenti 是第三人称复数；rilevano 指仪器测量、读出数据。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s11",
+      "start": 54,
+      "answer": "confrontare",
+      "options": [
+        "confrontati",
+        "confrontare",
+        "confrontano",
+        "confrontate"
+      ],
+      "explanation": "rende più facile 后用不定式 confrontare，说的是比较记录更容易。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s12",
+      "start": 54,
+      "answer": "attribuire",
+      "options": [
+        "attribuiva",
+        "attribuite",
+        "attribuire",
+        "attribuito"
+      ],
+      "explanation": "per 后接不定式。attribuire A a B 是“把 A 归因于 B”。"
+    }
+  ]
+}

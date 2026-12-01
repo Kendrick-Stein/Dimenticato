@@ -3,6 +3,120 @@
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
     {
+      "id": "fr-tv5-loup-pollinisateur-2026-11-20",
+      "lang": "fr",
+      "title": "Éthiopie : un loup pollinisateur ?",
+      "titleZh": "埃塞俄比亚狼会帮花授粉吗？",
+      "provider": "TV5MONDE EDU · Regards sur l’actualité",
+      "url": "https://apprendre.tv5monde.com/fr/exercices/a2-elementaire/ethiopie-un-loup-pollinisateur",
+      "level": "A2",
+      "levelBasis": "provider",
+      "levelLabel": "原站练习标为 A2",
+      "kind": "lesson",
+      "addedAt": "2026-12-01",
+      "sourcePublishedAt": "2026-11-20",
+      "duration": "约 2 分 37 秒",
+      "evidenceStatus": "official_transcript",
+      "summaryZh": "跟着野生动物摄影师走进埃塞俄比亚巴莱山，听他如何从狼舔食花蜜这一行为发现新的研究线索。",
+      "guideZh": "从原站第一项进入视频。先听狼在做什么，再听摄影师如何协助当地团队。结尾留意：有观察证据，不等于研究已经证实。",
+      "verificationZh": "按原站播放器官方法语字幕核对题目；视频文件可访问，未验收音质。",
+      "vocabularyLabel": "听力关键词",
+      "vocabulary": [
+        {
+          "text": "le nectar",
+          "zh": "花蜜"
+        },
+        {
+          "text": "le pollen",
+          "zh": "花粉"
+        },
+        {
+          "text": "un cliché",
+          "zh": "一张照片"
+        },
+        {
+          "text": "préserver",
+          "zh": "保护、保全"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Pourquoi le photographe partage-t-il ses photos avec l’équipe locale ?",
+          "options": [
+            "Pour préparer un album destiné aux visiteurs du parc.",
+            "Pour aider à évaluer l’étendue du comportement observé.",
+            "Pour comparer ses images à celles de loups européens.",
+            "Pour compter les fleurs de la vallée à partir des photos."
+          ],
+          "answerIndex": 1,
+          "explanationZh": "01:09–01:16：他把照片分享给保护项目的当地团队，以便了解这种行为有多普遍。"
+        },
+        {
+          "id": "q2",
+          "prompt": "D’après le reportage, comment le loup pourrait-il aider la plante à se reproduire ?",
+          "options": [
+            "En laissant les graines près des points d’eau.",
+            "En faisant tomber les fleurs quand il passe.",
+            "En rapprochant les tiges lorsqu’il boit le nectar.",
+            "En transportant du pollen d’une fleur à l’autre."
+          ],
+          "answerIndex": 3,
+          "explanationZh": "00:53–01:00：报道说狼可能把花粉从一朵花带到另一朵花，帮助植物繁殖。条件式表示可能性。"
+        },
+        {
+          "id": "q3",
+          "prompt": "Qu’est-ce que le reportage dit à la fin sur le rôle du loup ?",
+          "options": [
+            "Il reste des recherches à mener pour confirmer ce rôle.",
+            "Les chercheurs ont déjà confirmé ce rôle dans plusieurs régions.",
+            "Ce rôle est maintenant expliqué par la taille des loups.",
+            "L’équipe a montré que seules les jeunes louves jouent ce rôle."
+          ],
+          "answerIndex": 0,
+          "explanationZh": "02:25–02:30：结尾说明，还需要更多研究来确认它是否确实发挥授粉作用。"
+        }
+      ]
+    },
+    {
+      "id": "de-logo-2026-11-30",
+      "lang": "de",
+      "title": "logo! vom Montag, 30. November 2026",
+      "titleZh": "《logo!》11 月 30 日儿童新闻",
+      "provider": "ZDFtivi · logo!",
+      "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-montag-30-november-2026-102",
+      "level": "B1",
+      "levelBasis": "editorial",
+      "levelLabel": "编辑估计 B1：德语母语儿童新闻",
+      "kind": "news",
+      "addedAt": "2026-12-01",
+      "sourcePublishedAt": "2026-11-30",
+      "evidenceStatus": "metadata_only",
+      "summaryZh": "这期节目有西班牙选举、麻疹科普、教师获奖、行进乐队和搬房子的故事。",
+      "guideZh": "打开 ZDF 原站选一则新闻听两遍。第一遍听出主角和事件，第二遍用两句德语复述。原站标注节目可观看至 2027 年 11 月 30 日。",
+      "verificationZh": "已核对这一期的日期、原站播放入口和节目提要；未逐段核对音频或字幕，所以本条仅导听。",
+      "vocabularyLabel": "听前词汇",
+      "vocabulary": [
+        {
+          "text": "die Wahl",
+          "zh": "选举"
+        },
+        {
+          "text": "die Masern",
+          "zh": "麻疹"
+        },
+        {
+          "text": "umziehen",
+          "zh": "搬家、迁移"
+        },
+        {
+          "text": "einen Preis bekommen",
+          "zh": "获得一个奖项"
+        }
+      ],
+      "questions": []
+    },
+    {
       "id": "it-rsi-facile-2026-11-30",
       "lang": "it",
       "title": "Notizie in lingua facile · 30 novembre 2026",

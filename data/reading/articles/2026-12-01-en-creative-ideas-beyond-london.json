@@ -1,0 +1,288 @@
+{
+  "schema": 1,
+  "id": "2026-12-01-en-creative-ideas-beyond-london",
+  "storyId": "govuk-dcms-creative-businesses-funding-2026-11-25",
+  "lang": "en",
+  "date": "2026-12-01",
+  "category": "work-economy",
+  "topics": [
+    "创意产业",
+    "技术与创业"
+  ],
+  "title": "Backing creative ideas beyond London",
+  "titleZh": "伦敦之外，创意企业怎么把点子做出来？",
+  "summaryZh": "英国用两种办法扶持创意产业：一个帮地方建合作网络，另一个帮入选企业试做新技术。读懂两笔钱各自去哪儿。",
+  "level": "B1",
+  "levelReason": "编辑估计 B1：文章用具体例子引出跨段比较，需要区分两项计划以及公告与成效。",
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "Department for Digital, Culture, Media and Sport / GOV.UK",
+    "author": "Department for Digital, Culture, Media and Sport and The Rt Hon Ian Murray MP",
+    "title": "UK creative businesses to benefit from funding package",
+    "url": "https://www.gov.uk/government/news/uk-creative-businesses-to-benefit-from-funding-package",
+    "publishedAt": "2026-11-25",
+    "lang": "en"
+  },
+  "license": {
+    "name": "Open Government Licence v3.0",
+    "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "attribution": "Contains public sector information from the Department for Digital, Culture, Media and Sport, 25 November 2026, licensed under the Open Government Licence v3.0. Educational adaptation and Chinese translation: Dimenticato.",
+  "adaptation": "2026 年 12 月 1 日整理。仅根据英国发布机构撰写的通稿叙述改编，不使用第三方引语或配图。开场游戏工作室和虚拟试衣是用于帮助理解的例子。",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "What does a small games studio need to turn an unusual idea into something people can play?",
+      "zh": "一家小型游戏工作室需要什么，才能把不寻常的创意变成真正能玩的游戏？",
+      "glosses": [
+        {
+          "surface": "studio",
+          "lemma": "studio",
+          "zh": "工作室"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "text": "Money is one part of the answer, but it may also need technical advice, somewhere to test its work and people to work with.",
+      "zh": "资金是答案的一部分，但它也可能需要技术建议、测试作品的地方和合作伙伴。",
+      "glosses": [
+        {
+          "surface": "advice",
+          "lemma": "advice",
+          "zh": "建议"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "On 25 November 2026, the UK government announced new support for creative businesses at a conference in Manchester.",
+      "zh": "2026 年 11 月 25 日，英国政府在曼彻斯特的一场会议上宣布了扶持创意企业的新举措。",
+      "glosses": [
+        {
+          "surface": "announced",
+          "lemma": "announce",
+          "zh": "宣布"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "The aim was to help creative businesses grow in more parts of the country, rather than mainly in London and the South East.",
+      "zh": "这些举措旨在帮助全国更多地区的创意企业成长，而不是主要集中在伦敦和英格兰东南部。",
+      "glosses": [
+        {
+          "surface": "aim",
+          "lemma": "aim",
+          "zh": "目标"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "One part of the plan puts £34 million into five groups known as creative industry clusters.",
+      "zh": "计划的其中一项，是向五个称为“创意产业集群”的团体投入 3,400 万英镑。",
+      "glosses": [
+        {
+          "surface": "clusters",
+          "lemma": "cluster",
+          "zh": "集群"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "A cluster brings universities, local organisations and companies together so that they can work on common problems.",
+      "zh": "一个集群把大学、地方机构和企业聚到一起，共同研究遇到的问题。",
+      "glosses": [
+        {
+          "surface": "common",
+          "lemma": "common",
+          "zh": "共同的"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "For example, one group will look at how films and television can encourage visitors to travel to the places they see on screen.",
+      "zh": "比如，其中一个集群将研究影视作品如何吸引观众到画面中的地方旅行。",
+      "glosses": [
+        {
+          "surface": "encourage",
+          "lemma": "encourage",
+          "zh": "鼓励、吸引"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "Another will work with publishers and freelancers to try out new products and explore ways to use artificial intelligence responsibly.",
+      "zh": "另一个集群将与出版商和自由职业者合作，试验新产品，探索负责任地使用人工智能的方法。",
+      "glosses": [
+        {
+          "surface": "publishers",
+          "lemma": "publisher",
+          "zh": "出版商"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "A separate scheme, called Next Wave, has awarded £10 million in support to 40 businesses developing creative technology.",
+      "zh": "另一项名为 Next Wave 的计划已向 40 家开发创意技术的企业授予总计 1,000 万英镑的资助。",
+      "glosses": [
+        {
+          "surface": "separate",
+          "lemma": "separate",
+          "zh": "单独的"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "Think of a tool that lets you see how clothes might look on you without going into a changing room.",
+      "zh": "比如，想象有个工具，无需走进试衣间，就能让你看看衣服穿在自己身上的样子。",
+      "glosses": [
+        {
+          "surface": "changing room",
+          "lemma": "changing room",
+          "zh": "试衣间"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "text": "That is one example of how technology can change what a creative business offers its customers.",
+      "zh": "这个例子说明，技术能改变创意企业向顾客提供的产品或体验。",
+      "glosses": [
+        {
+          "surface": "offers",
+          "lemma": "offer",
+          "zh": "提供"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "text": "For Next Wave projects, the participating businesses have to contribute at least 30 per cent of the cost.",
+      "zh": "对于 Next Wave 的项目，参与的企业必须至少承担 30% 的成本。",
+      "glosses": [
+        {
+          "surface": "contribute",
+          "lemma": "contribute",
+          "zh": "出资、贡献"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "text": "The announcement sets out new support, not proof that it has already produced jobs or successful products.",
+      "zh": "这份公告介绍的是新的扶持举措，并不证明它已经创造了就业或产出了成功的产品。",
+      "glosses": [
+        {
+          "surface": "proof",
+          "lemma": "proof",
+          "zh": "证据"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "text": "The two programmes also address different needs: the clusters build partnerships, while Next Wave backs selected businesses with projects of their own.",
+      "zh": "两项计划满足的需求也不同：产业集群建立合作关系，Next Wave 则支持入选企业开展自己的项目。",
+      "glosses": [
+        {
+          "surface": "partnerships",
+          "lemma": "partnership",
+          "zh": "合作关系"
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "text": "For a small studio, this is the difference between finding partners and paying for a particular project.",
+      "zh": "对小型工作室来说，这正是寻找合作伙伴与为一个具体项目支付开支的区别。",
+      "glosses": [
+        {
+          "surface": "particular",
+          "lemma": "particular",
+          "zh": "具体的"
+        }
+      ]
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "sentenceId": "s2",
+        "text": "advice",
+        "zh": "建议"
+      },
+      {
+        "sentenceId": "s3",
+        "text": "announced",
+        "zh": "宣布"
+      },
+      {
+        "sentenceId": "s5",
+        "text": "clusters",
+        "zh": "集群"
+      },
+      {
+        "sentenceId": "s7",
+        "text": "encourage",
+        "zh": "鼓励、吸引"
+      },
+      {
+        "sentenceId": "s9",
+        "text": "separate",
+        "zh": "单独的"
+      },
+      {
+        "sentenceId": "s12",
+        "text": "contribute",
+        "zh": "出资、贡献"
+      },
+      {
+        "sentenceId": "s14",
+        "text": "partnerships",
+        "zh": "合作关系"
+      }
+    ],
+    "phrases": [
+      {
+        "sentenceId": "s4",
+        "text": "rather than",
+        "zh": "而不是"
+      },
+      {
+        "sentenceId": "s8",
+        "text": "try out",
+        "zh": "试用；试验"
+      },
+      {
+        "sentenceId": "s12",
+        "text": "at least",
+        "zh": "至少"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s7",
+        "note": "encourage somebody to do something：鼓励某人做某事。"
+      },
+      {
+        "sentenceId": "s14",
+        "note": "这里 while 表示对照，并不是“当……时”。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "What shared facilities or advice would help a small creative business in your area?",
+        "zh": "对你所在地区的小型创意企业来说，哪些共享设施或建议最有帮助？"
+      }
+    ]
+  }
+}

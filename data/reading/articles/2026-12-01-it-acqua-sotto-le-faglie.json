@@ -1,0 +1,288 @@
+{
+  "schema": 1,
+  "id": "2026-12-01-it-acqua-sotto-le-faglie",
+  "storyId": "ingv-rete-idrogeochimica-infrastruttura-2026-11-30",
+  "lang": "it",
+  "date": "2026-12-01",
+  "category": "environment",
+  "topics": [
+    "地下水",
+    "地震监测"
+  ],
+  "title": "Che cosa ci racconta l’acqua vicino alle faglie?",
+  "titleZh": "断层附近的地下水，能告诉我们什么？",
+  "summaryZh": "意大利地震研究机构已建成 129 个观测站。看看它怎样测量地下水，以及为什么一个异常读数不能说明地震快来了。",
+  "level": "B1",
+  "levelReason": "编辑估计 B1：以短段落解释监测过程，含少量有注释的术语，需理解方法对照和因果关系。",
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "INGV Ufficio Stampa",
+    "author": "Istituto Nazionale di Geofisica e Vulcanologia",
+    "title": "INGV | La Rete Idrogeochimica diventa infrastruttura nazionale: il 3 dicembre la presentazione nella Sezione di Palermo",
+    "url": "https://www.ingv.it/stampa-urp/ufficio-stampa/comunicati-stampa/ingv-la-rete-idrogeochimica-diventa-infrastruttura-nazionale-il-3-dicembre-la-presentazione-nella-sezione-di-palermo",
+    "publishedAt": "2026-11-30",
+    "lang": "it"
+  },
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": "Fonte: Istituto Nazionale di Geofisica e Vulcanologia (INGV), 30 novembre 2026, CC BY 4.0. Adattamento didattico e traduzione in cinese: Dimenticato.",
+  "adaptation": "2026 年 12 月 1 日整理。只根据 INGV 官方原创文字分级改写并加中译，不复用原文引语和图片。第 3 句是教学释义。",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "Che cosa può raccontarci l’acqua che scorre sotto i nostri piedi?",
+      "zh": "在脚下流动的水能告诉我们什么？",
+      "glosses": [
+        {
+          "surface": "scorre",
+          "lemma": "scorrere",
+          "zh": "流动"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "text": "Per studiare il legame tra i fluidi sotterranei e i terremoti, l’Istituto Nazionale di Geofisica e Vulcanologia (INGV) osserva l’acqua vicino alle principali faglie attive.",
+      "zh": "为了研究地下流体和地震的关系，意大利国家地球物理与火山学研究所（INGV）监测主要活动断层附近的水。",
+      "glosses": [
+        {
+          "surface": "faglie",
+          "lemma": "faglia",
+          "zh": "断层"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "Una faglia è una frattura nella crosta terrestre lungo la quale le rocce si possono spostare.",
+      "zh": "断层是地壳中的一个破裂面，岩石可以沿这个面相对移动。",
+      "glosses": [
+        {
+          "surface": "frattura",
+          "lemma": "frattura",
+          "zh": "破裂、裂隙"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "Il 3 dicembre 2026, a Palermo, l’INGV presenterà la sua Rete Idrogeochimica come infrastruttura nazionale dell’Istituto.",
+      "zh": "2026 年 12 月 3 日，INGV 将在巴勒莫介绍本机构的全国性基础设施：水文地球化学监测网。",
+      "glosses": [
+        {
+          "surface": "infrastruttura",
+          "lemma": "infrastruttura",
+          "zh": "基础设施"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "Non si parte da zero: la rete conta già 129 stazioni permanenti distribuite lungo la penisola italiana.",
+      "zh": "这并不是从零开始：监测网已有 129 座永久观测站，遍布意大利半岛。",
+      "glosses": [
+        {
+          "surface": "permanenti",
+          "lemma": "permanente",
+          "zh": "永久的"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "Le diverse sedi dell’INGV hanno collaborato alla scelta dei luoghi e all’installazione degli strumenti.",
+      "zh": "INGV 的多个分部参与了选址和仪器安装。",
+      "glosses": [
+        {
+          "surface": "installazione",
+          "lemma": "installazione",
+          "zh": "安装"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "Nei pozzi e nelle sorgenti gli strumenti rilevano il livello dell’acqua, la sua temperatura e la sua capacità di condurre elettricità.",
+      "zh": "在水井和泉眼，仪器测量水位、水温和水的导电能力。",
+      "glosses": [
+        {
+          "surface": "rilevano",
+          "lemma": "rilevare",
+          "zh": "测量"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "Le stazioni registrano anche informazioni sul tempo atmosferico.",
+      "zh": "各观测站也记录气象信息。",
+      "glosses": [
+        {
+          "surface": "atmosferico",
+          "lemma": "atmosferico",
+          "zh": "气象的"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "In alcune stazioni ci sono sensori che misurano quanta anidride carbonica è presente nell’acqua; altri siti seguono invece le emissioni dello stesso gas dal suolo.",
+      "zh": "部分站点配有传感器，测量水中的二氧化碳含量；另一些站点则监测这种气体从土壤中的排放。",
+      "glosses": [
+        {
+          "surface": "suolo",
+          "lemma": "suolo",
+          "zh": "土壤、地面"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "Le misurazioni non restano nei singoli punti di osservazione: i dati arrivano in modo continuo alla sede di Palermo, dove vengono raccolti e preparati per la distribuzione.",
+      "zh": "测量结果不会留在各观测点：数据持续传到巴勒莫分部，由那里收集、整理，以供分发。",
+      "glosses": [
+        {
+          "surface": "distribuzione",
+          "lemma": "distribuzione",
+          "zh": "分发"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "text": "Misurare sempre con lo stesso metodo rende più facile confrontare le registrazioni di luoghi diversi nel tempo.",
+      "zh": "一直用同一种方法测量，更容易比较不同地点不同时期的记录。",
+      "glosses": [
+        {
+          "surface": "confrontare",
+          "lemma": "confrontare",
+          "zh": "比较"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "text": "Se una misura cambia, quel dato da solo non basta per attribuire il cambiamento a ciò che succede sotto terra.",
+      "zh": "如果某项读数变了，单凭这一点，还不能把变化归因于地下发生的过程。",
+      "glosses": [
+        {
+          "surface": "attribuire",
+          "lemma": "attribuire",
+          "zh": "归因于"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "text": "Per esempio, bisogna distinguere i possibili segnali legati alla crosta dalle variazioni dovute alle stagioni o al meteo.",
+      "zh": "例如，要区分可能与地壳有关的信号和季节或天气造成的波动。",
+      "glosses": [
+        {
+          "surface": "dovute",
+          "lemma": "dovuto",
+          "zh": "由……造成的"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "text": "L’obiettivo è capire meglio quale ruolo abbiano i fluidi nei processi che portano ai terremoti; l’annuncio non presenta la rete come uno strumento per dire quando ci sarà il prossimo sisma.",
+      "zh": "目标是更好地理解流体在地震形成过程中发挥的作用；公告没有把监测网描述成预测下一次地震何时发生的工具。",
+      "glosses": [
+        {
+          "surface": "sisma",
+          "lemma": "sisma",
+          "zh": "地震"
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "text": "Per capire il valore di questa rete, quindi, conviene pensare a un archivio di misure e non a un allarme immediato.",
+      "zh": "所以，要理解监测网的价值，可以把它想成一个积累观测记录的档案库，而不是即时预警器。",
+      "glosses": [
+        {
+          "surface": "archivio",
+          "lemma": "archivio",
+          "zh": "档案库"
+        }
+      ]
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "frattura",
+        "zh": "破裂、裂隙",
+        "sentenceId": "s3"
+      },
+      {
+        "text": "permanenti",
+        "zh": "永久的",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "rilevano",
+        "zh": "测量",
+        "sentenceId": "s7"
+      },
+      {
+        "text": "confrontare",
+        "zh": "比较",
+        "sentenceId": "s11"
+      },
+      {
+        "text": "attribuire",
+        "zh": "归因于",
+        "sentenceId": "s12"
+      },
+      {
+        "text": "faglie",
+        "zh": "断层",
+        "sentenceId": "s2"
+      },
+      {
+        "text": "sisma",
+        "zh": "地震",
+        "sentenceId": "s14"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "Non si parte da zero",
+        "zh": "并不是从零开始",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "in modo continuo",
+        "zh": "持续不断地",
+        "sentenceId": "s10"
+      },
+      {
+        "text": "da solo",
+        "zh": "单凭它；仅它一个",
+        "sentenceId": "s12"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s12",
+        "note": "non basta… per… 表示“仅凭……不足以……”。"
+      },
+      {
+        "sentenceId": "s14",
+        "note": "quale ruolo abbiano 是间接疑问；abbiano 是 avere 的虚拟式。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "Perché è utile misurare la stessa cosa per molto tempo invece di guardare solo un dato?",
+        "zh": "为什么长期反复测量同一项指标，比只看一次读数更有用？"
+      }
+    ]
+  }
+}

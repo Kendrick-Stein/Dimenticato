@@ -2,6 +2,23 @@
   "schema": 1,
   "articles": [
     {
+      "id": "2026-12-01-it-acqua-sotto-le-faglie",
+      "lang": "it",
+      "date": "2026-12-01",
+      "title": "Che cosa ci racconta l’acqua vicino alle faglie?",
+      "titleZh": "断层附近的地下水，能告诉我们什么？",
+      "summaryZh": "意大利地震研究机构已建成 129 个观测站。看看它怎样测量地下水，以及为什么一个异常读数不能说明地震快来了。",
+      "level": "B1",
+      "category": "environment",
+      "topics": [
+        "地下水",
+        "地震监测"
+      ],
+      "sourceLang": "it",
+      "sourcePublishedAt": "2026-11-30",
+      "contentType": "native-adaptation"
+    },
+    {
       "id": "2026-11-30-en-art-on-everyday-walls",
       "lang": "en",
       "date": "2026-11-30",
@@ -50,6 +67,23 @@
       ],
       "sourceLang": "fr",
       "sourcePublishedAt": "2026-11-26",
+      "contentType": "native-adaptation"
+    },
+    {
+      "id": "2026-12-01-en-creative-ideas-beyond-london",
+      "lang": "en",
+      "date": "2026-12-01",
+      "title": "Backing creative ideas beyond London",
+      "titleZh": "伦敦之外，创意企业怎么把点子做出来？",
+      "summaryZh": "英国用两种办法扶持创意产业：一个帮地方建合作网络，另一个帮入选企业试做新技术。读懂两笔钱各自去哪儿。",
+      "level": "B1",
+      "category": "work-economy",
+      "topics": [
+        "创意产业",
+        "技术与创业"
+      ],
+      "sourceLang": "en",
+      "sourcePublishedAt": "2026-11-25",
       "contentType": "native-adaptation"
     },
     {

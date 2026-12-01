@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-01-en-creative-ideas-beyond-london",
+  "lang": "en",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "main-idea",
+      "prompt": "What is the main difference between the two programmes described?",
+      "promptZh": "文中的两项计划主要区别是什么？",
+      "options": [
+        "One supports projects in film and TV, while the other works only on video games.",
+        "One brings several organisations together, while the other backs projects run by selected businesses.",
+        "One funds places in London, while the other moves businesses outside the city.",
+        "One pays the cost of doing research, while the other supports people looking for creative jobs."
+      ],
+      "answerIndex": 1,
+      "evidence": [
+        "s5",
+        "s6",
+        "s9",
+        "s14"
+      ],
+      "explanationZh": "集群把多个机构联起来；Next Wave 支持入选企业开展项目。"
+    },
+    {
+      "id": "q2",
+      "kind": "detail",
+      "prompt": "Which activity belongs to one of the five clusters?",
+      "promptZh": "以下哪一项是五个集群之一正在规划的活动？",
+      "options": [
+        "Offering the 40 firms the same online sales platform.",
+        "Opening changing rooms for visitors to the conference.",
+        "Producing a film about the businesses in Next Wave.",
+        "Exploring travel connected with places seen in films and television."
+      ],
+      "answerIndex": 3,
+      "evidence": [
+        "s5",
+        "s7"
+      ],
+      "explanationZh": "第 7 句里，相关集群研究影视内容如何带动旅游。"
+    },
+    {
+      "id": "q3",
+      "kind": "inference",
+      "prompt": "A selected company says its Next Wave project will cost £200,000; what is the minimum it must contribute?",
+      "promptZh": "一家入选企业说 Next Wave 项目将花费 20 万英镑。根据文章，该企业至少要承担多少？",
+      "options": [
+        "It will need to contribute at least £60,000.",
+        "It will need to contribute exactly £140,000.",
+        "It can choose whether to contribute to the cost.",
+        "It will contribute only if the new product makes money."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s9",
+        "s12"
+      ],
+      "explanationZh": "至少承担成本的 30%，即 £200,000 × 30% = £60,000。"
+    },
+    {
+      "id": "q4",
+      "kind": "detail",
+      "prompt": "What does the article NOT claim about the funding?",
+      "promptZh": "关于这笔扶持资金，哪一项不是文章声称的？",
+      "options": [
+        "The funds are intended to support businesses beyond London and the South East.",
+        "The plan includes support for groups that connect different organisations.",
+        "The announced support has already led to jobs and successful products.",
+        "Next Wave is one scheme for businesses developing creative technology."
+      ],
+      "answerIndex": 2,
+      "evidence": [
+        "s3",
+        "s4",
+        "s6",
+        "s9",
+        "s13"
+      ],
+      "explanationZh": "第 13 句刻意区分支持计划与已经实现的结果。其余选项都属于文章转述的计划。"
+    }
+  ]
+}

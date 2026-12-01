@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-01-it-acqua-sotto-le-faglie",
+  "lang": "it",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "main-idea",
+      "prompt": "Perché l’INGV raccoglie queste misure vicino alle faglie?",
+      "promptZh": "为什么 INGV 要在断层附近收集这些测量数据？",
+      "options": [
+        "Per stabilire quali sorgenti forniscono acqua potabile.",
+        "Per studiare il rapporto tra i fluidi sotterranei e i terremoti.",
+        "Per classificare i pozzi secondo la loro profondità.",
+        "Per verificare come il terreno risponde alle opere di costruzione."
+      ],
+      "answerIndex": 1,
+      "evidence": [
+        "s2",
+        "s14"
+      ],
+      "explanationZh": "研究的是地下流体与地震形成过程的关系；不是评价饮水水质或施工。"
+    },
+    {
+      "id": "q2",
+      "kind": "detail",
+      "prompt": "Che cosa succede alle misurazioni dopo la raccolta nelle stazioni?",
+      "promptZh": "各站完成测量后，数据如何处理？",
+      "options": [
+        "Vengono raccolte a Palermo dopo la fine di ogni stagione.",
+        "Restano nei singoli siti fino alla visita dei ricercatori.",
+        "Arrivano a Palermo soltanto quando il valore cambia.",
+        "Passano con continuità dalle stazioni alla sede di Palermo."
+      ],
+      "answerIndex": 3,
+      "evidence": [
+        "s10"
+      ],
+      "explanationZh": "数据持续发送到巴勒莫，不是等数值变化或一个季节结束才汇总。"
+    },
+    {
+      "id": "q3",
+      "kind": "inference",
+      "prompt": "Un sensore dà un valore insolito dopo un periodo di pioggia. Che cosa suggerisce il testo di fare prima di interpretarlo?",
+      "promptZh": "下了一段时间雨后，传感器读数异常。文中提示，在解释读数前应该先做什么？",
+      "options": [
+        "Valutare se la variazione può dipendere dalle condizioni meteorologiche.",
+        "Contare gli strumenti già installati vicino alla faglia osservata.",
+        "Usare il nuovo valore per fissare la data probabile di un sisma.",
+        "Confrontare soltanto il numero delle stazioni nelle due regioni."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s12",
+        "s13"
+      ],
+      "explanationZh": "不能凭一个异常值归因；应先考虑雨等气象因素。"
+    },
+    {
+      "id": "q4",
+      "kind": "cause",
+      "prompt": "A che serve adottare lo stesso metodo di misurazione nei vari siti?",
+      "promptZh": "不同站点用同一种方法测量，有什么用？",
+      "options": [
+        "A trasmettere i dati alla stessa ora dopo ogni misura.",
+        "A far sì che i valori raccolti siano uguali in tutti i siti.",
+        "A rendere confrontabili i dati presi in luoghi e momenti diversi.",
+        "A sostituire nei pozzi le misure fisiche con dati sul meteo."
+      ],
+      "answerIndex": 2,
+      "evidence": [
+        "s11"
+      ],
+      "explanationZh": "统一方法是为了能比较不同地点、不同时期的观测，不是为了让读数相等。"
+    }
+  ]
+}

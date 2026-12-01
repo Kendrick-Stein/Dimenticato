@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-01-en-creative-ideas-beyond-london",
+  "lang": "en",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s3",
+      "start": 39,
+      "answer": "announced",
+      "options": [
+        "announcing",
+        "announces",
+        "announced",
+        "announcement"
+      ],
+      "explanation": "过去的具体日期及句子结构要求谓语用 announced。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s7",
+      "start": 65,
+      "answer": "encourage",
+      "options": [
+        "encourage",
+        "encouraged",
+        "encourages",
+        "encouraging"
+      ],
+      "explanation": "情态动词 can 后用动词原形 encourage。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s9",
+      "start": 2,
+      "answer": "separate",
+      "options": [
+        "shared",
+        "separate",
+        "previous",
+        "temporary"
+      ],
+      "explanation": "separate 指另一项独立计划，不能和上文的集群计划当成一项。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s12",
+      "start": 61,
+      "answer": "contribute",
+      "options": [
+        "contributing",
+        "contributed",
+        "contribution",
+        "contribute"
+      ],
+      "explanation": "have to 后接动词原形；这里 contribute 指承担一部分费用。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s14",
+      "start": 68,
+      "answer": "partnerships",
+      "options": [
+        "partnerships",
+        "assignments",
+        "budgets",
+        "audiences"
+      ],
+      "explanation": "build partnerships 指建立合作关系，回扣高校、地方机构和企业一起解决问题。"
+    }
+  ]
+}
