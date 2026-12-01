@@ -3,6 +3,48 @@
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
     {
+      "id": "it-rsi-facile-2026-12-01",
+      "lang": "it",
+      "title": "Notizie in lingua facile · 1 dicembre 2026",
+      "titleZh": "RSI 简明新闻｜12 月 1 日词汇与表达",
+      "provider": "RSI · Rete Uno",
+      "url": "https://www.rsi.ch/rete-uno/programmi/informazione/notizie-in-lingua-facile/Notizie-in-lingua-facile--4209264.html",
+      "level": "未分级",
+      "levelBasis": "editorial",
+      "levelLabel": "简明意语新闻 · 非 CEFR 分级",
+      "kind": "news",
+      "addedAt": "2026-12-01",
+      "sourcePublishedAt": "2026-12-01",
+      "duration": "约 2 分钟",
+      "evidenceStatus": "metadata_only",
+      "guideZh": "下面是本期值得记的词和表达。到 RSI 原站收听音频；往播放器下方滑，从「Ticino e Grigioni Italiano」开始就是文字稿。",
+      "verificationZh": "核对了 RSI 官方单集日期、时长、录音入口和意大利语稿件。未核验播放或音质；仅提供官方链接及词语释义。",
+      "vocabularyLabel": "原站稿件中的词",
+      "vocabulary": [
+        {
+          "text": "la sessione invernale",
+          "zh": "冬季会期"
+        },
+        {
+          "text": "far parte di",
+          "zh": "是……的一员；隶属于……"
+        },
+        {
+          "text": "l’imposta sul valore aggiunto",
+          "zh": "增值税，缩写为 IVA"
+        },
+        {
+          "text": "il preventivo",
+          "zh": "预算；在报价语境也可指估价单"
+        },
+        {
+          "text": "incassare",
+          "zh": "收取款项；取得收入"
+        }
+      ],
+      "questions": []
+    },
+    {
       "id": "fr-tv5-loup-pollinisateur-2026-11-20",
       "lang": "fr",
       "title": "Éthiopie : un loup pollinisateur ?",
