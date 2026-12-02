@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-02",
+  "baseline": "4b273a0872f0d1b345070f1ecf3c302cc1579c45",
+  "status": "passed-editorial-technical-and-private-browser-prepublication-gates",
+  "reading": [
+    {
+      "id": "2026-12-02-fr-compter-la-culture",
+      "storyId": "culture-gouv-scenes-en-chiffres-first-edition-2026-11-30",
+      "source": "https://www.culture.gouv.fr/presse/communiques-de-presse/le-ministere-de-la-culture-publie-scenes-en-chiffres-2026-un-panorama-inedit-du-spectacle-vivant-et-des-arts-visuels-en-france",
+      "originalDate": "2026-11-30",
+      "level": "B1 (editorial estimate)",
+      "bodyWords": 300,
+      "pairedSentences": 15,
+      "rights": "Ministry-produced original French prose; CC BY-SA 3.0 FR, legal notice §§4.3.1(a), 4.3.2. Same license for pedagogical adaptation and Chinese translation. https://www.culture.gouv.fr/mentions-legales",
+      "notes": "Refined p3 distractor and q4 scenario, corrected translations s8 and s15; independently rechecked the revised mask. Scope excludes media, partner works, underlying monograph and unattributed raw counts. The three visits are illustrative; value added definition is a teaching note.",
+      "independentReview": {
+        "maskedInputSha256": "3196facc05d69552916fa6d079bedcb40645f52e03f0b92d101d8b3b1d11d1c3",
+        "practiceAnswerIndices": [
+          1,
+          3,
+          0,
+          2,
+          1
+        ],
+        "comprehensionAnswerIndices": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "examinerEvidence": [
+          [
+            "s2",
+            "s15"
+          ],
+          [
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ],
+          [
+            "s12",
+            "s13"
+          ],
+          [
+            "s14"
+          ]
+        ],
+        "exactSha256": {
+          "articles": "956c54fb5399a2b19294ce5e28a5570f7b20f4e6f31497dfec75a3b76979969a",
+          "practice": "3bcba00ed9b74e032fab2285f0493a21307061e0543eb4d3e354cb691f389532",
+          "comprehension": "b87603a11005eba037548c452192dd7484bdcdad351b1a3498df7ae857dac8c2"
+        }
+      }
+    },
+    {
+      "id": "2026-12-02-it-dopo-la-diagnosi",
+      "storyId": "istat-minori-certificazione-disabilita-2024-2026-12-01",
+      "source": "https://www.istat.it/comunicato-stampa/bambini-e-ragazzi-con-certificazione-di-disabilita-anno-2024/",
+      "originalDate": "2026-12-01",
+      "level": "A2 (editorial estimate)",
+      "bodyWords": 175,
+      "pairedSentences": 10,
+      "rights": "Istat-produced Italian prose; CC BY 4.0, article license exception not indicated. https://www.istat.it/note-legali/",
+      "notes": "Clarified s8 and q3 as one or more unfulfilled needed visits, not zero visits; simplified s7 to access rather than start/continuation, and used gender-parallel p5 distractors. Independent masked recheck passed; fixed one gloss lemma without changing sentences or questions. Scope is Istat prose, not quoted definitions, logos, PDF or clinical advice.",
+      "independentReview": {
+        "maskedInputSha256": "cf72370b9f58c9006316efe7eaed651a13a25fb523fc9897be21bd0e47ad0153",
+        "practiceAnswerIndices": [
+          0,
+          2,
+          3,
+          1,
+          2
+        ],
+        "comprehensionAnswerIndices": [
+          1,
+          3,
+          0
+        ],
+        "examinerEvidence": [
+          [
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9",
+            "s10"
+          ],
+          [
+            "s6"
+          ],
+          [
+            "s8"
+          ]
+        ],
+        "exactSha256": {
+          "articles": "a99e6480662105cdf458ca501e32bcc6cb07dfd97e1579a462543745a881a107",
+          "practice": "d474f8a6bf9522342808d8b1b03a0b55a3ee1a5d3382b458d7dbbe175d85da3d",
+          "comprehension": "c57a352eb0cb747a615079592a559c1c6c5766887b7463c240cea4de3c8d9e10"
+        }
+      }
+    }
+  ],
+  "listening": [
+    {
+      "id": "de-nachrichtenleicht-2026-12-01",
+      "url": "https://www.deutschlandfunk.de/nl-podcast-01-12-102.html",
+      "date": "2026-12-01",
+      "duration": "04:57",
+      "catalogSha256": "dd226e8f344c8e7d014b3abf9087b874458796265a4a8935370f6b629d2b684e",
+      "rights": "External official link only; original guide and independent topic vocabulary, no copied/rehosted audio or text",
+      "evidence": "Official date byline 2026-12-01 and archive confirm the year despite a title typo. The episode MP3 was acquired ordinarily and fully decoded in private, 296.933938 seconds. No listening or transcript evaluation; no quiz."
+    }
+  ],
+  "dedup": "Searched current main published reading/listening, exact URL/IDs/story families and editorial candidate/review records; no matching article/episode. No open PR. Originals postdate known missing November batches. ZDF December 1 contains the same Ford story and was omitted; Advent clip overlap with full bulletins not cleared. No historical rewrites.",
+  "withheld": [
+    "Reading: missing other tiers/languages; UK buses DfT author outside approved publisher registry; ENIC speech reserve pending reuse/adjacent-topic check; DE reserve not cleared.",
+    "Listening: no independently verified new IT/FR/EN entries selected; separate RSI series untouched."
+  ],
+  "gates": {
+    "full": "47 harnesses — 490478 passed, 0 failed, 0 known issues",
+    "privateBrowser": [
+      "375px fr: catalog and article; translation, both quizzes, evidence and lock/reset; exact data requests and no overflow",
+      "375px it: catalog and article; translation, both quizzes, evidence and lock/reset; exact data requests and no overflow",
+      "375px DE listening: guide-only, exact outbound popup destination stub, no phantom quiz or overflow",
+      "1280px fr: catalog and article; translation, both quizzes, evidence and lock/reset; exact data requests and no overflow",
+      "1280px it: catalog and article; translation, both quizzes, evidence and lock/reset; exact data requests and no overflow",
+      "1280px DE listening: guide-only, exact outbound popup destination stub, no phantom quiz or overflow"
+    ]
+  }
+}

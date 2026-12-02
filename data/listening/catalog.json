@@ -1,7 +1,42 @@
 {
-  "verifiedAt": "2026-11-27",
+  "verifiedAt": "2026-12-02",
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
+    {
+      "id": "de-nachrichtenleicht-2026-12-01",
+      "lang": "de",
+      "title": "Nachrichtenleicht vom 1. Dezember 2026",
+      "titleZh": "德国简明新闻：福特科隆工厂",
+      "provider": "Deutschlandfunk · Nachrichtenleicht",
+      "url": "https://www.deutschlandfunk.de/nl-podcast-01-12-102.html",
+      "level": "未分级",
+      "levelBasis": "editorial",
+      "levelLabel": "简明德语新闻 · 非 CEFR 分级",
+      "kind": "news",
+      "addedAt": "2026-12-02",
+      "sourcePublishedAt": "2026-12-01",
+      "duration": "04:57",
+      "evidenceStatus": "metadata_only",
+      "summaryZh": "选听本期福特将停止在科隆生产汽车的消息。",
+      "guideZh": "先听出地名和公司名，再听一次，试着抓住说的是现在的情况还是未来的变化。听完用德语补全一句：In Köln wird Ford … 下列词语是主题预习，不保证都出现在录音里。",
+      "verificationZh": "已核对电台原站发布日期、提要和时长；官方音频可获取并解码，未逐句核对录音。本条仅导听，不设理解题。",
+      "vocabularyLabel": "主题预习词",
+      "vocabulary": [
+        {
+          "text": "das Werk",
+          "zh": "工厂"
+        },
+        {
+          "text": "die Produktion",
+          "zh": "生产"
+        },
+        {
+          "text": "die Produktion einstellen",
+          "zh": "停止生产"
+        }
+      ],
+      "questions": []
+    },
     {
       "id": "it-rsi-facile-2026-12-01",
       "lang": "it",

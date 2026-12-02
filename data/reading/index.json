@@ -2,6 +2,40 @@
   "schema": 1,
   "articles": [
     {
+      "id": "2026-12-02-it-dopo-la-diagnosi",
+      "lang": "it",
+      "date": "2026-12-02",
+      "title": "Una visita difficile da ottenere",
+      "titleZh": "孩子需要看专科，预约为什么这么难？",
+      "summaryZh": "从预约、等待到确诊后能否继续治疗，意大利国家统计局调查了持有残障证明的少年儿童家庭遇到的困难。",
+      "level": "A2",
+      "category": "society",
+      "topics": [
+        "医疗服务",
+        "家庭生活"
+      ],
+      "sourceLang": "it",
+      "sourcePublishedAt": "2026-12-01",
+      "contentType": "native-adaptation"
+    },
+    {
+      "id": "2026-12-02-fr-compter-la-culture",
+      "lang": "fr",
+      "date": "2026-12-02",
+      "title": "Comment compter la vie culturelle ?",
+      "titleZh": "文化生活，怎么用数字来衡量？",
+      "summaryZh": "问卷里的观众、票务系统里的入场人次、场馆支持的艺术家：法国文化部的报告把哪些数字放在了一起？",
+      "level": "B1",
+      "category": "culture",
+      "topics": [
+        "现场演出",
+        "文化统计"
+      ],
+      "sourceLang": "fr",
+      "sourcePublishedAt": "2026-11-30",
+      "contentType": "native-adaptation"
+    },
+    {
       "id": "2026-12-01-it-acqua-sotto-le-faglie",
       "lang": "it",
       "date": "2026-12-01",

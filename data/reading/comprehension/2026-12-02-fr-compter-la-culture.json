@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-02-fr-compter-la-culture",
+  "lang": "fr",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "main-idea",
+      "prompt": "Pourquoi le document met-il en regard plusieurs types de chiffres ?",
+      "promptZh": "为什么报告要把多种类型的数据放在一起？",
+      "options": [
+        "Pour établir un classement des villes selon le nombre de salles.",
+        "Pour comparer les prix pratiqués par différents établissements.",
+        "Pour décrire à la fois la création, la diffusion et les pratiques du public.",
+        "Pour estimer le budget nécessaire pour construire de nouvelles salles."
+      ],
+      "answerIndex": 2,
+      "evidence": [
+        "s5",
+        "s7",
+        "s11",
+        "s15"
+      ],
+      "explanationZh": "报告既关注创作和作品呈现，也关注公众如何参与。"
+    },
+    {
+      "id": "q2",
+      "kind": "inference",
+      "prompt": "Une personne a assisté à trois spectacles : comment lire les deux sources ?",
+      "promptZh": "同一个人看了三场演出，该如何解读两类数据？",
+      "options": [
+        "La billetterie peut compter trois entrées et l’enquête une personne qui répond oui.",
+        "La billetterie peut compter une entrée et l’enquête trois personnes qui répondent oui.",
+        "La billetterie et l’enquête comptent toutes les deux une seule entrée.",
+        "La billetterie et l’enquête comptent toutes les deux trois personnes."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s5",
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "explanationZh": "问卷记录一个人的回答；票务数据可以记录同一人的多次入场。"
+    },
+    {
+      "id": "q3",
+      "kind": "detail",
+      "prompt": "Quel soutien peut intervenir avant la rencontre d’une œuvre avec son public ?",
+      "promptZh": "以下哪一种支持可以发生在作品与观众见面之前？",
+      "options": [
+        "Relever les réponses des spectateurs à une enquête.",
+        "Compter les visites d’une exposition ouverte.",
+        "Comparer la fréquentation de deux représentations.",
+        "Donner à un artiste un lieu de travail en résidence."
+      ],
+      "answerIndex": 3,
+      "evidence": [
+        "s11",
+        "s12",
+        "s13"
+      ],
+      "explanationZh": "提供驻留创作空间发生在作品被观众看到之前。"
+    },
+    {
+      "id": "q4",
+      "kind": "inference",
+      "prompt": "Deux régions ont autant de salles l’une que l’autre. Que peut encore montrer la carte ?",
+      "promptZh": "两个地区的场馆数量相同，分布图还能告诉我们什么？",
+      "options": [
+        "Si les salles attirent autant de spectateurs dans les deux régions.",
+        "Si les salles sont concentrées dans une ville ou réparties entre plusieurs.",
+        "Si les salles programment les mêmes types de spectacles.",
+        "Si les salles des deux régions reçoivent le même niveau d’aide."
+      ],
+      "answerIndex": 1,
+      "evidence": [
+        "s14"
+      ],
+      "explanationZh": "总数说明有多少家，地图还告诉我们它们分布在哪里。"
+    }
+  ]
+}

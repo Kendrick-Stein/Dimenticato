@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-02-it-dopo-la-diagnosi",
+  "lang": "it",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s3",
+      "start": 40,
+      "answer": "pubblicato",
+      "options": [
+        "pubblicato",
+        "pubblicare",
+        "pubblicava",
+        "pubblicati"
+      ],
+      "explanation": "ha 后接过去分词；这里不与后置宾语 i risultati 配合。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s5",
+      "start": 84,
+      "answer": "vicino",
+      "options": [
+        "vicina",
+        "vicini",
+        "vicino",
+        "vicine"
+      ],
+      "explanation": "vicino a casa 表示离家近；此处不使用阴性或复数形式。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s6",
+      "start": 104,
+      "answer": "lunga",
+      "options": [
+        "lungo",
+        "lunghe",
+        "lunghi",
+        "lunga"
+      ],
+      "explanation": "l’attesa 是阴性单数，表语形容词用 lunga。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s8",
+      "start": 151,
+      "answer": "bisogno",
+      "options": [
+        "bisogni",
+        "bisogno",
+        "bisogna",
+        "bisognoso"
+      ],
+      "explanation": "固定搭配 avere bisogno di 是“需要”。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s9",
+      "start": 43,
+      "answer": "costi",
+      "options": [
+        "orari",
+        "farmaci",
+        "costi",
+        "documenti"
+      ],
+      "explanation": "中文和前后文指费用，用 costi；等待已经由句首的 attesa 表达。"
+    }
+  ]
+}

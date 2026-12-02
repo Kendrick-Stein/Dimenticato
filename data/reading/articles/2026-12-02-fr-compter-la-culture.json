@@ -1,0 +1,305 @@
+{
+  "schema": 1,
+  "id": "2026-12-02-fr-compter-la-culture",
+  "storyId": "culture-gouv-scenes-en-chiffres-first-edition-2026-11-30",
+  "lang": "fr",
+  "date": "2026-12-02",
+  "category": "culture",
+  "topics": [
+    "现场演出",
+    "文化统计"
+  ],
+  "title": "Comment compter la vie culturelle ?",
+  "titleZh": "文化生活，怎么用数字来衡量？",
+  "summaryZh": "问卷里的观众、票务系统里的入场人次、场馆支持的艺术家：法国文化部的报告把哪些数字放在了一起？",
+  "level": "B1",
+  "levelReason": "编辑估计 B1：结合具体例子理解三类数据的不同作用，并阅读关系从句、时间表达和解释性对比。",
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "Ministère de la Culture (France)",
+    "author": "Ministère de la Culture",
+    "title": "Le ministère de la Culture publie Scènes en chiffres 2026, un panorama inédit du spectacle vivant et des arts visuels en France",
+    "url": "https://www.culture.gouv.fr/presse/communiques-de-presse/le-ministere-de-la-culture-publie-scenes-en-chiffres-2026-un-panorama-inedit-du-spectacle-vivant-et-des-arts-visuels-en-france",
+    "publishedAt": "2026-11-30",
+    "lang": "fr"
+  },
+  "license": {
+    "name": "CC BY-SA 3.0 FR",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/fr/"
+  },
+  "attribution": "Ministère de la Culture, « Le ministère de la Culture publie Scènes en chiffres 2026, un panorama inédit du spectacle vivant et des arts visuels en France », 30 novembre 2026. Adaptation pédagogique et traduction chinoise par Dimenticato sous licence CC BY-SA 3.0 FR.",
+  "adaptation": "2026 年 12 月 2 日教学改写并译成中文。仅依据法国文化部通稿自有文字，不转载图表、照片或配套出版物。三次看戏是本站的示例；增加值的解释是教学注释。",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "Quand on parle de culture, on imagine souvent une salle pleine ou des visiteurs devant des tableaux.",
+      "zh": "谈到文化活动，我们常会想到满座的剧场，或站在画作前的参观者。",
+      "glosses": [
+        {
+          "surface": "tableaux",
+          "lemma": "tableau",
+          "zh": "画作"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "text": "Mais pour comprendre ce qui se passe avant, pendant et après une représentation, il faut regarder plusieurs sortes de chiffres.",
+      "zh": "但要了解一场演出前、中、后发生了什么，就得看不同类型的数据。",
+      "glosses": [
+        {
+          "surface": "représentation",
+          "lemma": "représentation",
+          "zh": "一场演出"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "Le 30 novembre 2026, le ministère français de la Culture a présenté la première édition de Scènes en chiffres.",
+      "zh": "2026 年 11 月 30 日，法国文化部发布了首期《数字看演出与视觉艺术》。",
+      "glosses": [
+        {
+          "surface": "édition",
+          "lemma": "édition",
+          "zh": "出版的期次或版本"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "Ce document réunit des données sur le spectacle vivant, comme le théâtre ou la danse, et sur les arts visuels, comme la photographie.",
+      "zh": "这份报告汇集了现场表演艺术（如戏剧、舞蹈）和视觉艺术（如摄影）的数据。",
+      "glosses": [
+        {
+          "surface": "réunit",
+          "lemma": "réunir",
+          "zh": "汇集"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "Une enquête auprès du public peut par exemple demander aux personnes si elles ont assisté à un spectacle professionnel au cours des douze derniers mois.",
+      "zh": "例如，面向公众的调查可以询问，人们过去十二个月内有没有看过专业演出。",
+      "glosses": [
+        {
+          "surface": "assisté",
+          "lemma": "assister à",
+          "zh": "观看；出席"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "Si une personne répond oui, cela ne nous dit pas combien de spectacles elle a vus.",
+      "zh": "如果有人回答看过，我们也不知道这个人到底看过几场。",
+      "glosses": [
+        {
+          "surface": "répond",
+          "lemma": "répondre",
+          "zh": "回答"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "Les données de billetterie décrivent autre chose : elles permettent de compter des entrées, et une même personne peut revenir plusieurs fois.",
+      "zh": "票务数据反映的是另一回事：它能统计入场人次，而同一个人可能来好几次。",
+      "glosses": [
+        {
+          "surface": "billetterie",
+          "lemma": "billetterie",
+          "zh": "票务"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "Imaginons une spectatrice qui se rend trois fois au théâtre : elle peut compter pour trois entrées sans être trois personnes différentes.",
+      "zh": "想象一位观众去了三次剧场：她可以被计为三人次，但仍然只是一位观众。",
+      "glosses": [
+        {
+          "surface": "spectatrice",
+          "lemma": "spectateur",
+          "zh": "女观众"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "L'activité artistique a aussi un poids dans l'économie, que le document décrit notamment à l'aide de la valeur ajoutée.",
+      "zh": "艺术活动在经济中也有一定分量，报告用增加值等指标来描述这一点。",
+      "glosses": [
+        {
+          "surface": "poids",
+          "lemma": "poids",
+          "zh": "分量；重要性"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "La valeur ajoutée mesure la richesse créée par une activité ; elle n'est ni la somme payée par les spectateurs ni l'argent versé par l'État.",
+      "zh": "增加值衡量的是一项活动创造的经济价值；它既不是观众支付的金额，也不是政府拨的款。",
+      "glosses": [
+        {
+          "surface": "versé",
+          "lemma": "verser",
+          "zh": "支付；拨付"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "text": "Le document s'intéresse enfin au travail des établissements soutenus par l'État et les collectivités locales.",
+      "zh": "报告还关注国家和地方政府支持的机构做了哪些工作。",
+      "glosses": [
+        {
+          "surface": "établissements",
+          "lemma": "établissement",
+          "zh": "机构；场馆单位"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "text": "Certains aident à produire des spectacles, organisent des expositions ou accueillent des artistes en résidence pour leur donner un lieu où travailler.",
+      "zh": "一些机构协助制作演出、举办展览，或者接纳艺术家驻留，为他们提供创作场所。",
+      "glosses": [
+        {
+          "surface": "accueillent",
+          "lemma": "accueillir",
+          "zh": "接待；接纳"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "text": "Un lieu peut donc soutenir une œuvre avant que des spectateurs ne la découvrent.",
+      "zh": "因此，一家场馆可以在观众看到作品之前就为它提供支持。",
+      "glosses": [
+        {
+          "surface": "œuvre",
+          "lemma": "œuvre",
+          "zh": "作品"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "text": "Une carte des établissements montre aussi où ces lieux se trouvent, ce qu'un total national ne permet pas de voir.",
+      "zh": "场馆分布图还能显示这些机构位于哪里，这是一个全国总数无法告诉我们的。",
+      "glosses": [
+        {
+          "surface": "carte",
+          "lemma": "carte",
+          "zh": "地图"
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "text": "En regardant ces chiffres ensemble, on peut distinguer le travail de création, la présentation des œuvres et les habitudes du public.",
+      "zh": "把这些数字放在一起看，就可以区分艺术创作、作品的呈现和公众的参与习惯。",
+      "glosses": [
+        {
+          "surface": "habitudes",
+          "lemma": "habitude",
+          "zh": "习惯"
+        }
+      ]
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "représentation",
+        "zh": "一场演出",
+        "sentenceId": "s2"
+      },
+      {
+        "text": "billetterie",
+        "zh": "票务",
+        "sentenceId": "s7"
+      },
+      {
+        "text": "valeur ajoutée",
+        "zh": "增加值",
+        "sentenceId": "s9"
+      },
+      {
+        "text": "résidence",
+        "zh": "艺术驻留",
+        "sentenceId": "s12"
+      },
+      {
+        "text": "réunit",
+        "zh": "汇集",
+        "sentenceId": "s4"
+      },
+      {
+        "text": "assisté",
+        "zh": "观看；出席",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "entrées",
+        "zh": "入场人次",
+        "sentenceId": "s7"
+      },
+      {
+        "text": "accueillent",
+        "zh": "接纳；接待",
+        "sentenceId": "s12"
+      },
+      {
+        "text": "découvrent",
+        "zh": "发现；在此指看到作品",
+        "sentenceId": "s13"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "ont assisté à",
+        "zh": "参加过、看过",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "au cours des douze derniers mois",
+        "zh": "在过去十二个月内",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "l'argent versé par l'État",
+        "zh": "国家拨付的款项",
+        "sentenceId": "s10"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s10",
+        "note": "用 ni… ni… 同时排除两种解释。"
+      },
+      {
+        "sentenceId": "s14",
+        "note": "ce que 指代前面‘看出场馆分布’这整件事。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "Si vous vouliez savoir qui va au théâtre dans votre ville, que demanderiez-vous dans une enquête ?",
+        "zh": "如果想知道你所在城市里哪些人会去看戏，你会在问卷里问什么？"
+      }
+    ],
+    "expressions": [
+      {
+        "text": "Une même personne peut revenir plusieurs fois.",
+        "zh": "同一个人可能会来好几次。",
+        "note": "用 une même… 强调身份相同，而非次数相同。"
+      }
+    ]
+  }
+}

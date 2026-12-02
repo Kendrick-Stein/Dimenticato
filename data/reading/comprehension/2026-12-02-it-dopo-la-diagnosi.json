@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-02-it-dopo-la-diagnosi",
+  "lang": "it",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "main-idea",
+      "prompt": "Che cosa racconta soprattutto il testo?",
+      "promptZh": "文章主要讲什么？",
+      "options": [
+        "Come scegliere il medico in base al prezzo.",
+        "Quali ostacoli incontrano alcune famiglie nell’accesso alle cure.",
+        "Come lavora uno specialista in una clinica privata.",
+        "Quali domande fanno i medici durante una visita."
+      ],
+      "answerIndex": 1,
+      "evidence": [
+        "s2",
+        "s4",
+        "s5",
+        "s7",
+        "s9"
+      ],
+      "explanationZh": "文章主线是家庭在预约、确诊和治疗时遇到的障碍，不是在讲就诊流程或选医生。"
+    },
+    {
+      "id": "q2",
+      "kind": "cause",
+      "prompt": "Perché alcune famiglie hanno scelto il servizio privato?",
+      "promptZh": "为什么部分家庭选择了私立医疗服务？",
+      "options": [
+        "Per trovare una terapia più facile da iniziare.",
+        "Per fare una visita più vicina alla scuola.",
+        "Per ricevere una nuova certificazione.",
+        "Per non aspettare così a lungo nel servizio pubblico."
+      ],
+      "answerIndex": 3,
+      "evidence": [
+        "s6"
+      ],
+      "explanationZh": "第 6 句说公立服务等待时间太长，所以一些家庭选择了私立机构。"
+    },
+    {
+      "id": "q3",
+      "kind": "detail",
+      "prompt": "A che cosa si riferisce “circa un ragazzo su dieci”?",
+      "promptZh": "“约十分之一的孩子”指什么？",
+      "options": [
+        "A chi non è riuscito a fare una o più visite specialistiche necessarie.",
+        "A chi ha ottenuto la certificazione prima dei tre anni.",
+        "A chi ha cambiato specialista dopo la prima visita.",
+        "A chi non ha iniziato una terapia dopo la diagnosi."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s8"
+      ],
+      "explanationZh": "第 8 句限定了受访前十二个月、持有残障证明且至少错过一次所需专科就诊。"
+    }
+  ]
+}

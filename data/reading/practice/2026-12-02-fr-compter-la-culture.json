@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-02-fr-compter-la-culture",
+  "lang": "fr",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s4",
+      "start": 12,
+      "answer": "réunit",
+      "options": [
+        "réuni",
+        "réunit",
+        "réunissent",
+        "réunir"
+      ],
+      "explanation": "主语 Ce document 是第三人称单数，填 réunir 的直陈式现在时 réunit。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s5",
+      "start": 82,
+      "answer": "assisté",
+      "options": [
+        "assister",
+        "assistent",
+        "assistaient",
+        "assisté"
+      ],
+      "explanation": "ont 后需要过去分词；assister à un spectacle 是观看演出。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s7",
+      "start": 83,
+      "answer": "entrées",
+      "options": [
+        "entrées",
+        "sorties",
+        "annulations",
+        "recettes"
+      ],
+      "explanation": "这里统计的是已经发生的入场人次，不是可供安排的座位数或收入。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s12",
+      "start": 73,
+      "answer": "accueillent",
+      "options": [
+        "accueille",
+        "accueillir",
+        "accueillent",
+        "accueilli"
+      ],
+      "explanation": "Certains 指一些机构，谓语用第三人称复数现在时。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s13",
+      "start": 69,
+      "answer": "découvrent",
+      "options": [
+        "découvrir",
+        "découvrent",
+        "découvriront",
+        "découvert"
+      ],
+      "explanation": "avant que 后用虚拟式，主语 des spectateurs 是复数；ne 在此不表否定。"
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "id": "2026-12-02-it-dopo-la-diagnosi",
+  "storyId": "istat-minori-certificazione-disabilita-2024-2026-12-01",
+  "lang": "it",
+  "date": "2026-12-02",
+  "category": "society",
+  "topics": [
+    "医疗服务",
+    "家庭生活"
+  ],
+  "title": "Una visita difficile da ottenere",
+  "titleZh": "孩子需要看专科，预约为什么这么难？",
+  "summaryZh": "从预约、等待到确诊后能否继续治疗，意大利国家统计局调查了持有残障证明的少年儿童家庭遇到的困难。",
+  "level": "A2",
+  "levelReason": "编辑估计 A2：以预约就诊为具体情境，配逐句中文；少量社会统计词用语境解释。",
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "Istat",
+    "author": "Istituto nazionale di statistica (Istat)",
+    "title": "Bambini e ragazzi con certificazione di disabilità - Anno 2024",
+    "url": "https://www.istat.it/comunicato-stampa/bambini-e-ragazzi-con-certificazione-di-disabilita-anno-2024/",
+    "publishedAt": "2026-12-01",
+    "lang": "it"
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": "Fonte: Istat, Bambini e ragazzi con certificazione di disabilità - Anno 2024, 1 dicembre 2026, CC BY 4.0. Adattamento didattico e traduzione cinese di Dimenticato.",
+  "adaptation": "2026 年 12 月 2 日教学改写并译为中文。只根据 Istat 通稿自有正文，不转载其引用的外部定义、图表或附件；约十分之一为 10.3% 的简化。",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "Che cosa succede quando una famiglia cerca una visita per un figlio con disabilità?",
+      "zh": "当一个家庭想为有残障的孩子约一次就诊时，会遇到什么情况？",
+      "glosses": [
+        {
+          "surface": "visita",
+          "lemma": "visita",
+          "zh": "就诊"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "text": "Per capirlo, l'Istat ha raccolto le risposte delle famiglie di bambini e ragazzi tra i tre e i diciassette anni con una certificazione di disabilità.",
+      "zh": "为了了解这个问题，意大利国家统计局收集了持有残障证明的 3 至 17 岁少年儿童家庭的回答。",
+      "glosses": [
+        {
+          "surface": "risposte",
+          "lemma": "risposta",
+          "zh": "回答"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "L'indagine riguarda il 2024; l'Istat ha pubblicato i risultati il primo dicembre 2026.",
+      "zh": "调查针对的是 2024 年；意大利国家统计局于 2026 年 12 月 1 日公布了结果。",
+      "glosses": [
+        {
+          "surface": "indagine",
+          "lemma": "indagine",
+          "zh": "调查"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "Quasi una famiglia su due ha avuto molte difficoltà prima di arrivare alla diagnosi.",
+      "zh": "近一半家庭在获得诊断前遇到了很大困难。",
+      "glosses": [
+        {
+          "surface": "difficoltà",
+          "lemma": "difficoltà",
+          "zh": "困难"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "Per esempio, non è sempre facile ottenere un appuntamento o trovare uno specialista vicino a casa.",
+      "zh": "例如，预约就诊或在家附近找到专科医生并不总是容易。",
+      "glosses": [
+        {
+          "surface": "appuntamento",
+          "lemma": "appuntamento",
+          "zh": "预约"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "Alcune famiglie sono andate da uno specialista privato perché nel servizio pubblico l'attesa era troppo lunga.",
+      "zh": "有些家庭去看了私立机构的专科医生，因为公立医疗服务的等待时间太长。",
+      "glosses": [
+        {
+          "surface": "attesa",
+          "lemma": "attesa",
+          "zh": "等待时间"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "Il problema non finisce con la diagnosi: in alcuni casi è difficile anche ricevere le terapie necessarie.",
+      "zh": "问题并不随着确诊而结束；有时，获得所需治疗也很难。",
+      "glosses": [
+        {
+          "surface": "terapie",
+          "lemma": "terapia",
+          "zh": "治疗"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "Nei dodici mesi prima dell'intervista, circa un ragazzo su dieci con certificazione non è riuscito a fare una o più visite specialistiche di cui aveva bisogno.",
+      "zh": "在受访前的十二个月里，约十分之一持有残障证明的孩子至少有一次没能接受所需的专科就诊。",
+      "glosses": [
+        {
+          "surface": "bisogno",
+          "lemma": "bisogno",
+          "zh": "需要"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "Le famiglie hanno parlato dell'attesa, dei costi e delle difficoltà di accesso ai servizi.",
+      "zh": "这些家庭提到了等待、费用以及使用医疗服务的困难。",
+      "glosses": [
+        {
+          "surface": "costi",
+          "lemma": "costo",
+          "zh": "费用"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "Sapere quante persone hanno una certificazione è utile, ma non basta per capire se riescono a ricevere le cure necessarie.",
+      "zh": "知道有多少人持有残障证明很有用，但光靠这个数字，还不足以了解他们能否得到所需的医疗服务。",
+      "glosses": [
+        {
+          "surface": "cure",
+          "lemma": "cura",
+          "zh": "医疗服务；照护"
+        }
+      ]
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "pubblicato",
+        "zh": "公布",
+        "sentenceId": "s3"
+      },
+      {
+        "text": "vicino",
+        "zh": "在……附近",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "lunga",
+        "zh": "长的",
+        "sentenceId": "s6"
+      },
+      {
+        "text": "bisogno",
+        "zh": "需要",
+        "sentenceId": "s8"
+      },
+      {
+        "text": "costi",
+        "zh": "费用",
+        "sentenceId": "s9"
+      },
+      {
+        "text": "appuntamento",
+        "zh": "预约",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "terapie",
+        "zh": "治疗",
+        "sentenceId": "s7"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "una famiglia su due",
+        "zh": "每两个家庭就有一个",
+        "sentenceId": "s4"
+      },
+      {
+        "text": "ottenere un appuntamento",
+        "zh": "约到一次就诊",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "aveva bisogno",
+        "zh": "原本需要",
+        "sentenceId": "s8"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s10",
+        "note": "non basta per… 表示“光这样还不足以……”。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "Come preferisci prendere un appuntamento: per telefono o online?",
+        "zh": "你更愿意打电话预约，还是在线预约？"
+      }
+    ],
+    "expressions": [
+      {
+        "text": "Vorrei prendere un appuntamento.",
+        "zh": "我想预约。",
+        "note": "Vorrei 比 voglio 更委婉，适合预约场景。"
+      }
+    ]
+  }
+}
