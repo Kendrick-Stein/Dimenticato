@@ -3,6 +3,52 @@
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
     {
+      "id": "it-rsi-facile-2026-12-02",
+      "lang": "it",
+      "title": "Notizie in lingua facile · 2 dicembre 2026",
+      "titleZh": "RSI 简明新闻｜12 月 2 日词汇与表达",
+      "provider": "RSI · Rete Uno",
+      "url": "https://www.rsi.ch/rete-uno/programmi/informazione/notizie-in-lingua-facile/Notizie-in-lingua-facile--4210785.html",
+      "level": "未分级",
+      "levelBasis": "editorial",
+      "levelLabel": "简明意语新闻 · 非 CEFR 分级",
+      "kind": "news",
+      "addedAt": "2026-12-02",
+      "sourcePublishedAt": "2026-12-02",
+      "duration": "约 3 分钟",
+      "evidenceStatus": "metadata_only",
+      "guideZh": "下面是本期值得记的词和表达。到 RSI 原站收听音频；往播放器下方滑，从「Svizzera」开始就是文字稿。",
+      "verificationZh": "核对了 RSI 官方单集日期、时长、录音入口和意大利语稿件。未核验播放或音质；仅提供官方链接及词语释义。",
+      "vocabularyLabel": "原站稿件中的词",
+      "vocabulary": [
+        {
+          "text": "essere d’accordo con",
+          "zh": "同意；赞同"
+        },
+        {
+          "text": "risparmiare su",
+          "zh": "节省在……上的开支"
+        },
+        {
+          "text": "in difficoltà",
+          "zh": "处于困境中"
+        },
+        {
+          "text": "le misure di sicurezza",
+          "zh": "安全措施；安保措施"
+        },
+        {
+          "text": "la delegazione",
+          "zh": "代表团"
+        },
+        {
+          "text": "le limitazioni al traffico",
+          "zh": "交通限制"
+        }
+      ],
+      "questions": []
+    },
+    {
       "id": "de-nachrichtenleicht-2026-12-01",
       "lang": "de",
       "title": "Nachrichtenleicht vom 1. Dezember 2026",
