@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-03-it-torino-luci-nei-quartieri",
+  "lang": "it",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "main-idea",
+      "prompt": "Quali informazioni dà soprattutto il testo?",
+      "promptZh": "文章主要提供哪类信息？",
+      "options": [
+        "Dove suonano le bande e come preparano la musica.",
+        "Quali piazze del centro hanno gli edifici più antichi.",
+        "Quando si accendono le luci e che cosa si vede in alcune piazze.",
+        "Come sono costruite le luci e chi le deve montare."
+      ],
+      "answerIndex": 2,
+      "evidence": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "explanationZh": "第 1–4 句给出灯光活动的地点、数量和日期，第 8 句又推荐了隧道。市中心历史和乐队选拔都不是主题。"
+    },
+    {
+      "id": "q2",
+      "kind": "detail",
+      "prompt": "Che cosa hanno in comune piazza Santa Rita e piazza Risorgimento?",
+      "promptZh": "圣丽塔广场和复兴广场有什么共同点？",
+      "options": [
+        "In tutte e due si vedono immagini di stelle in movimento sul pavimento.",
+        "In tutte e due ci sono due grandi stelle con luce calda.",
+        "In tutte e due c’è una cometa con luce fredda.",
+        "In tutte e due si entra in un tunnel con luci blu."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "explanationZh": "第 7 句明确指出两个广场的地面都有移动的星星图案。暖白星星和冷白彗星分别只在其中一处，蓝灯隧道在第三座广场。"
+    },
+    {
+      "id": "q3",
+      "kind": "inference",
+      "prompt": "Una persona vuole vedere l’inizio delle accensioni e poi passare sotto le luci nella stessa piazza. Dove va?",
+      "promptZh": "有人想先看第一场亮灯，再在同一个广场从灯光下走过，应该去哪？",
+      "options": [
+        "In piazza Santa Rita.",
+        "In piazza Risorgimento.",
+        "In un giardino del quartiere.",
+        "In piazza Maria Ausiliatrice."
+      ],
+      "answerIndex": 3,
+      "evidence": [
+        "s8",
+        "s10"
+      ],
+      "explanationZh": "第 8 句说明隧道所在的广场，第 10 句说明亮灯活动从同一广场开始。"
+    }
+  ]
+}

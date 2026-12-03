@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-03-it-torino-luci-nei-quartieri",
+  "lang": "it",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s2",
+      "start": 59,
+      "answer": "edizione",
+      "options": [
+        "edizioni",
+        "edizione",
+        "incontro",
+        "spettacolo"
+      ],
+      "explanation": "quarta 和后面的 di Natale di Luce 指这一活动的第四届，用阴性单数 edizione。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s3",
+      "start": 11,
+      "answer": "accendono",
+      "options": [
+        "accende",
+        "accendiamo",
+        "accendete",
+        "accendono"
+      ],
+      "explanation": "主语 le luci 是第三人称复数，si accendono 表示“亮起”。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s5",
+      "start": 40,
+      "answer": "stelle",
+      "options": [
+        "stella",
+        "cerchi",
+        "stelle",
+        "comete"
+      ],
+      "explanation": "due grandi 后需要复数；stella 的复数是 stelle。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s7",
+      "start": 3,
+      "answer": "entrambe",
+      "options": [
+        "entrambi",
+        "entrambe",
+        "alcune",
+        "diverse"
+      ],
+      "explanation": "piazze 为阴性复数，用 entrambe 表示“两座都”。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s8",
+      "start": 15,
+      "answer": "camminare",
+      "options": [
+        "camminano",
+        "camminato",
+        "cammina",
+        "camminare"
+      ],
+      "explanation": "preferisce 后直接接不定式，preferire camminare 意为“更喜欢步行”。"
+    }
+  ]
+}

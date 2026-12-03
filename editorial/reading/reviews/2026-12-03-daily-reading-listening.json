@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-03",
+  "baseline": "b87cd6e3b55243605dc3a7ee53788ca914717142",
+  "status": "passed-editorial-technical-and-private-browser-prepublication-gates",
+  "reading": [
+    {
+      "id": "2026-12-03-it-torino-luci-nei-quartieri",
+      "storyId": "torino-525-natale-di-luce-2026-12-02",
+      "source": "https://www.comune.torino.it/novita/comunicati/natale-luce-due-nuove-installazioni-luminose-nei-quartieri-torino",
+      "originalDate": "2026-12-02",
+      "rights": "Official press release 525; publisher-owned prose only, CC BY 4.0. Publisher attribution and adaptation shown, photos and third-party material excluded. https://www.comune.torino.it/note-legali",
+      "level": "A2 (editorial estimate)",
+      "bodyWords": 150,
+      "pairedSentences": 10,
+      "independentReview": {
+        "reviewedMaskSha256": "9dbca51024662fd1b951805e158be36a48a179a9ab925623f34c76d43aa19a68",
+        "finalMaskSha256": "fa5d532bc36e5a6b4835cce34f2f1448ee7823ac04995217448e20d5e3d1f9f4",
+        "practiceAnswerIndices": [
+          1,
+          3,
+          2,
+          1,
+          3
+        ],
+        "comprehensionAnswerIndices": [
+          2,
+          0,
+          3
+        ],
+        "examinerEvidence": [
+          [
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9",
+            "s10"
+          ],
+          [
+            "s5",
+            "s6",
+            "s7"
+          ],
+          [
+            "s8",
+            "s10"
+          ]
+        ],
+        "notes": "Independent Italian source/translation check and masked solving. Revised options and question specificity rechecked. After the final blind pass only s10 Chinese was updated exactly per reviewer to preserve the quantifier; answer, wording and references of every assessed item are unchanged. Cloze tests recovering exact wording in context, not independent grammatical possibility.",
+        "exactSha256": {
+          "articles": "ae0cc027e26880350c7d0bd293a771d73b937c8178be6d9acf85de9b06986ff0",
+          "practice": "0865c7efa323b285e93567de9bcdb4701fea05dfad21b8b8f810e9ea996cd077",
+          "comprehension": "5a06b411bd54d3751f14b71b756ee18d86ac097ebe0b59cec3ed38b897743655"
+        }
+      }
+    }
+  ],
+  "listening": [
+    {
+      "id": "de-dlf-alkoholfreies-bier-2026-12-02",
+      "source": "https://www.deutschlandfunk.de/maschinelles-lernen-alkoholfreies-bier-das-wie-echtes-schmeckt-100.html",
+      "originalDate": "2026-12-02",
+      "duration": "08:47",
+      "rights": "Outbound link only; independently authored topic prompts and vocabulary; no media, subtitle, or external exercise copied.",
+      "evidence": "Official episode page and programme checked. Official source MP3 decoded in private (527.412250 s). No transcript verification or audible playback claim; no quiz.",
+      "catalogSha256": "fe54c74b1905230429f7d6b74a75356735ae66f11136dc51cc1653a142a68328"
+    }
+  ],
+  "dedup": "Exact URL/identity work families checked against articles, listening, candidate/editorial records, and no open PRs. December 2 first publication postdates November archive gap. GOV.UK Art Works Everywhere and British Council Changing plans were exact existing duplicates, excluded. No previous articles or lesson rows changed.",
+  "withheld": [
+    "FR/DE/EN reading and other IT tiers not released. EN Defra 30 Nov surplus food redistribution stays reserve pending draft and full QA.",
+    "FR Oria A2 source page dated 11 November but video evidence not independently verified; no publish. Existing TV5MONDE wolf lesson page still displayed two days, no link change. IT RSI remains separate. No EN listening released."
+  ],
+  "gates": {
+    "full": "47 harnesses — 490569 passed, 0 failed, 0 known issues",
+    "privateBrowser": [
+      "375px it: catalog and article; translation, both quizzes, evidence and lock/reset; exact data requests and no overflow",
+      "375px DE listening: guide-only, exact outbound popup destination stub, no phantom quiz or overflow",
+      "1280px it: catalog and article; translation, both quizzes, evidence and lock/reset; exact data requests and no overflow",
+      "1280px DE listening: guide-only, exact outbound popup destination stub, no phantom quiz or overflow"
+    ]
+  }
+}

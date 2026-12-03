@@ -704,6 +704,24 @@
       "requiredPublisherNames": [
         "Città di Torino"
       ]
+    },
+    {
+      "id": "comune-torino-comunicato-525",
+      "name": "Città di Torino",
+      "url": "https://www.comune.torino.it/",
+      "languages": [
+        "it"
+      ],
+      "allowedUrlPrefixes": [
+        "https://www.comune.torino.it/novita/comunicati/natale-luce-due-nuove-installazioni-luminose-nei-quartieri-torino"
+      ],
+      "rightsPolicyUrl": "https://www.comune.torino.it/note-legali",
+      "articleReviewRequired": true,
+      "conditions": "The exact canonical Comunicato n. 525 only. Verify original municipal prose and CC BY 4.0; exclude quoted, embedded and third-party material. Credit Città di Torino, link the source and licence, and mark adaptation.",
+      "requiredPublisherNames": [
+        "Città di Torino"
+      ],
+      "verifiedExample": "https://www.comune.torino.it/novita/comunicati/natale-luce-due-nuove-installazioni-luminose-nei-quartieri-torino"
     }
   ],
   "archiveOnly": {

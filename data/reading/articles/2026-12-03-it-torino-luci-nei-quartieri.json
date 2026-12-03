@@ -1,0 +1,226 @@
+{
+  "schema": 1,
+  "id": "2026-12-03-it-torino-luci-nei-quartieri",
+  "storyId": "torino-525-natale-di-luce-2026-12-02",
+  "lang": "it",
+  "date": "2026-12-03",
+  "category": "culture",
+  "topics": [
+    "城市生活",
+    "节日文化"
+  ],
+  "title": "Le luci di Natale nei quartieri di Torino",
+  "titleZh": "都灵的街区亮起圣诞灯",
+  "summaryZh": "从暖白星星到冷白彗星，看看都灵街区亮灯的时间、地点和装置。",
+  "level": "A2",
+  "levelReason": "编辑估计 A2：用城市逛灯的具体情境练习地点、日期和对比；装置和光线词汇有逐句辅助。",
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "Città di Torino",
+    "author": "Ufficio Stampa della Città di Torino",
+    "title": "Natale di luce: due nuove installazioni luminose nei quartieri di Torino",
+    "url": "https://www.comune.torino.it/novita/comunicati/natale-luce-due-nuove-installazioni-luminose-nei-quartieri-torino",
+    "publishedAt": "2026-12-02",
+    "lang": "it"
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": "Città di Torino - www.comune.torino.it, comunicato n. 525, 2 dicembre 2026, CC BY 4.0. Adattamento didattico e traduzione cinese: Dimenticato.",
+  "adaptation": "依据都灵市政府第 525 号通稿改写为 A2 意大利语，附中文对照；仅用市政府通稿内容，不转载照片及第三方材料。原文发布时活动尚未开始。",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "A Torino le luci di Natale quest’anno arrivano anche nelle piazze e nei giardini dei quartieri.",
+      "zh": "今年在都灵，圣诞灯饰也来到街区里的广场和花园。",
+      "glosses": [
+        {
+          "surface": "quartieri",
+          "lemma": "quartiere",
+          "zh": "街区"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "text": "Il Comune ha annunciato dodici installazioni per la quarta edizione di Natale di Luce.",
+      "zh": "都灵市政府宣布，第四届「灯光圣诞」将设置十二处灯光装置。",
+      "glosses": [
+        {
+          "surface": "edizione",
+          "lemma": "edizione",
+          "zh": "届；期"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "Le luci si accendono in posti diversi da venerdì 4 a domenica 6 dicembre.",
+      "zh": "12 月 4 日周五至 6 日周日，灯饰将在不同地点陆续亮起。",
+      "glosses": [
+        {
+          "surface": "si accendono",
+          "lemma": "accendersi",
+          "zh": "亮起"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "Per vedere le novità di quest’anno si può andare in piazza Santa Rita oppure in piazza Risorgimento.",
+      "zh": "想看今年的新装置，可以去圣丽塔广场，也可以去复兴广场。",
+      "glosses": [
+        {
+          "surface": "oppure",
+          "lemma": "oppure",
+          "zh": "或者"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "In piazza Santa Rita ci sono due grandi stelle con luci bianche di tono caldo.",
+      "zh": "圣丽塔广场有两颗大星星，发出暖白色的光。",
+      "glosses": [
+        {
+          "surface": "stelle",
+          "lemma": "stella",
+          "zh": "星星"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "In piazza Risorgimento, invece, una grande cometa brilla con una luce bianca fredda, non calda.",
+      "zh": "而在复兴广场，一颗大彗星发出的不是暖白光，而是冷白光。",
+      "glosses": [
+        {
+          "surface": "invece",
+          "lemma": "invece",
+          "zh": "而；相比之下"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "In entrambe le piazze due proiettori mostrano sul pavimento immagini di stelle in movimento.",
+      "zh": "两座广场都各有两台投影仪，在地面上投出移动的星星图案。",
+      "glosses": [
+        {
+          "surface": "entrambe",
+          "lemma": "entrambi",
+          "zh": "两者都"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "Chi preferisce camminare tra le luci può scegliere il tunnel di piazza Maria Ausiliatrice.",
+      "zh": "如果更想在灯光中穿行，可以选择玛丽亚·奥西利亚特里切广场的灯光隧道。",
+      "glosses": [
+        {
+          "surface": "camminare",
+          "lemma": "camminare",
+          "zh": "步行；走"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "Il tunnel è lungo circa dodici metri e quest’anno ha luci blu agli ingressi.",
+      "zh": "隧道约长十二米，今年入口处有蓝灯。",
+      "glosses": [
+        {
+          "surface": "ingressi",
+          "lemma": "ingresso",
+          "zh": "入口"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "Le accensioni iniziano venerdì proprio nella piazza del tunnel e sono accompagnate dalla musica di diverse bande.",
+      "zh": "周五的亮灯活动就从灯光隧道所在的广场开始，亮灯活动还有多支乐队伴奏。",
+      "glosses": [
+        {
+          "surface": "bande",
+          "lemma": "banda",
+          "zh": "乐队"
+        }
+      ]
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "edizione",
+        "zh": "届；期",
+        "sentenceId": "s2"
+      },
+      {
+        "text": "accendono",
+        "zh": "亮起",
+        "sentenceId": "s3"
+      },
+      {
+        "text": "stelle",
+        "zh": "星星",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "entrambe",
+        "zh": "两者都",
+        "sentenceId": "s7"
+      },
+      {
+        "text": "camminare",
+        "zh": "步行",
+        "sentenceId": "s8"
+      },
+      {
+        "text": "ingressi",
+        "zh": "入口",
+        "sentenceId": "s9"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "da venerdì 4 a domenica 6 dicembre",
+        "zh": "从 12 月 4 日周五到 6 日周日",
+        "sentenceId": "s3"
+      },
+      {
+        "text": "una luce bianca fredda",
+        "zh": "冷白色的光",
+        "sentenceId": "s6"
+      },
+      {
+        "text": "in movimento",
+        "zh": "在移动中",
+        "sentenceId": "s7"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s8",
+        "note": "Chi preferisce … può …：“更喜欢……的人可以……”，介绍备选活动很实用。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "Quale piazza scegli per vedere le luci, e perché?",
+        "zh": "你会选哪座广场看灯？为什么？"
+      }
+    ],
+    "expressions": [
+      {
+        "text": "Preferisco andare in questa piazza perché mi piacciono le luci calde.",
+        "zh": "我更想去这座广场，因为我喜欢暖色灯光。",
+        "note": "preferisco + 不定式表达个人选择。"
+      }
+    ]
+  }
+}

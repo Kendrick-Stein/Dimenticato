@@ -2,6 +2,23 @@
   "schema": 1,
   "articles": [
     {
+      "id": "2026-12-03-it-torino-luci-nei-quartieri",
+      "lang": "it",
+      "date": "2026-12-03",
+      "title": "Le luci di Natale nei quartieri di Torino",
+      "titleZh": "都灵的街区亮起圣诞灯",
+      "summaryZh": "从暖白星星到冷白彗星，看看都灵街区亮灯的时间、地点和装置。",
+      "level": "A2",
+      "category": "culture",
+      "topics": [
+        "城市生活",
+        "节日文化"
+      ],
+      "sourceLang": "it",
+      "sourcePublishedAt": "2026-12-02",
+      "contentType": "native-adaptation"
+    },
+    {
       "id": "2026-12-02-it-dopo-la-diagnosi",
       "lang": "it",
       "date": "2026-12-02",

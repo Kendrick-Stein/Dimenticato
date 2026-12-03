@@ -1,7 +1,41 @@
 {
-  "verifiedAt": "2026-12-02",
+  "verifiedAt": "2026-12-03",
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
+    {
+      "id": "de-dlf-alkoholfreies-bier-2026-12-02",
+      "lang": "de",
+      "title": "Maschinelles Lernen: Alkoholfreies Bier, das wie echtes schmeckt",
+      "titleZh": "德国广播｜无酒精啤酒与机器学习",
+      "provider": "Deutschlandfunk · Wissen aktuell",
+      "url": "https://www.deutschlandfunk.de/maschinelles-lernen-alkoholfreies-bier-das-wie-echtes-schmeckt-100.html",
+      "level": "未分级",
+      "levelBasis": "editorial",
+      "levelLabel": "德语广播 · 非 CEFR 分级",
+      "kind": "news",
+      "addedAt": "2026-12-03",
+      "sourcePublishedAt": "2026-12-02",
+      "duration": "08:47",
+      "evidenceStatus": "metadata_only",
+      "guideZh": "先听出报道在比较哪两种啤酒，再听一遍，找一个与味道有关的词。下面是预习词，不要求每个都在录音里出现。",
+      "verificationZh": "已核对 Deutschlandfunk 原站日期、时长及官方音频可获取并解码；未逐句核对录音，不设理解题。",
+      "vocabularyLabel": "主题预习词",
+      "vocabulary": [
+        {
+          "text": "alkoholfrei",
+          "zh": "无酒精的"
+        },
+        {
+          "text": "der Geschmack",
+          "zh": "味道"
+        },
+        {
+          "text": "maschinelles Lernen",
+          "zh": "机器学习"
+        }
+      ],
+      "questions": []
+    },
     {
       "id": "it-rsi-facile-2026-12-02",
       "lang": "it",
