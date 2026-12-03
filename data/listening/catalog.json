@@ -3,6 +3,48 @@
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
     {
+      "id": "it-rsi-facile-2026-12-03",
+      "lang": "it",
+      "title": "Notizie in lingua facile · 3 dicembre 2026",
+      "titleZh": "RSI 简明新闻｜12 月 3 日词汇与表达",
+      "provider": "RSI · Rete Uno",
+      "url": "https://www.rsi.ch/rete-uno/programmi/informazione/notizie-in-lingua-facile/Notizie-in-lingua-facile--4226540.html",
+      "level": "未分级",
+      "levelBasis": "editorial",
+      "levelLabel": "简明意语新闻 · 非 CEFR 分级",
+      "kind": "news",
+      "addedAt": "2026-12-03",
+      "sourcePublishedAt": "2026-12-03",
+      "duration": "约 2 分钟",
+      "evidenceStatus": "metadata_only",
+      "guideZh": "下面是本期值得记的词和表达。音频和文字稿请到 RSI 原站查看，文字稿在播放器下方。",
+      "verificationZh": "核对了 RSI 官方单集日期、时长、录音入口和意大利语稿件。未核验播放或音质；仅提供官方链接及词语释义。",
+      "vocabularyLabel": "原站稿件中的词和表达",
+      "vocabulary": [
+        {
+          "text": "trovare un accordo",
+          "zh": "达成协议；取得一致"
+        },
+        {
+          "text": "candidarsi",
+          "zh": "提出申请；在本期指申办赛事"
+        },
+        {
+          "text": "in media",
+          "zh": "平均而言"
+        },
+        {
+          "text": "un buono acquisto",
+          "zh": "购物券"
+        },
+        {
+          "text": "un sondaggio",
+          "zh": "一项调查"
+        }
+      ],
+      "questions": []
+    },
+    {
       "id": "de-dlf-alkoholfreies-bier-2026-12-02",
       "lang": "de",
       "title": "Maschinelles Lernen: Alkoholfreies Bier, das wie echtes schmeckt",
