@@ -3,6 +3,48 @@
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
     {
+      "id": "it-rsi-facile-2026-12-04",
+      "lang": "it",
+      "title": "Notizie in lingua facile · 4 dicembre 2026",
+      "titleZh": "RSI 简明新闻｜12 月 4 日词汇与表达",
+      "provider": "RSI · Rete Uno",
+      "url": "https://www.rsi.ch/rete-uno/programmi/informazione/notizie-in-lingua-facile/Notizie-in-lingua-facile--4226948.html",
+      "level": "未分级",
+      "levelBasis": "editorial",
+      "levelLabel": "简明意语新闻 · 非 CEFR 分级",
+      "kind": "news",
+      "addedAt": "2026-12-04",
+      "sourcePublishedAt": "2026-12-04",
+      "duration": "约 3 分钟",
+      "evidenceStatus": "metadata_only",
+      "guideZh": "下面是本期值得记的词和表达。到 RSI 原站收听音频；往播放器下方滑，找到第一节「Svizzera」，即可看到文字稿。",
+      "verificationZh": "核对了 RSI 官方单集日期、时长、录音入口和意大利语稿件。未核验播放或音质；仅提供官方链接及词语释义。",
+      "vocabularyLabel": "原站稿件中的词",
+      "vocabulary": [
+        {
+          "text": "il preventivo",
+          "zh": "预算；其他语境中也可指事先估价"
+        },
+        {
+          "text": "dire no a",
+          "zh": "拒绝；不赞成"
+        },
+        {
+          "text": "sia … sia …",
+          "zh": "……和……两者都"
+        },
+        {
+          "text": "per motivi diversi",
+          "zh": "出于不同的原因"
+        },
+        {
+          "text": "fare una proposta",
+          "zh": "提出建议；提出方案"
+        }
+      ],
+      "questions": []
+    },
+    {
       "id": "de-zdf-logo-streusalz-2026-12-02",
       "lang": "de",
       "title": "Darum ist Streusalz oft verboten",
