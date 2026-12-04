@@ -1,7 +1,41 @@
 {
-  "verifiedAt": "2026-12-03",
+  "verifiedAt": "2026-12-04",
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
+    {
+      "id": "de-zdf-logo-streusalz-2026-12-02",
+      "lang": "de",
+      "title": "Darum ist Streusalz oft verboten",
+      "titleZh": "ZDF logo!｜为什么很多地方限制使用融雪盐？",
+      "provider": "ZDF · logo!",
+      "url": "https://www.zdf.de/video/magazine/logo-154/streusalz-verboten-einfach-erklaert-100",
+      "level": "未分级",
+      "levelBasis": "editorial",
+      "levelLabel": "德语儿童新闻 · 非 CEFR 分级",
+      "kind": "news",
+      "addedAt": "2026-12-04",
+      "sourcePublishedAt": "2026-12-02",
+      "duration": "01:35",
+      "evidenceStatus": "metadata_only",
+      "guideZh": "第一遍，听听为什么会在雪地上撒盐。第二遍，试着用德语写下融雪盐的一个坏处。短片没有字幕；想开字幕，可以在 ZDF 找到 12 月 2 日的 logo! 完整节目，从约 3:44 的第三段开始看。",
+      "verificationZh": "已核对 ZDF 原站日期、短片媒体时长，以及完整版对应段落的德语字幕。未验证网页播放器的实际音质；本条只提供导听，不设自动判分。",
+      "vocabularyLabel": "听前词汇",
+      "vocabulary": [
+        {
+          "text": "das Streusalz",
+          "zh": "融雪盐"
+        },
+        {
+          "text": "der Gefrierpunkt",
+          "zh": "冰点"
+        },
+        {
+          "text": "schmelzen",
+          "zh": "融化"
+        }
+      ],
+      "questions": []
+    },
     {
       "id": "it-rsi-facile-2026-12-03",
       "lang": "it",
