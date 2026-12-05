@@ -282,19 +282,18 @@
       "lang": "fr",
       "title": "Éthiopie : un loup pollinisateur ?",
       "titleZh": "埃塞俄比亚狼会帮花授粉吗？",
-      "provider": "TV5MONDE EDU · Regards sur l’actualité",
-      "url": "https://apprendre.tv5monde.com/fr/exercices/a2-elementaire/ethiopie-un-loup-pollinisateur",
+      "provider": "ARTE",
+      "url": "https://www.arte.tv/fr/videos/136143-000-A/ethiopie-un-predateur-devenu-pollinisateur/",
       "level": "A2",
       "levelBasis": "provider",
-      "levelLabel": "原站练习标为 A2",
+      "levelLabel": "原 TV5MONDE EDU 练习标为 A2",
       "kind": "lesson",
       "addedAt": "2026-12-01",
-      "sourcePublishedAt": "2026-11-20",
-      "duration": "约 2 分 37 秒",
+      "duration": "约 2 分 40 秒",
       "evidenceStatus": "official_transcript",
       "summaryZh": "跟着野生动物摄影师走进埃塞俄比亚巴莱山，听他如何从狼舔食花蜜这一行为发现新的研究线索。",
-      "guideZh": "从原站第一项进入视频。先听狼在做什么，再听摄影师如何协助当地团队。结尾留意：有观察证据，不等于研究已经证实。",
-      "verificationZh": "按原站播放器官方法语字幕核对题目；视频文件可访问，未验收音质。",
+      "guideZh": "在 ARTE 原站播放法语视频。先听狼在做什么，再听摄影师如何协助当地团队。听到结尾，留意研究是否已经证实了狼的作用。",
+      "verificationZh": "原 TV5MONDE EDU（Regards sur l’actualité）A2 活动于 2026-11-20 发布，现已下架。现链接 ARTE 法语播出版；题目依据原活动的官方法语字幕核对，三处答题片段与替代视频对应。",
       "vocabularyLabel": "听力关键词",
       "vocabulary": [
         {
@@ -325,7 +324,7 @@
             "Pour compter les fleurs de la vallée à partir des photos."
           ],
           "answerIndex": 1,
-          "explanationZh": "01:09–01:16：他把照片分享给保护项目的当地团队，以便了解这种行为有多普遍。"
+          "explanationZh": "01:09–01:17：他把照片分享给保护项目的当地团队，以便了解这种行为有多普遍。"
         },
         {
           "id": "q2",
@@ -337,7 +336,7 @@
             "En transportant du pollen d’une fleur à l’autre."
           ],
           "answerIndex": 3,
-          "explanationZh": "00:53–01:00：报道说狼可能把花粉从一朵花带到另一朵花，帮助植物繁殖。条件式表示可能性。"
+          "explanationZh": "00:53–01:01：报道说狼可能把花粉从一朵花带到另一朵花，帮助植物繁殖。条件式表示可能性。"
         },
         {
           "id": "q3",
@@ -349,7 +348,7 @@
             "L’équipe a montré que seules les jeunes louves jouent ce rôle."
           ],
           "answerIndex": 0,
-          "explanationZh": "02:25–02:30：结尾说明，还需要更多研究来确认它是否确实发挥授粉作用。"
+          "explanationZh": "02:25–02:31：结尾说明，还需要更多研究来确认它是否确实发挥授粉作用。"
         }
       ]
     },
