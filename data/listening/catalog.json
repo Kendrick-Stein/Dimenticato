@@ -1,7 +1,83 @@
 {
-  "verifiedAt": "2026-12-04",
+  "verifiedAt": "2026-12-06",
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
+    {
+      "id": "fr-tv5-langage-animal-2026-12-04",
+      "lang": "fr",
+      "title": "Et si parler avec les animaux devenait possible ?",
+      "titleZh": "AI 能帮我们听懂动物吗？",
+      "provider": "TV5MONDE EDU · Regards sur l’actualité",
+      "url": "https://apprendre.tv5monde.com/fr/exercices/a2-elementaire/et-si-parler-avec-les-animaux-devenait-possible",
+      "level": "A2",
+      "levelBasis": "provider",
+      "levelLabel": "原站练习标为 A2",
+      "kind": "lesson",
+      "addedAt": "2026-12-06",
+      "sourcePublishedAt": "2026-12-04",
+      "duration": "02:28",
+      "evidenceStatus": "official_transcript",
+      "summaryZh": "从狗叫到鬣狗的笑声，听听研究者现在能理解哪些动物信号，又有哪些还听不懂。",
+      "guideZh": "进原站后打开第 1 项，点播放并打开声音。第一遍听到了哪些动物；第二遍留意，片中的生物学家觉得未来的翻译器能告诉人什么。",
+      "verificationZh": "题目按 TV5MONDE 官方法语逐字稿核对。原站 A2 活动于 2026-12-04 发布，视频来自 France 2。网页播放器已启动并推进；未独立确认音质。该活动限时开放。",
+      "vocabularyLabel": "听前词汇",
+      "vocabulary": [
+        {
+          "text": "un aboiement",
+          "zh": "一声狗叫"
+        },
+        {
+          "text": "décrypter",
+          "zh": "解读；弄懂一段信号"
+        },
+        {
+          "text": "une hyène",
+          "zh": "鬣狗"
+        },
+        {
+          "text": "être de bonne humeur",
+          "zh": "心情好"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Qu’est-ce que la deuxième femme interrogée aimerait savoir grâce à la traduction ?",
+          "options": [
+            "Si sa chienne a mal quelque part.",
+            "Si sa chienne préfère rester dehors.",
+            "Si sa chienne reconnaît les voisins.",
+            "Si sa chienne entend les autres chiens."
+          ],
+          "answerIndex": 0,
+          "explanationZh": "第二位养狗人举的例子包括：她想知道狗是不是哪里疼，而不只是猜它在想什么。"
+        },
+        {
+          "id": "q2",
+          "prompt": "D’après le biologiste, quand les hyènes peuvent-elles rire autour d’une proie ?",
+          "options": [
+            "Quand elles cherchent à appeler le groupe.",
+            "Quand elles veulent effrayer leur proie.",
+            "Quand elles sont frustrées pendant le repas.",
+            "Quand elles entendent un autre animal rire."
+          ],
+          "answerIndex": 2,
+          "explanationZh": "生物学家举了进食时的例子：有些鬣狗因为受挫而发出像笑一样的声音。"
+        },
+        {
+          "id": "q3",
+          "prompt": "Quel exemple le biologiste donne-t-il de ce qu’un traducteur pourrait indiquer ?",
+          "options": [
+            "Le temps qu’il fera demain.",
+            "L’âge de l’animal qui fait le bruit.",
+            "Le chemin vers un autre groupe.",
+            "La mauvaise humeur de l’animal."
+          ],
+          "answerIndex": 3,
+          "explanationZh": "他说未来或许能从信号判断动物的心情，但并不意味着能翻译所有内容；天气问题是他举的反例。"
+        }
+      ]
+    },
     {
       "id": "it-rsi-facile-2026-12-04",
       "lang": "it",
