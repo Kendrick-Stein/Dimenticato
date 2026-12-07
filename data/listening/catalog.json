@@ -1,7 +1,49 @@
 {
-  "verifiedAt": "2026-12-06",
+  "verifiedAt": "2026-12-07",
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
+    {
+      "id": "it-rsi-facile-2026-12-07",
+      "lang": "it",
+      "title": "Notizie in lingua facile · 7 dicembre 2026",
+      "titleZh": "RSI 简明新闻｜12 月 7 日词汇与表达",
+      "provider": "RSI · Rete Uno",
+      "url": "https://www.rsi.ch/rete-uno/programmi/informazione/notizie-in-lingua-facile/Notizie-in-lingua-facile--4226651.html",
+      "level": "未分级",
+      "levelBasis": "editorial",
+      "levelLabel": "简明意语新闻 · 非 CEFR 分级",
+      "kind": "news",
+      "addedAt": "2026-12-07",
+      "sourcePublishedAt": "2026-12-07",
+      "duration": "约 3 分钟",
+      "evidenceStatus": "metadata_only",
+      "guideZh": "下面是本期值得记的词和表达。请到 RSI 原站收听音频；往播放器下方滑，找到第一节「Svizzera」即可看到文字稿。",
+      "verificationZh": "核对了 RSI 官方单集日期、时长、录音入口和意大利语稿件。未核验播放或音质；仅提供官方链接及词语释义。",
+      "vocabularyLabel": "原站稿件中的词和表达",
+      "vocabulary": [
+        {
+          "text": "prendere il posto di",
+          "zh": "接替某人；取代"
+        },
+        {
+          "text": "entrare in gioco",
+          "zh": "加入角逐；开始发挥作用"
+        },
+        {
+          "text": "una misura",
+          "zh": "一项措施"
+        },
+        {
+          "text": "il tasso di disoccupazione",
+          "zh": "失业率"
+        },
+        {
+          "text": "rispetto a",
+          "zh": "与……相比；相对于"
+        }
+      ],
+      "questions": []
+    },
     {
       "id": "fr-tv5-langage-animal-2026-12-04",
       "lang": "fr",
