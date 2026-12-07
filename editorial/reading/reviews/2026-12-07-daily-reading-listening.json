@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-07",
+  "baseline": "17d94e3f40c17fc4b9a1aa94c2105234cde5f3c7",
+  "status": "passed-editorial-technical-and-private-browser-prepublication-gates",
+  "reading": [
+    {
+      "id": "2026-12-07-it-istat-vendite-ottobre",
+      "storyId": "istat-141976-retail-october-2026",
+      "source": "https://www.istat.it/comunicato-stampa/commercio-al-dettaglio-ottobre-2026/",
+      "originalDate": "2026-12-04",
+      "rights": "Istat original communiqué 141976 and own methodological note; original learning adaptation based on figures and definitions, credited and linked as CC BY 4.0; no photos, tables or third-party content copied. https://www.istat.it/note-legali/",
+      "level": "A2 (editorial estimate)",
+      "bodyWords": 169,
+      "pairedSentences": 14,
+      "independentReview": {
+        "finalMaskSha256": "45b68462c568b25b114fde09c4ecd9f9c0bf2196f5cc29711a4751187ede8e41",
+        "practiceAnswerIndices": [
+          1,
+          3,
+          2,
+          0,
+          2
+        ],
+        "comprehensionAnswerIndices": [
+          1,
+          3,
+          0
+        ],
+        "examinerEvidence": [
+          [
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s9",
+            "s10",
+            "s11",
+            "s12",
+            "s13",
+            "s14"
+          ],
+          [
+            "s9",
+            "s10",
+            "s11"
+          ],
+          [
+            "s10",
+            "s11",
+            "s12",
+            "s13",
+            "s14"
+          ]
+        ],
+        "notes": "Independent masked solve, 8/8; wording of s1 and s10 polished and retested by reviewer. Cloze p4 unique given the Chinese cue. Year-on-year and month-on-month bases kept separate; volume means value adjusted for price changes, not count of items.",
+        "exactSha256": {
+          "articles": "cb7c463bdd96449a7050220a4b63a1126b78b811093fd267ae67602d310da41b",
+          "practice": "7d1e0319ac515b90d9d0834de8bfe3097be7ada4edf50358ec9a98e2604eeef5",
+          "comprehension": "26eaaf41a9c812172066dba5813f53e64607e99d10144b86f110c4f3dd98a1bc"
+        }
+      }
+    }
+  ],
+  "listening": [],
+  "dedup": "Checked exact canonical URL/identity and retail-sales story in main reading/listening, candidate and editorial records, recent private staged material, and open PR search (none); first published 2026-12-04, newer than known archive gap. No prior edition or listening entry edited.",
+  "withheld": [
+    "No Italian B1 or B2–C1, FR/DE/EN readings, or new listening passed all gates in this run. German museum guide remains an unverified reserve; English Changing a meeting time is already catalogued. RSI runs separately."
+  ],
+  "gates": {
+    "full": "47 harnesses — 490692 passed, 0 failed, 0 known issues",
+    "privateBrowser": [
+      "375px it: catalog and article; translation, both quizzes, evidence and lock/reset; exact data requests and no overflow",
+      "1280px it: catalog and article; translation, both quizzes, evidence and lock/reset; exact data requests and no overflow"
+    ]
+  }
+}

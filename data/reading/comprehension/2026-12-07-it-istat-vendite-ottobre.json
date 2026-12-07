@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-07-it-istat-vendite-ottobre",
+  "lang": "it",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "main-idea",
+      "prompt": "Che cosa spiega il testo sulle vendite di ottobre?",
+      "promptZh": "文章主要解释了关于 10 月零售的什么？",
+      "options": [
+        "Come si confrontano i prezzi in negozio e su Internet.",
+        "Come cambiano le vendite secondo il periodo e la misura scelti.",
+        "Perché le persone decidono di comprare su Internet.",
+        "Quali prodotti si vendono di più nei diversi negozi."
+      ],
+      "answerIndex": 1,
+      "evidence": [
+        "s2",
+        "s5",
+        "s10",
+        "s11"
+      ],
+      "explanationZh": "第 2、5 句说明有两种比较时期和两个指标，第 10、11 句给出不同结果。文章没有解释网购动机，也没讨论商品排名。"
+    },
+    {
+      "id": "q2",
+      "kind": "detail",
+      "prompt": "Rispetto a ottobre 2025, come sono cambiate le vendite al dettaglio nel complesso?",
+      "promptZh": "与 2025 年 10 月相比，整体零售如何变化？",
+      "options": [
+        "Sono saliti sia il valore sia il volume.",
+        "È sceso il valore ed è salito il volume.",
+        "Sono scesi sia il valore sia il volume.",
+        "È salito il valore ed è sceso il volume."
+      ],
+      "answerIndex": 3,
+      "evidence": [
+        "s9",
+        "s10",
+        "s11"
+      ],
+      "explanationZh": "第 9–10 句是同比：金额上升 0.9%，销量指标下降 1.6%。两项都降是第 11 句的环比结果。"
+    },
+    {
+      "id": "q3",
+      "kind": "inference",
+      "prompt": "Quale esempio mostra che valore e volume possono salire insieme?",
+      "promptZh": "哪个例子说明销售金额和销售量可以一起上升？",
+      "options": [
+        "Le vendite online rispetto a ottobre 2025.",
+        "Tutte le vendite rispetto a settembre 2026.",
+        "Tutte le vendite rispetto a ottobre 2025.",
+        "I canali diversi da quello online rispetto a ottobre 2025."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14"
+      ],
+      "explanationZh": "第 12–13 句明确指网上销售，同比金额和销量都上升。第 10–11 句的整体数据都不是双升；第 14 句说明其他渠道没有同比销量增长。"
+    }
+  ]
+}

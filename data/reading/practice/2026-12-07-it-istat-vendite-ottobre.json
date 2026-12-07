@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-07-it-istat-vendite-ottobre",
+  "lang": "it",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s3",
+      "start": 23,
+      "answer": "precedente",
+      "options": [
+        "successivo",
+        "precedente",
+        "corrente",
+        "seguente"
+      ],
+      "explanation": "文中是 10 月，与 9 月比较；precedente 表示紧接在前的。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s5",
+      "start": 20,
+      "answer": "misure",
+      "options": [
+        "misura",
+        "misurare",
+        "misurate",
+        "misure"
+      ],
+      "explanation": "due 后用名词 misura 的复数 misure，此处指两个指标。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s6",
+      "start": 27,
+      "answer": "spende",
+      "options": [
+        "speso",
+        "spendono",
+        "spende",
+        "spendere"
+      ],
+      "explanation": "si spende 泛指“人们花费”，此处搭配第三人称单数。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s10",
+      "start": 27,
+      "answer": "salito",
+      "options": [
+        "salito",
+        "sceso",
+        "rimasto",
+        "calato"
+      ],
+      "explanation": "0.9% 是同比增长，è salito 表示“上升了”。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s13",
+      "start": 30,
+      "answer": "aumentate",
+      "options": [
+        "aumentato",
+        "aumentata",
+        "aumentate",
+        "aumentati"
+      ],
+      "explanation": "主语是阴性复数 le vendite online，跟 助动词 essere（sono）后用 aumentate。"
+    }
+  ]
+}

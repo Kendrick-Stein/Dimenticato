@@ -1,0 +1,286 @@
+{
+  "schema": 1,
+  "id": "2026-12-07-it-istat-vendite-ottobre",
+  "storyId": "istat-141976-retail-october-2026",
+  "lang": "it",
+  "date": "2026-12-07",
+  "category": "work-economy",
+  "topics": [
+    "日常购物",
+    "意大利经济"
+  ],
+  "title": "Le vendite di ottobre: due modi di leggere i dati",
+  "titleZh": "10 月零售数据，怎么看？",
+  "summaryZh": "销售金额涨了，销售量却跌了？用意大利 10 月的零售报告练习两种时间比较。",
+  "level": "A2",
+  "levelReason": "编辑估计 A2：用购物情境练习时间和数字对比，统计术语有逐句中文和词义辅助。",
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "Istat",
+    "author": "Istat",
+    "title": "Commercio al dettaglio – Ottobre 2026",
+    "url": "https://www.istat.it/comunicato-stampa/commercio-al-dettaglio-ottobre-2026/",
+    "publishedAt": "2026-12-04",
+    "lang": "it"
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": "Istat, Commercio al dettaglio – Ottobre 2026, 4 dicembre 2026, CC BY 4.0. Adattamento didattico e traduzione cinese: Dimenticato.",
+  "adaptation": "依据 Istat 意大利语通报及方法说明作简明改写，并附中文对照。只使用官方统计事实，不转载图表或第三方材料。“销售量”是剔除价格变动影响的指标，不等于商品件数。报告中的网上零售渠道指以网上零售为主要或唯一业务的企业。",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "A dicembre l’Istat ha pubblicato i dati sulle vendite al dettaglio di ottobre 2026 in Italia.",
+      "zh": "12 月，意大利国家统计局公布了意大利 2026 年 10 月的零售数据。",
+      "glosses": [
+        {
+          "surface": "vendite",
+          "lemma": "vendita",
+          "zh": "销售"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "text": "Per leggere questi dati si possono fare due confronti.",
+      "zh": "看这组数据可以用两种比较方式。",
+      "glosses": [
+        {
+          "surface": "confronti",
+          "lemma": "confronto",
+          "zh": "比较"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "Il primo è con il mese precedente, settembre 2026.",
+      "zh": "第一种是与上个月，也就是 2026 年 9 月相比。",
+      "glosses": [
+        {
+          "surface": "precedente",
+          "lemma": "precedente",
+          "zh": "前一个的"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "Il secondo è con lo stesso mese dell’anno prima, ottobre 2025.",
+      "zh": "第二种是与上一年的同一个月，也就是 2025 年 10 月相比。",
+      "glosses": [
+        {
+          "surface": "stesso",
+          "lemma": "stesso",
+          "zh": "同一个"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "Il rapporto usa due misure: il valore e il volume.",
+      "zh": "报告采用两个指标：销售金额和销售量。",
+      "glosses": [
+        {
+          "surface": "misure",
+          "lemma": "misura",
+          "zh": "衡量指标"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "Il valore indica quanto si spende, ai prezzi del momento.",
+      "zh": "销售金额反映按当时价格实际花了多少钱。",
+      "glosses": [
+        {
+          "surface": "spende",
+          "lemma": "spendere",
+          "zh": "花费"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "Il volume mostra come cambiano le vendite senza l’effetto dei cambiamenti dei prezzi.",
+      "zh": "销售量指标反映除去价格变动影响后，销售情况如何变化。",
+      "glosses": [
+        {
+          "surface": "effetto",
+          "lemma": "effetto",
+          "zh": "影响"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "Il valore può salire anche quando il volume scende.",
+      "zh": "即使销售量下降，销售金额也可能上升。",
+      "glosses": [
+        {
+          "surface": "scende",
+          "lemma": "scendere",
+          "zh": "下降"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "È quello che si vede nel confronto con ottobre 2025.",
+      "zh": "与 2025 年 10 月相比，就是这种情况。",
+      "glosses": [
+        {
+          "surface": "confronto",
+          "lemma": "confronto",
+          "zh": "比较"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "Nel complesso, il valore è salito dello 0,9 per cento e il volume è sceso dell’1,6 per cento.",
+      "zh": "从零售整体看，销售金额上升了 0.9%，而销售量下降了 1.6%。",
+      "glosses": [
+        {
+          "surface": "salito",
+          "lemma": "salire",
+          "zh": "上升"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "text": "Rispetto a settembre 2026, invece, sono scesi sia il valore sia il volume.",
+      "zh": "但与 2026 年 9 月相比，销售金额和销售量都下降了。",
+      "glosses": [
+        {
+          "surface": "invece",
+          "lemma": "invece",
+          "zh": "但；相比之下"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "text": "Le vendite online offrono un altro esempio.",
+      "zh": "网上零售是另一个例子。",
+      "glosses": [
+        {
+          "surface": "offrono",
+          "lemma": "offrire",
+          "zh": "提供"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "text": "Rispetto a ottobre 2025, sono aumentate del 4,1 per cento in valore e dello 0,8 per cento in volume.",
+      "zh": "与 2025 年 10 月相比，网上零售的销售金额上升了 4.1%，销售量上升了 0.8%。",
+      "glosses": [
+        {
+          "surface": "aumentate",
+          "lemma": "aumentare",
+          "zh": "上升"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "text": "Tra i canali di vendita del rapporto, solo quello online è cresciuto anche in volume.",
+      "zh": "报告比较的销售渠道中，只有网上零售的销售量也有所增长。",
+      "glosses": [
+        {
+          "surface": "canali",
+          "lemma": "canale",
+          "zh": "渠道"
+        }
+      ]
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "precedente",
+        "zh": "前一个的",
+        "lemma": "precedente",
+        "sentenceId": "s3"
+      },
+      {
+        "text": "misure",
+        "zh": "衡量指标",
+        "lemma": "misura",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "spende",
+        "zh": "花费",
+        "lemma": "spendere",
+        "sentenceId": "s6"
+      },
+      {
+        "text": "salito",
+        "zh": "上升",
+        "lemma": "salire",
+        "sentenceId": "s10"
+      },
+      {
+        "text": "invece",
+        "zh": "但；相比之下",
+        "lemma": "invece",
+        "sentenceId": "s11"
+      },
+      {
+        "text": "aumentate",
+        "zh": "上升",
+        "lemma": "aumentare",
+        "sentenceId": "s13"
+      },
+      {
+        "text": "canali",
+        "zh": "渠道",
+        "lemma": "canale",
+        "sentenceId": "s14"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "vendite al dettaglio",
+        "zh": "零售销售",
+        "sentenceId": "s1"
+      },
+      {
+        "text": "Rispetto a settembre 2026",
+        "zh": "与 2026 年 9 月相比",
+        "sentenceId": "s11"
+      },
+      {
+        "text": "sia il valore sia il volume",
+        "zh": "销售金额和销售量两者都……",
+        "sentenceId": "s11"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s8",
+        "note": "anche quando … 表示“即使在……的时候”；用 salire / scendere 表达上升和下降。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "Preferisci fare acquisti online o in negozio? Perché?",
+        "zh": "你更喜欢网购，还是到店里买？为什么？"
+      }
+    ],
+    "expressions": [
+      {
+        "text": "Preferisco comprare in negozio perché posso vedere i prodotti.",
+        "zh": "我更喜欢到店里买，因为我能看到实物。",
+        "note": "Preferisco + 动词原形，说出你更喜欢做什么。"
+      }
+    ]
+  }
+}

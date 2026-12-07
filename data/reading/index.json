@@ -2,6 +2,23 @@
   "schema": 1,
   "articles": [
     {
+      "id": "2026-12-07-it-istat-vendite-ottobre",
+      "lang": "it",
+      "date": "2026-12-07",
+      "title": "Le vendite di ottobre: due modi di leggere i dati",
+      "titleZh": "10 月零售数据，怎么看？",
+      "summaryZh": "销售金额涨了，销售量却跌了？用意大利 10 月的零售报告练习两种时间比较。",
+      "level": "A2",
+      "category": "work-economy",
+      "topics": [
+        "日常购物",
+        "意大利经济"
+      ],
+      "sourceLang": "it",
+      "sourcePublishedAt": "2026-12-04",
+      "contentType": "native-adaptation"
+    },
+    {
       "id": "2026-12-03-it-torino-luci-nei-quartieri",
       "lang": "it",
       "date": "2026-12-03",
