@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-08-fr-blois-eglise-concert",
+  "lang": "fr",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s1",
+      "start": 50,
+      "answer": "programme",
+      "options": [
+        "chantier",
+        "programme",
+        "billet",
+        "musée"
+      ],
+      "explanation": "être au programme 表示列入节目单或安排。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s2",
+      "start": 17,
+      "answer": "complet",
+      "options": [
+        "fragile",
+        "ancien",
+        "complet",
+        "gratuit"
+      ],
+      "explanation": "un concert complet 指座位全部订满，并非免费。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s8",
+      "start": 16,
+      "answer": "duré",
+      "options": [
+        "choisi",
+        "montré",
+        "rendu",
+        "duré"
+      ],
+      "explanation": "durer cinq ans 表示持续五年。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s9",
+      "start": 56,
+      "answer": "solides",
+      "options": [
+        "anciens",
+        "colorés",
+        "solides",
+        "fragiles"
+      ],
+      "explanation": "rendre les murs plus solides 表示让墙体更牢固。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s10",
+      "start": 26,
+      "answer": "vitraux",
+      "options": [
+        "portes",
+        "vitraux",
+        "murs",
+        "toits"
+      ],
+      "explanation": "vitraux 是 vitrail 的复数，指彩色玻璃窗。"
+    }
+  ]
+}

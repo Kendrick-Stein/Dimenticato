@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-08-fr-blois-eglise-concert",
+  "lang": "fr",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "main-idea",
+      "prompt": "Quel titre résume le mieux le texte ?",
+      "promptZh": "哪个标题最能概括这篇文章？",
+      "options": [
+        "Comment acheter une place pour le festival d’hiver.",
+        "Un concert prévu dans une église restaurée de Blois.",
+        "Les étapes de la construction au XIIe siècle.",
+        "Les travaux prévus pour le prochain festival."
+      ],
+      "answerIndex": 1,
+      "evidence": [
+        "s1",
+        "s3",
+        "s8",
+        "s11"
+      ],
+      "explanationZh": "第 1、3 句介绍音乐会与地点；第 8、11 句说明教堂修缮和获奖。两部分合起来才是文章主旨。"
+    },
+    {
+      "id": "q2",
+      "kind": "cause",
+      "prompt": "Pourquoi a-t-on décidé de commencer par certaines parties du bâtiment ?",
+      "promptZh": "为什么决定先修这栋建筑的某些部位？",
+      "options": [
+        "Elles contenaient les plus vieux vitraux.",
+        "Elles étaient fermées au public depuis cinq ans.",
+        "Elles étaient les plus proches de l’entrée.",
+        "Elles avaient le plus besoin d’être réparées."
+      ],
+      "answerIndex": 3,
+      "evidence": [
+        "s6",
+        "s7"
+      ],
+      "explanationZh": "第 6–7 句说明调查发现多处不牢固，工程优先处理最需要修缮的部位。"
+    },
+    {
+      "id": "q3",
+      "kind": "detail",
+      "prompt": "Quel lien le texte fait-il entre les billets et l’église ?",
+      "promptZh": "文中票款和教堂有什么关系？",
+      "options": [
+        "Une partie du prix des billets devait aider à mettre en valeur une œuvre sur place.",
+        "Un billet permettait d’emporter une œuvre de l’église.",
+        "Les billets servaient à financer un autre festival de la ville.",
+        "Le prix des billets finançait toutes les réparations des toits."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s3"
+      ],
+      "explanationZh": "第 3 句说的是部分票款的计划用途：展现教堂内一件艺术品的价值，并非支付屋顶修缮费。"
+    }
+  ]
+}

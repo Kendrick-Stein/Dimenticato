@@ -155,6 +155,23 @@
       "contentType": "native-adaptation"
     },
     {
+      "id": "2026-12-08-fr-blois-eglise-concert",
+      "lang": "fr",
+      "date": "2026-12-08",
+      "title": "Un concert dans une vieille église",
+      "titleZh": "一座老教堂里的音乐会",
+      "summaryZh": "从布卢瓦的一场冬季音乐会，读懂老教堂的修缮与新用途。",
+      "level": "A2",
+      "category": "culture",
+      "topics": [
+        "建筑修缮",
+        "节庆音乐会"
+      ],
+      "sourceLang": "fr",
+      "sourcePublishedAt": "2026-11-24",
+      "contentType": "native-adaptation"
+    },
+    {
       "id": "2026-11-29-it-cineriuso-dal-set",
       "lang": "it",
       "date": "2026-11-29",

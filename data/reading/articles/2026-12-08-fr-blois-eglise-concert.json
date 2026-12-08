@@ -1,0 +1,262 @@
+{
+  "schema": 1,
+  "id": "2026-12-08-fr-blois-eglise-concert",
+  "storyId": "blois-saint-nicolas-restoration-concert-december-2026",
+  "lang": "fr",
+  "date": "2026-12-08",
+  "category": "culture",
+  "topics": [
+    "建筑修缮",
+    "节庆音乐会"
+  ],
+  "title": "Un concert dans une vieille église",
+  "titleZh": "一座老教堂里的音乐会",
+  "summaryZh": "从布卢瓦的一场冬季音乐会，读懂老教堂的修缮与新用途。",
+  "level": "A2",
+  "levelReason": "编辑估计 A2：以简短的过去时句子串联节庆和修缮，较难的表达有中文辅助。",
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "Ministère de la Culture · DRAC Centre-Val de Loire",
+    "author": "Ministère de la Culture · DRAC Centre-Val de Loire",
+    "title": "L’église Saint-Nicolas Saint-Laumer de Blois retrouve son éclat",
+    "url": "https://www.culture.gouv.fr/regions/drac-centre-val-de-loire/actualites-regionales-centre-val-de-loire/l-eglise-saint-nicolas-saint-laumer-de-blois-retrouve-son-eclat",
+    "publishedAt": "2026-11-24",
+    "lang": "fr"
+  },
+  "license": {
+    "name": "CC BY-SA 3.0 FR",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/fr/"
+  },
+  "attribution": "Ministère de la Culture, DRAC Centre-Val de Loire, 24 novembre 2026 (CC BY-SA 3.0 FR). Adaptation pédagogique et traduction chinoise : Dimenticato. Programme du concert : Ville de Blois, Des Lyres d’hiver.",
+  "adaptation": "据法国文化部原生法语报道分级改写，音乐会信息来自布卢瓦市官方节目单：https://hiver.blois.fr/2026/programme/gospelchurch-concert 。票款用途为节目单所载计划，并非实际拨款结果。未转载原图或第三方作品。",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "Le 7 décembre 2026, un concert de gospel était au programme du festival d’hiver de Blois.",
+      "zh": "2026 年 12 月 7 日，布卢瓦冬季节庆的节目单上有一场福音音乐会。",
+      "glosses": [
+        {
+          "surface": "programme",
+          "lemma": "programme",
+          "zh": "节目单；安排"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "text": "Le concert était complet.",
+      "zh": "这场音乐会的座位已经订满。",
+      "glosses": [
+        {
+          "surface": "complet",
+          "lemma": "complet",
+          "zh": "满座的"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "Une partie de l’argent des billets devait servir à mettre en valeur une œuvre de l’église Saint-Nicolas, où le concert était prévu.",
+      "zh": "音乐会原定在圣尼古拉教堂举行，部分票款计划用于展现教堂里一件艺术品的价值。",
+      "glosses": [
+        {
+          "surface": "devait",
+          "lemma": "devoir",
+          "zh": "按计划要"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "Cette église est la plus ancienne de Blois.",
+      "zh": "这座教堂是布卢瓦最古老的教堂。",
+      "glosses": [
+        {
+          "surface": "ancienne",
+          "lemma": "ancien",
+          "zh": "古老的"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "On a commencé à la construire au XIIe siècle.",
+      "zh": "教堂于 12 世纪开始建造。",
+      "glosses": [
+        {
+          "surface": "construire",
+          "lemma": "construire",
+          "zh": "建造"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "Bien plus tard, en 2017, une étude a montré que plusieurs parties du bâtiment étaient fragiles.",
+      "zh": "很久以后的 2017 年，一项调查发现这栋建筑的多处结构不牢固。",
+      "glosses": [
+        {
+          "surface": "fragiles",
+          "lemma": "fragile",
+          "zh": "不牢固的"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "On a donc prévu de réparer d’abord les parties qui en avaient le plus besoin.",
+      "zh": "因此，修缮计划优先处理最需要维修的部位。",
+      "glosses": [
+        {
+          "surface": "réparer",
+          "lemma": "réparer",
+          "zh": "修理；修缮"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "Les travaux ont duré cinq ans, de décembre 2020 à décembre 2025.",
+      "zh": "工程从 2020 年 12 月持续到 2025 年 12 月，历时五年。",
+      "glosses": [
+        {
+          "surface": "duré",
+          "lemma": "durer",
+          "zh": "持续"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "Des équipes ont réparé les toits et rendu les murs plus solides.",
+      "zh": "施工团队修好了屋顶，加固了墙体。",
+      "glosses": [
+        {
+          "surface": "solides",
+          "lemma": "solide",
+          "zh": "牢固的"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "D’autres ont restauré les vitraux, ces fenêtres faites de morceaux de verre, souvent de plusieurs couleurs.",
+      "zh": "其他团队修复了彩色玻璃窗。这种窗通常由多种颜色的玻璃片拼成。",
+      "glosses": [
+        {
+          "surface": "vitraux",
+          "lemma": "vitrail",
+          "zh": "彩色玻璃窗"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "text": "En novembre 2026, la ville a reçu un prix pour ces travaux.",
+      "zh": "2026 年 11 月，市政府因这项修缮工程获奖。",
+      "glosses": [
+        {
+          "surface": "prix",
+          "lemma": "prix",
+          "zh": "奖项"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "text": "Le festival montre que cette église peut aussi servir de lieu de rencontre.",
+      "zh": "节庆活动表明，这座教堂还可以作为人们聚会的场所。",
+      "glosses": [
+        {
+          "surface": "rencontre",
+          "lemma": "rencontre",
+          "zh": "相聚；见面"
+        }
+      ]
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "programme",
+        "zh": "节目单；安排",
+        "lemma": "programme",
+        "sentenceId": "s1"
+      },
+      {
+        "text": "complet",
+        "zh": "满座的",
+        "lemma": "complet",
+        "sentenceId": "s2"
+      },
+      {
+        "text": "fragiles",
+        "zh": "不牢固的",
+        "lemma": "fragile",
+        "sentenceId": "s6"
+      },
+      {
+        "text": "réparer",
+        "zh": "修理；修缮",
+        "lemma": "réparer",
+        "sentenceId": "s7"
+      },
+      {
+        "text": "duré",
+        "zh": "持续",
+        "lemma": "durer",
+        "sentenceId": "s8"
+      },
+      {
+        "text": "solides",
+        "zh": "牢固的",
+        "lemma": "solide",
+        "sentenceId": "s9"
+      },
+      {
+        "text": "vitraux",
+        "zh": "彩色玻璃窗",
+        "lemma": "vitrail",
+        "sentenceId": "s10"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "au programme",
+        "zh": "列入节目单；在计划之中",
+        "sentenceId": "s1"
+      },
+      {
+        "text": "mettre en valeur une œuvre",
+        "zh": "展现一件艺术品的价值；让它更受关注",
+        "sentenceId": "s3"
+      },
+      {
+        "text": "servir de lieu de rencontre",
+        "zh": "用作人们聚会的场所",
+        "sentenceId": "s12"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s8",
+        "note": "durer + 时长表示“持续多久”；de … à … 表示“从……到……”。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "Quel événement aimerais-tu voir dans un bâtiment ancien ?",
+        "zh": "你想在一座老建筑里看什么活动？"
+      }
+    ],
+    "expressions": [
+      {
+        "text": "J’aimerais écouter un concert dans une vieille église.",
+        "zh": "我想在一座老教堂里听音乐会。",
+        "note": "用 J’aimerais + 动词原形，说出想做的事。"
+      }
+    ]
+  }
+}
