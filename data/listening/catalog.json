@@ -1,7 +1,41 @@
 {
-  "verifiedAt": "2026-12-08",
+  "verifiedAt": "2026-12-09",
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
+    {
+      "id": "de-tagesschau-einfach-2026-12-08",
+      "lang": "de",
+      "title": "tagesschau in Einfacher Sprache: 8. Dezember 2026",
+      "titleZh": "德国简明新闻｜光明节与养老金改革",
+      "provider": "ARD-aktuell · tagesschau",
+      "url": "https://www.tagesschau.de/tagesschau_in_einfacher_sprache/audio-3644276.html",
+      "level": "未分级",
+      "levelBasis": "editorial",
+      "levelLabel": "简明德语广播 · 非 CEFR 分级",
+      "kind": "news",
+      "addedAt": "2026-12-09",
+      "sourcePublishedAt": "2026-12-08",
+      "duration": "09:37",
+      "evidenceStatus": "metadata_only",
+      "guideZh": "不用一次听完。先听出节目从哪个话题转到光明节，再回听节日那一段，记下一个人名、地点或时间。下方是主题预习词。",
+      "verificationZh": "节目日期、时长及主题来自 ARD 原站。链接跳转至官方播放器，不在本站转载音频或字幕；本条仅供导听。",
+      "vocabularyLabel": "主题预习词",
+      "vocabulary": [
+        {
+          "text": "das Lichterfest",
+          "zh": "灯节；本期指犹太教光明节"
+        },
+        {
+          "text": "die Rentenreform",
+          "zh": "养老金制度改革"
+        },
+        {
+          "text": "die Entscheidung",
+          "zh": "决定"
+        }
+      ],
+      "questions": []
+    },
     {
       "id": "it-rsi-facile-2026-12-08",
       "lang": "it",

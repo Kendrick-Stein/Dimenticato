@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "id": "2026-12-09-fr-caillebotte-orsay",
+  "storyId": "fr-culture-caillebotte-boulevard-orsay-2026-12-03",
+  "lang": "fr",
+  "date": "2026-12-09",
+  "category": "culture",
+  "topics": [
+    "印象派绘画",
+    "巴黎博物馆"
+  ],
+  "title": "Paris vu d’un balcon",
+  "titleZh": "从阳台上看巴黎",
+  "summaryZh": "卡耶博特从自家阳台画下巴黎街景。这幅画为什么让评论家吃惊，又怎么进了奥赛博物馆？",
+  "level": "A2",
+  "levelReason": "编辑估计 A2：用常见地点和视觉词汇串联事件；涉及文化与收藏的词有中文辅助。",
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "Ministère de la Culture",
+    "author": "Ministère de la Culture",
+    "title": "La ministre de la Culture, Catherine Pégard, annonce l’entrée dans les collections nationales, au profit du musée d’Orsay, de Boulevard vu d’en haut de Gustave Caillebotte, acquis grâce au mécénat exclusif de Société Générale",
+    "url": "https://www.culture.gouv.fr/presse/communiques-de-presse/la-ministre-de-la-culture-catherine-pegard-annonce-l-entree-dans-les-collections-nationales-au-profit-du-musee-d-orsay-de-boulevard-vu-d-en-hau",
+    "publishedAt": "2026-12-03",
+    "lang": "fr"
+  },
+  "license": {
+    "name": "CC BY-SA 3.0 FR",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/fr/"
+  },
+  "attribution": "Ministère de la Culture, communiqué du 3 décembre 2026. Adaptation pédagogique et traduction chinoise : Dimenticato, diffusées sous licence CC BY-SA 3.0 FR.",
+  "adaptation": "取自法国文化部发布的法语公告，由 Dimenticato 重新组织、分级改写并逐句译注；未转载图片或第三方引语。",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "En 1880, Gustave Caillebotte a peint une rue de Paris depuis son balcon.",
+      "zh": "1880 年，古斯塔夫·卡耶博特从自家阳台上画了一条巴黎街道。",
+      "glosses": [
+        {
+          "surface": "balcon",
+          "lemma": "balcon",
+          "zh": "阳台"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "text": "Il habitait alors avec son frère, au 31, boulevard Haussmann.",
+      "zh": "当时，他和兄弟一起住在奥斯曼大道 31 号。",
+      "glosses": [
+        {
+          "surface": "habitait",
+          "lemma": "habiter",
+          "zh": "居住（未完成过去时）"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "Dans le tableau, on regarde la rue d’en haut, et non depuis le trottoir.",
+      "zh": "在画中，我们从高处而不是从人行道上看这条街。",
+      "glosses": [
+        {
+          "surface": "trottoir",
+          "lemma": "trottoir",
+          "zh": "人行道"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "On voit seulement une partie du boulevard, avec des arbres et des passants.",
+      "zh": "画中只看到大道的一部分，有树，也有行人。",
+      "glosses": [
+        {
+          "surface": "passants",
+          "lemma": "passant",
+          "zh": "行人"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "Les gens et les feuilles donnent une impression de mouvement.",
+      "zh": "行人和树叶让人感觉画面在动。",
+      "glosses": [
+        {
+          "surface": "mouvement",
+          "lemma": "mouvement",
+          "zh": "运动；动感"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "En 1882, le public a pu découvrir le tableau dans une exposition impressionniste.",
+      "zh": "1882 年，公众有机会在一次印象派展览上看到这幅画。",
+      "glosses": [
+        {
+          "surface": "exposition",
+          "lemma": "exposition",
+          "zh": "展览"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "À l’époque, cette façon de montrer la ville a surpris les critiques.",
+      "zh": "在当时，这种表现城市的方式让评论家感到意外。",
+      "glosses": [
+        {
+          "surface": "surpris",
+          "lemma": "surprendre",
+          "zh": "使……感到意外"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "En février 2026, la France a classé le tableau comme trésor national.",
+      "zh": "2026 年 2 月，法国将这幅画列为国宝。",
+      "glosses": [
+        {
+          "surface": "classé",
+          "lemma": "classer",
+          "zh": "将……列入（某类）"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "Puis l’œuvre est entrée dans les collections nationales grâce au soutien de la Société Générale.",
+      "zh": "后来，在法国兴业银行的资助下，这件作品被纳入法国国家收藏。",
+      "glosses": [
+        {
+          "surface": "soutien",
+          "lemma": "soutien",
+          "zh": "支持；此处指资助"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "Cette banque a un lien avec l’histoire du tableau : en 1912, le bâtiment où vivait le peintre est devenu son siège.",
+      "zh": "这家银行和这幅画的历史也有关联：画家曾住过的那栋楼，在 1912 年成了这家银行的总部。",
+      "glosses": [
+        {
+          "surface": "siège",
+          "lemma": "siège",
+          "zh": "机构总部"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "text": "Le musée d’Orsay présente le tableau au cinquième étage, dans la salle 32, à partir du 4 décembre 2026.",
+      "zh": "从 2026 年 12 月 4 日起，奥赛博物馆在五楼 32 号展厅展出这幅画。",
+      "glosses": [
+        {
+          "surface": "étage",
+          "lemma": "étage",
+          "zh": "楼层"
+        }
+      ]
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "balcon",
+        "zh": "阳台",
+        "sentenceId": "s1"
+      },
+      {
+        "text": "passants",
+        "lemma": "passant",
+        "zh": "行人",
+        "sentenceId": "s4"
+      },
+      {
+        "text": "siège",
+        "zh": "总部",
+        "sentenceId": "s10"
+      },
+      {
+        "text": "exposition",
+        "zh": "展览",
+        "sentenceId": "s6"
+      },
+      {
+        "text": "soutien",
+        "zh": "支持；资助",
+        "sentenceId": "s9"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "d’en haut",
+        "zh": "从高处",
+        "sentenceId": "s3"
+      },
+      {
+        "text": "grâce au soutien de",
+        "zh": "在……的支持下",
+        "sentenceId": "s9"
+      },
+      {
+        "text": "à partir du 4 décembre",
+        "zh": "从 12 月 4 日起",
+        "sentenceId": "s11"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s3",
+        "note": "et non 表示「而不是」，对照两种观看位置。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "Si tu peins ta rue, d’où veux-tu la regarder ?",
+        "zh": "如果要画你住的那条街，你想从哪里看？"
+      }
+    ],
+    "expressions": [
+      {
+        "text": "Depuis mon balcon, je vois…",
+        "zh": "从我家阳台上，我能看到……",
+        "note": "后面接想描述的人、景物或建筑。"
+      }
+    ]
+  }
+}

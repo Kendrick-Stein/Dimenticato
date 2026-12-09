@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-09",
+  "baseline": "28799f5d5c4f5cf219dafdad84578f544a0a6c31",
+  "status": "passed-editorial-technical-and-private-browser-prepublication-gates",
+  "reading": [
+    {
+      "id": "2026-12-09-fr-caillebotte-orsay",
+      "storyId": "fr-culture-caillebotte-boulevard-orsay-2026-12-03",
+      "source": "https://www.culture.gouv.fr/presse/communiques-de-presse/la-ministre-de-la-culture-catherine-pegard-annonce-l-entree-dans-les-collections-nationales-au-profit-du-musee-d-orsay-de-boulevard-vu-d-en-hau",
+      "originalDate": "2026-12-03",
+      "rights": "Ministry institutional press-release prose, CC BY-SA 3.0 FR under https://www.culture.gouv.fr/mentions-legales §4.3.1(a); adaptation and translation credited, shared alike. No images, logos or third-party quotations copied.",
+      "level": "A2 (editorial estimate)",
+      "bodyWords": 152,
+      "pairedSentences": 11,
+      "independentReview": {
+        "finalMaskSha256": "558a886e3cc6247022bc5118d88a1a03eb9e9501077052b5ad18867f5dbe691d",
+        "practiceAnswerIndices": [
+          0,
+          2,
+          3,
+          1,
+          0
+        ],
+        "comprehensionAnswerIndices": [
+          2,
+          0,
+          3
+        ],
+        "examinerEvidence": [
+          [
+            "s1",
+            "s3",
+            "s9",
+            "s11"
+          ],
+          [
+            "s3",
+            "s6",
+            "s7"
+          ],
+          [
+            "s10"
+          ]
+        ],
+        "notes": "Independent masked solve 8/8. Canonical source ties critical reception to the 1882 exhibition paragraph; another independent reviewer checked every pair, date, rights, and level. Learning summary added two already-exact gloss terms required by the validator; no assessed wording changed.",
+        "exactSha256": {
+          "articles": "052b0d5e4cc0d33c9921b9a20c107289dc61e64130600ecd95f94d2193582681",
+          "practice": "a17ce3a6147cd27f8ca8b185af22d0f13013ae634626a6dd467098274a5f528e",
+          "comprehension": "bcd0232b40cec5268711f9a7f2568ee116b2363fd6b83356e37076332fb3c67b"
+        }
+      }
+    }
+  ],
+  "listening": [
+    {
+      "id": "de-tagesschau-einfach-2026-12-08",
+      "source": "https://www.tagesschau.de/tagesschau_in_einfacher_sprache/audio-3644276.html",
+      "originalDate": "2026-12-08",
+      "duration": "09:37",
+      "level": "Not CEFR rated",
+      "evidence": "ARD HTML AudioObject and same-page synopsis identify December 8, 09:37 and Chanukka/Renten-Reform; official audio returned 206 audio/mpeg. No full transcript, no quiz, no subjective or uninterrupted playback claim. Only canonical page link and original study guide are published.",
+      "entrySha256": "6fb3385f1e5c8eaa51e916fd3e660fa4206913f1c429b46789d303515ae3a6ff"
+    }
+  ],
+  "dedup": "No match on pinned main for these story, canonical/alias values, candidate/review records or recent private staged holdings. No open PRs returned. Sources first published after known older missing batches.",
+  "withheld": [
+    "Remaining language/tier combinations and other listening items not cleared for this release."
+  ],
+  "gates": {
+    "full": "47 harnesses — 490863 passed, 0 failed, 0 known issues",
+    "privateBrowser": [
+      "375px/1280px French article, translations, both quizzes, grading, evidence navigation, reset and spelling.",
+      "375px/1280px German catalog, detail, history and external popup target (stubbed in preview)."
+    ]
+  }
+}

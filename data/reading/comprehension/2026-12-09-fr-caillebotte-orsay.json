@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-09-fr-caillebotte-orsay",
+  "lang": "fr",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "main-idea",
+      "prompt": "Quels sont les deux sujets principaux du texte ?",
+      "promptZh": "文章主要讲了哪两方面？",
+      "options": [
+        "La vie de deux frères et l’histoire de leur appartement.",
+        "Les réactions du public et le programme de l’exposition de 1882.",
+        "La façon de peindre la rue et l’arrivée du tableau à Orsay.",
+        "L’histoire d’une banque et ses nouveaux projets à Paris."
+      ],
+      "answerIndex": 2,
+      "evidence": [
+        "s1",
+        "s3",
+        "s9",
+        "s11"
+      ],
+      "explanationZh": "文章先写从阳台俯视街道的构图，再写作品纳入国家收藏并在奥赛展出。"
+    },
+    {
+      "id": "q2",
+      "kind": "cause",
+      "prompt": "Qu’est-ce qui a surpris les critiques en 1882 ?",
+      "promptZh": "1882 年，什么让评论家觉得意外？",
+      "options": [
+        "La manière de regarder la ville depuis un point élevé.",
+        "Le changement de nom du boulevard Haussmann.",
+        "Le nombre de tableaux présentés dans la salle.",
+        "Le soutien donné par une banque à l’exposition."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s3",
+        "s6",
+        "s7"
+      ],
+      "explanationZh": "第 3 句交代高处俯视，第 6–7 句说明这套表现城市的方法在当时让评论家意外。"
+    },
+    {
+      "id": "q3",
+      "kind": "detail",
+      "prompt": "Quel lien cette banque a-t-elle avec le lieu où le tableau a été peint ?",
+      "promptZh": "这家银行和作画地点有什么联系？",
+      "options": [
+        "La banque y a organisé une exposition en 1882.",
+        "Le peintre a acheté le bâtiment à la banque en 1880.",
+        "Le musée d’Orsay a installé la banque dans cette rue.",
+        "Le bâtiment où vivait le peintre est devenu le siège de la banque."
+      ],
+      "answerIndex": 3,
+      "evidence": [
+        "s1",
+        "s2",
+        "s9",
+        "s10"
+      ],
+      "explanationZh": "第 1–2 句交代画家是在家中阳台作画；第 9–10 句说明资助购藏的银行后来把那栋楼用作总部。"
+    }
+  ]
+}

@@ -19,6 +19,23 @@
       "contentType": "native-adaptation"
     },
     {
+      "id": "2026-12-09-fr-caillebotte-orsay",
+      "lang": "fr",
+      "date": "2026-12-09",
+      "title": "Paris vu d’un balcon",
+      "titleZh": "从阳台上看巴黎",
+      "summaryZh": "卡耶博特从自家阳台画下巴黎街景。这幅画为什么让评论家吃惊，又怎么进了奥赛博物馆？",
+      "level": "A2",
+      "category": "culture",
+      "topics": [
+        "印象派绘画",
+        "巴黎博物馆"
+      ],
+      "sourceLang": "fr",
+      "sourcePublishedAt": "2026-12-03",
+      "contentType": "native-adaptation"
+    },
+    {
       "id": "2026-12-03-it-torino-luci-nei-quartieri",
       "lang": "it",
       "date": "2026-12-03",

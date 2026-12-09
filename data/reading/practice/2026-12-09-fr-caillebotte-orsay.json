@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-09-fr-caillebotte-orsay",
+  "lang": "fr",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s1",
+      "start": 65,
+      "answer": "balcon",
+      "options": [
+        "balcon",
+        "musée",
+        "trottoir",
+        "jardin"
+      ],
+      "explanation": "depuis son balcon 表示「从他自己的阳台上」。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s4",
+      "start": 66,
+      "answer": "passants",
+      "options": [
+        "voisins",
+        "peintres",
+        "passants",
+        "critiques"
+      ],
+      "explanation": "passants 指路上经过的行人，不说明他们的职业或住址。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s6",
+      "start": 54,
+      "answer": "exposition",
+      "options": [
+        "collection",
+        "école",
+        "librairie",
+        "exposition"
+      ],
+      "explanation": "dans une exposition 表示「在一场展览上」。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s9",
+      "start": 65,
+      "answer": "soutien",
+      "options": [
+        "choix",
+        "soutien",
+        "départ",
+        "refus"
+      ],
+      "explanation": "grâce au soutien de 表示「在……的支持下」。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s10",
+      "start": 109,
+      "answer": "siège",
+      "options": [
+        "siège",
+        "atelier",
+        "musée",
+        "hôtel"
+      ],
+      "explanation": "指机构总部时用 siège。"
+    }
+  ]
+}
