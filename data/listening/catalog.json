@@ -3,6 +3,48 @@
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
     {
+      "id": "it-rsi-facile-2026-12-09",
+      "lang": "it",
+      "title": "Notizie in lingua facile · 9 dicembre 2026",
+      "titleZh": "RSI 简明新闻｜12 月 9 日词汇与表达",
+      "provider": "RSI · Rete Uno",
+      "url": "https://www.rsi.ch/rete-uno/programmi/informazione/notizie-in-lingua-facile/Notizie-in-lingua-facile--4226840.html",
+      "level": "未分级",
+      "levelBasis": "editorial",
+      "levelLabel": "简明意语新闻 · 非 CEFR 分级",
+      "kind": "news",
+      "addedAt": "2026-12-09",
+      "sourcePublishedAt": "2026-12-09",
+      "duration": "约 3 分钟",
+      "evidenceStatus": "metadata_only",
+      "guideZh": "下面是本期值得记的词和表达。请到 RSI 原站收听音频；往播放器下方滑，找到第一节「Svizzera」即可看到文字稿。",
+      "verificationZh": "核对了 RSI 官方单集日期、时长、录音入口和意大利语稿件。未核验播放或音质；仅提供官方链接及词语释义。",
+      "vocabularyLabel": "原站稿件中的词和表达",
+      "vocabulary": [
+        {
+          "text": "lasciare il governo",
+          "zh": "离开政府；卸任政府职务"
+        },
+        {
+          "text": "essere eletto",
+          "zh": "当选；阴性用 essere eletta"
+        },
+        {
+          "text": "in particolare",
+          "zh": "尤其；特别是"
+        },
+        {
+          "text": "rispettare la Costituzione",
+          "zh": "遵守宪法"
+        },
+        {
+          "text": "ottenere la fiducia",
+          "zh": "获得信任；这里指获得议会的信任支持"
+        }
+      ],
+      "questions": []
+    },
+    {
       "id": "de-tagesschau-einfach-2026-12-08",
       "lang": "de",
       "title": "tagesschau in Einfacher Sprache: 8. Dezember 2026",
