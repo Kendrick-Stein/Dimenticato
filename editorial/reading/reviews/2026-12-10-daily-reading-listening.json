@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-10",
+  "baseline": "5289393e4986e90352658b3e5aaec402092cf62f",
+  "status": "passed-editorial-technical-and-private-browser-prepublication-gates",
+  "reading": [
+    {
+      "id": "2026-12-10-it-istat-ascolto-radio",
+      "storyId": "istat-tv-radio-informazione-anni-2024-2025-ascolto-radio",
+      "sourceRegistryId": "istat-italian-society",
+      "source": "https://www.istat.it/comunicato-stampa/tv-radio-e-informazione-anni-2024-2025/",
+      "originalDate": "2026-12-04",
+      "rights": "Istat default CC BY 4.0 under https://www.istat.it/note-legali/; original Italian-language institution. Istat credited and adaptation disclosed. No image, chart, full text or third-party assets included.",
+      "evidence": "Official report dated 4 December 2026, pp. 1–2 and 5. The listener-device figures refer to 2024 (multiple responses); the 2015 to 2025 daily-listening comparison uses the overall population aged 3+.",
+      "level": "A2 (editorial estimate)",
+      "bodyWords": 164,
+      "pairedSentences": 12,
+      "independentReview": {
+        "finalMaskSha256": "5adad8b2ea64f63718b05a8187386ca706f54e3df9a3d97d9c047c3a459f6436",
+        "practiceAnswerIndices": [
+          1,
+          3,
+          0,
+          2,
+          3
+        ],
+        "comprehensionAnswerIndices": [
+          2,
+          0,
+          3
+        ],
+        "examinerEvidence": [
+          [
+            "s1",
+            "s4",
+            "s9",
+            "s10",
+            "s11",
+            "s12"
+          ],
+          [
+            "s10",
+            "s11"
+          ],
+          [
+            "s4",
+            "s6",
+            "s7"
+          ]
+        ],
+        "notes": "Independent blinded solve and final recheck 8/8. Distractors and Chinese scope sharpened after review; cloze Chinese is a deliberate meaning cue."
+      },
+      "exactSha256": {
+        "articles": "6d6e13b7a763080269ede2c7de996fa21c3a392f7c2e03ac95111251742914db",
+        "practice": "86736a24da61d16adf82e7178f3ef9cf1cb4c6a2bc7475f67a30730554b2e501",
+        "comprehension": "c566a8af3ec09723114f576dac3c4a485ed050eacc2bfc3f6ca3daf2e360da8e"
+      }
+    }
+  ],
+  "listening": [],
+  "dedup": "No source URL, story or text identity match on pinned main, source reserves, and inspected recent local candidate JSON; no open PRs returned. This new Dec 4 report is later than the older missing batches.",
+  "withheld": [
+    "IT B1/B2–C1 and all FR/DE/EN reading tiers not ready.",
+    "No new listening entry cleared in this batch. Existing listening stays unchanged."
+  ],
+  "gates": {
+    "full": "47 harnesses — 490943 passed, 0 failed, 0 known issues",
+    "privateBrowser": [
+      "375px and 1280px Italian catalog/detail, both exercise types, grading/reset/evidence, translation toggle, typing challenge and rights links."
+    ]
+  }
+}

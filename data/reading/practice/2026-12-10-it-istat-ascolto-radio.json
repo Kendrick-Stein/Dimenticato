@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-10-it-istat-ascolto-radio",
+  "lang": "it",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s2",
+      "start": 59,
+      "answer": "abitudini",
+      "options": [
+        "registrazioni",
+        "abitudini",
+        "applicazioni",
+        "trasmissioni"
+      ],
+      "explanation": "abitudini di ascolto 指收听习惯；其他选项分别指录音、应用程序和广播节目。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s4",
+      "start": 81,
+      "answer": "autoradio",
+      "options": [
+        "auricolare",
+        "altoparlante",
+        "orologio",
+        "autoradio"
+      ],
+      "explanation": "autoradio 是车载收音机；下文另把手机作为一种设备单列。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s7",
+      "start": 26,
+      "answer": "dispositivo",
+      "options": [
+        "dispositivo",
+        "programma",
+        "servizio",
+        "canale"
+      ],
+      "explanation": "dispositivo 指设备，这里举例的是车载收音机和手机，而非节目、服务或频道。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s10",
+      "start": 63,
+      "answer": "ogni giorno",
+      "options": [
+        "ogni tanto",
+        "una volta",
+        "ogni giorno",
+        "il giorno dopo"
+      ],
+      "explanation": "ogni giorno 是每天；其他分别是偶尔、一次和第二天。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s11",
+      "start": 62,
+      "answer": "scesa",
+      "options": [
+        "salita",
+        "rimasta",
+        "cresciuta",
+        "scesa"
+      ],
+      "explanation": "28.2% 比 32.1% 低；主语 percentuale 是阴性单数，用 è scesa。"
+    }
+  ]
+}

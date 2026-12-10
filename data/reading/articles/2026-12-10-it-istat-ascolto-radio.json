@@ -1,0 +1,250 @@
+{
+  "schema": 1,
+  "id": "2026-12-10-it-istat-ascolto-radio",
+  "storyId": "istat-tv-radio-informazione-anni-2024-2025-ascolto-radio",
+  "lang": "it",
+  "date": "2026-12-10",
+  "category": "society",
+  "topics": [
+    "日常生活",
+    "广播"
+  ],
+  "title": "Come si ascolta la radio in Italia?",
+  "titleZh": "意大利人怎么听广播？",
+  "summaryZh": "用车载收音机、传统收音机，还是手机？读懂意大利国家统计局关于广播习惯的两组数字。",
+  "level": "A2",
+  "levelReason": "编辑估计 A2：用日常设备和简短句子比较比例，统计口径有中文辅助。",
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "Istat",
+    "author": "Istat",
+    "title": "Tv, radio e informazione – Anni 2024-2025",
+    "url": "https://www.istat.it/comunicato-stampa/tv-radio-e-informazione-anni-2024-2025/",
+    "publishedAt": "2026-12-04",
+    "lang": "it"
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": "Istat, Tv, radio e informazione – Anni 2024-2025, 4 dicembre 2026, CC BY 4.0. Adattamento didattico e traduzione cinese: Dimenticato.",
+  "adaptation": "依据意大利国家统计局报告第 1、5 页独立改写并附中译。设备比例以 2024 年的听众为分母，可多选；每日收听比例来自另一项调查，以三岁及以上人口为分母。不复制图表或图片。",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "In macchina, a casa o sul telefono: oggi si può ascoltare la radio in molti modi.",
+      "zh": "在车里、在家里，或者用手机：如今听广播的方式很多。",
+      "glosses": [
+        {
+          "surface": "In macchina",
+          "lemma": "in macchina",
+          "zh": "在车里"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "text": "Il 4 dicembre 2026 l’Istat ha pubblicato un rapporto sulle abitudini di ascolto in Italia.",
+      "zh": "2026 年 12 月 4 日，意大利国家统计局发布了一份关于意大利广播收听习惯的报告。",
+      "glosses": [
+        {
+          "surface": "abitudini",
+          "lemma": "abitudine",
+          "zh": "习惯"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "I dati sui dispositivi sono del 2024.",
+      "zh": "有关收听设备的数据来自 2024 年。",
+      "glosses": [
+        {
+          "surface": "dispositivi",
+          "lemma": "dispositivo",
+          "zh": "设备"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "Nel 2024, tra gli ascoltatori di almeno tre anni, circa tre su quattro usavano l’autoradio.",
+      "zh": "2024 年，在三岁及以上的广播听众中，大约每四人就有三人使用车载收音机。",
+      "glosses": [
+        {
+          "surface": "autoradio",
+          "lemma": "autoradio",
+          "zh": "车载收音机"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "Poco più della metà usava una radio tradizionale.",
+      "zh": "略超过一半的人使用传统收音机。",
+      "glosses": []
+    },
+    {
+      "id": "s6",
+      "text": "Anche il cellulare era comune: lo usava circa un ascoltatore su due.",
+      "zh": "手机也很常见：大约每两位听众就有一位用手机听。",
+      "glosses": [
+        {
+          "surface": "cellulare",
+          "lemma": "cellulare",
+          "zh": "手机"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "Si poteva usare più di un dispositivo, per esempio la radio in macchina e il telefono a casa.",
+      "zh": "一个人可以用不止一种设备，比如在车里用车载收音机，在家用手机。",
+      "glosses": [
+        {
+          "surface": "dispositivo",
+          "lemma": "dispositivo",
+          "zh": "设备"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "Le abitudini cambiavano anche con l’età.",
+      "zh": "收听习惯也随年龄而不同。",
+      "glosses": [
+        {
+          "surface": "cambiavano",
+          "lemma": "cambiare",
+          "zh": "变化"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "Tra gli ascoltatori dai 15 ai 17 anni, quasi otto su dieci usavano il cellulare; tra i più anziani, circa uno su sei.",
+      "zh": "在 15 至 17 岁的听众中，近八成用手机听；在年长听众中，大约六人中有一人用手机听。",
+      "glosses": []
+    },
+    {
+      "id": "s10",
+      "text": "Il rapporto parla anche di quante persone ascoltavano la radio ogni giorno.",
+      "zh": "报告也讲到有多少人每天听广播。",
+      "glosses": [
+        {
+          "surface": "ogni giorno",
+          "lemma": "ogni giorno",
+          "zh": "每天"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "text": "Tra tutte le persone di almeno tre anni, questa percentuale è scesa dal 32,1% nel 2015 al 28,2% nel 2025.",
+      "zh": "在所有三岁及以上的人口中，这一比例从 2015 年的 32.1% 降到 2025 年的 28.2%。",
+      "glosses": [
+        {
+          "surface": "scesa",
+          "lemma": "scendere",
+          "zh": "下降"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "text": "Questo dato riguarda l’ascolto di tutti i giorni, non il dispositivo usato.",
+      "zh": "这个数字说的是每天听广播的人占多少，而不是他们用什么设备。",
+      "glosses": []
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "abitudini",
+        "lemma": "abitudine",
+        "zh": "习惯",
+        "sentenceId": "s2"
+      },
+      {
+        "text": "dispositivi",
+        "lemma": "dispositivo",
+        "zh": "设备",
+        "sentenceId": "s3"
+      },
+      {
+        "text": "autoradio",
+        "lemma": "autoradio",
+        "zh": "车载收音机",
+        "sentenceId": "s4"
+      },
+      {
+        "text": "cellulare",
+        "lemma": "cellulare",
+        "zh": "手机",
+        "sentenceId": "s6"
+      },
+      {
+        "text": "cambiavano",
+        "lemma": "cambiare",
+        "zh": "变化",
+        "sentenceId": "s8"
+      },
+      {
+        "text": "scesa",
+        "lemma": "scendere",
+        "zh": "下降",
+        "sentenceId": "s11"
+      },
+      {
+        "text": "dispositivo",
+        "lemma": "dispositivo",
+        "zh": "设备",
+        "sentenceId": "s7"
+      },
+      {
+        "text": "ogni giorno",
+        "lemma": "ogni giorno",
+        "zh": "每天",
+        "sentenceId": "s10"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "ascoltare la radio",
+        "zh": "听广播",
+        "sentenceId": "s1"
+      },
+      {
+        "text": "più di un dispositivo",
+        "zh": "不止一种设备",
+        "sentenceId": "s7"
+      },
+      {
+        "text": "ogni giorno",
+        "zh": "每天",
+        "sentenceId": "s10"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s11",
+        "note": "è scesa dal … al … 表示“从……降到了……”。dal、al 分别标出起点和终点。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "Tu ascolti la radio? Dove e come la ascolti?",
+        "zh": "你听广播吗？在哪里听，用什么听？"
+      }
+    ],
+    "expressions": [
+      {
+        "text": "Di solito ascolto la radio in macchina.",
+        "zh": "我通常在车里听广播。",
+        "note": "用 Di solito + 现在时表达日常习惯。"
+      }
+    ]
+  }
+}

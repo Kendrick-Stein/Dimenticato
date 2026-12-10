@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-10-it-istat-ascolto-radio",
+  "lang": "it",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "main-idea",
+      "prompt": "Che cosa presenta il testo?",
+      "promptZh": "本文介绍了什么？",
+      "options": [
+        "I programmi radio che piacciono a persone di età diverse.",
+        "I luoghi dove si possono comprare radio e cellulari.",
+        "I modi di ascoltare la radio e il cambiamento dell’ascolto quotidiano.",
+        "I motivi per cui molti giovani preferiscono la musica alle notizie."
+      ],
+      "answerIndex": 2,
+      "evidence": [
+        "s1",
+        "s3",
+        "s10",
+        "s11"
+      ],
+      "explanationZh": "前半部分比较收听设备，最后介绍每天听广播的人口比例如何变化。"
+    },
+    {
+      "id": "q2",
+      "kind": "detail",
+      "prompt": "A chi si riferisce il 28,2% nel testo?",
+      "promptZh": "文中的 28.2% 指的是谁？",
+      "options": [
+        "A chi ascoltava la radio ogni giorno nel 2025, tra le persone di almeno tre anni.",
+        "A chi usava il cellulare per ascoltare la radio nel 2024, tra gli ascoltatori.",
+        "A chi ascoltava la radio ogni giorno nel 2015, tra le persone di almeno tre anni.",
+        "A chi usava la radio tradizionale nel 2024, tra gli ascoltatori."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s10",
+        "s11"
+      ],
+      "explanationZh": "28.2% 是 2025 年三岁及以上人群中每日听广播的比例；不是设备使用率。"
+    },
+    {
+      "id": "q3",
+      "kind": "inference",
+      "prompt": "Marta usa sia l’autoradio sia il cellulare per ascoltare la radio. Come può essere contata?",
+      "promptZh": "Marta 用车载收音机和手机听广播。统计设备时，可以怎样计入她？",
+      "options": [
+        "Nel gruppo del dispositivo che usa più spesso.",
+        "Nel gruppo del dispositivo che ha usato per primo.",
+        "Nel gruppo del dispositivo che usa più spesso fuori casa.",
+        "Nei gruppi di tutti e due i dispositivi."
+      ],
+      "answerIndex": 3,
+      "evidence": [
+        "s4",
+        "s6",
+        "s7"
+      ],
+      "explanationZh": "设备可多选：同一位听众用车载收音机和手机听，可以同时计入两组。"
+    }
+  ]
+}

@@ -2,6 +2,23 @@
   "schema": 1,
   "articles": [
     {
+      "id": "2026-12-10-it-istat-ascolto-radio",
+      "lang": "it",
+      "date": "2026-12-10",
+      "title": "Come si ascolta la radio in Italia?",
+      "titleZh": "意大利人怎么听广播？",
+      "summaryZh": "用车载收音机、传统收音机，还是手机？读懂意大利国家统计局关于广播习惯的两组数字。",
+      "level": "A2",
+      "category": "society",
+      "topics": [
+        "日常生活",
+        "广播"
+      ],
+      "sourceLang": "it",
+      "sourcePublishedAt": "2026-12-04",
+      "contentType": "native-adaptation"
+    },
+    {
       "id": "2026-12-07-it-istat-vendite-ottobre",
       "lang": "it",
       "date": "2026-12-07",
