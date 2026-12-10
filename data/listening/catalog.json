@@ -1,7 +1,49 @@
 {
-  "verifiedAt": "2026-12-09",
+  "verifiedAt": "2026-12-10",
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
+    {
+      "id": "it-rsi-facile-2026-12-10",
+      "lang": "it",
+      "title": "Notizie in lingua facile · 10 dicembre 2026",
+      "titleZh": "RSI 简明新闻｜12 月 10 日词汇与表达",
+      "provider": "RSI · Rete Uno",
+      "url": "https://www.rsi.ch/rete-uno/programmi/informazione/notizie-in-lingua-facile/Notizie-in-lingua-facile--4229618.html",
+      "level": "未分级",
+      "levelBasis": "editorial",
+      "levelLabel": "简明意语新闻 · 非 CEFR 分级",
+      "kind": "news",
+      "addedAt": "2026-12-10",
+      "sourcePublishedAt": "2026-12-10",
+      "duration": "约 2 分钟",
+      "evidenceStatus": "metadata_only",
+      "guideZh": "下面是本期值得记的词和表达。请到 RSI 原站收听音频；往播放器下方滑，找到「Ticino e Grigioni Italiano」即可看到文字稿。",
+      "verificationZh": "核对了 RSI 官方单集日期、时长、录音入口和意大利语稿件。未核验播放或音质；仅提供官方链接及词语释义。",
+      "vocabularyLabel": "原站稿件中的词和表达",
+      "vocabulary": [
+        {
+          "text": "ci sarà",
+          "zh": "将会有；用于一件事或一个对象"
+        },
+        {
+          "text": "dare la propria disponibilità",
+          "zh": "表示自己愿意参与；在本期指愿意接任"
+        },
+        {
+          "text": "alzare i tassi di interesse",
+          "zh": "提高利率"
+        },
+        {
+          "text": "prendere il posto di",
+          "zh": "接替某人；取代"
+        },
+        {
+          "text": "rimanere al potere",
+          "zh": "继续执政；继续掌权"
+        }
+      ],
+      "questions": []
+    },
     {
       "id": "it-rsi-facile-2026-12-09",
       "lang": "it",
