@@ -2,6 +2,23 @@
   "schema": 1,
   "articles": [
     {
+      "id": "2026-12-11-it-istat-noi-italia",
+      "lang": "it",
+      "date": "2026-12-11",
+      "title": "Dove trovi i dati sull’Italia?",
+      "titleZh": "想了解意大利，数据去哪儿找？",
+      "summaryZh": "从人口到就业，在 Noi Italia 网站上按主题和地区找数据。",
+      "level": "A2",
+      "category": "society",
+      "topics": [
+        "意大利日常",
+        "公开数据"
+      ],
+      "sourceLang": "it",
+      "sourcePublishedAt": "2026-12-10",
+      "contentType": "native-adaptation"
+    },
+    {
       "id": "2026-12-10-it-istat-ascolto-radio",
       "lang": "it",
       "date": "2026-12-10",

@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-11",
+  "baseline": "6ed1f5ac9e59436c0ee5e8b614f79378a31655a6",
+  "status": "passed-editorial-technical-and-private-browser-prepublication-gates",
+  "reading": [
+    {
+      "id": "2026-12-11-it-istat-noi-italia",
+      "storyId": "istat-noi-italia-2026-platform-update",
+      "sourceRegistryId": "istat-italian-society",
+      "source": "https://www.istat.it/comunicato-stampa/noi-italia-100-statistiche-per-capire-il-paese-in-cui-viviamo-edizione-2026-2/",
+      "originalDate": "2026-12-10",
+      "rights": "Istat legal notice https://www.istat.it/note-legali/: default CC BY 4.0; attributed, modified/simplified and translated. Istat-owned press text only. No original charts, downloads, logos, third-party works, or quotation copied.",
+      "evidence": "Istat release dated 10 December 2026: 6 areas, 19 sectors; explanatory text, glossary, charts; Italy, regions, Europe, and CSV export. The same-day press index confirms over 100 indicators. The concluding practical reading advice is editorial.",
+      "level": "A2 (editorial estimate)",
+      "bodyWords": 161,
+      "pairedSentences": 11,
+      "independentReview": {
+        "finalMaskSha256": "eaf41297285450d827128e23fa1b012461d5881e6adf9416c6998ab579016cd5",
+        "practiceAnswerIndices": [
+          1,
+          3,
+          0,
+          2,
+          3
+        ],
+        "comprehensionAnswerIndices": [
+          2,
+          1,
+          3
+        ],
+        "notes": "Independent blind 8/8, Chinese and rights checks. Revised one price-related distractor and three Chinese lines; final recheck passed."
+      },
+      "contentSha256": {
+        "article": "7e5d4d42eb56adb8154496b9c22efe46b8e0d8ceae4b2c3cfaa54bf419e91701",
+        "practice": "34e617c608b47ecc41ff9a6e39d8a48110b059c5fdbd9a4a47b5c42488ff2bb0",
+        "comprehension": "904b3bd98a549906fe6623c4df7ac7227ff053246c95b7e0c2b1afe46438a109"
+      }
+    }
+  ],
+  "missingReading": {
+    "it": [
+      "B1",
+      "B2/C1"
+    ],
+    "fr": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "de": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "en": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ]
+  },
+  "listening": []
+}

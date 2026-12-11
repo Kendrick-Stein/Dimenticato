@@ -1,0 +1,252 @@
+{
+  "schema": 1,
+  "id": "2026-12-11-it-istat-noi-italia",
+  "storyId": "istat-noi-italia-2026-platform-update",
+  "lang": "it",
+  "date": "2026-12-11",
+  "title": "Dove trovi i dati sull’Italia?",
+  "titleZh": "想了解意大利，数据去哪儿找？",
+  "summaryZh": "从人口到就业，在 Noi Italia 网站上按主题和地区找数据。",
+  "level": "A2",
+  "levelReason": "用第二人称和常见情境串联查找步骤，少量专业词有文内解释或词注。",
+  "category": "society",
+  "topics": [
+    "意大利日常",
+    "公开数据"
+  ],
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "Istat",
+    "title": "Noi Italia - 100 statistiche per capire il Paese in cui viviamo. Edizione 2026",
+    "url": "https://www.istat.it/comunicato-stampa/noi-italia-100-statistiche-per-capire-il-paese-in-cui-viviamo-edizione-2026-2/",
+    "publishedAt": "2026-12-10",
+    "lang": "it"
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": "Fonte: Istat, comunicato stampa del 10 dicembre 2026, licenza CC BY 4.0. Testo semplificato e traduzione cinese a cura di Dimenticato.",
+  "adaptation": "按使用者如何查找信息重组并用意大利语简写，配中文译文和原创学习练习。末句是编辑给出的阅读建议，未转载图表或外部数据。",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "Dove puoi trovare dati sulla popolazione, sulla scuola e sul lavoro in Italia?",
+      "zh": "在哪里可以查到意大利的人口、教育和就业数据？",
+      "glosses": [
+        {
+          "surface": "popolazione",
+          "lemma": "popolazione",
+          "zh": "人口"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "text": "Un buon punto di partenza è Noi Italia, un sito dell’Istat.",
+      "zh": "一个不错的起点是意大利国家统计局的 Noi Italia 网站。",
+      "glosses": [
+        {
+          "surface": "punto di partenza",
+          "lemma": "punto di partenza",
+          "zh": "起点"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "Il 10 dicembre 2026 l’Istat ha aggiornato il sito con la nuova edizione.",
+      "zh": "2026 年 12 月 10 日，意大利国家统计局更新了网站，发布了新版内容。",
+      "glosses": [
+        {
+          "surface": "aggiornato",
+          "lemma": "aggiornare",
+          "zh": "更新了"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "Il sito raccoglie più di cento indicatori, cioè numeri che aiutano a capire com’è il Paese.",
+      "zh": "网站汇集了一百多项指标，也就是帮助你了解这个国家情况的数据。",
+      "glosses": [
+        {
+          "surface": "indicatori",
+          "lemma": "indicatore",
+          "zh": "指标"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "Per orientarti, puoi scegliere tra sei grandi aree, come istruzione e lavoro, oppure salute e welfare.",
+      "zh": "为了方便查找，你可以从六大主题里选一个，例如教育与就业，或健康与社会福利。",
+      "glosses": []
+    },
+    {
+      "id": "s6",
+      "text": "Le sei aree sono divise in diciannove settori più specifici.",
+      "zh": "六大主题又细分为十九个更具体的领域。",
+      "glosses": [
+        {
+          "surface": "settori",
+          "lemma": "settore",
+          "zh": "领域；分区"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "Per ogni settore trovi un testo breve, dei grafici e un glossario che spiega le parole tecniche.",
+      "zh": "每个领域都有简短说明、图表，以及解释专业词语的术语表。",
+      "glosses": [
+        {
+          "surface": "glossario",
+          "lemma": "glossario",
+          "zh": "术语表"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "Puoi guardare i dati per l’Italia intera, per le singole regioni o per l’Europa.",
+      "zh": "你可以查看意大利全国、各个大区或欧洲层面的数据。",
+      "glosses": [
+        {
+          "surface": "le singole regioni",
+          "lemma": "le singole regioni",
+          "zh": "各个地区"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "Se vuoi usare i dati in un foglio di calcolo, puoi scaricare le tabelle in formato CSV.",
+      "zh": "如果想在电子表格里使用这些数据，可以下载 CSV 格式的数据表。",
+      "glosses": [
+        {
+          "surface": "scaricare",
+          "lemma": "scaricare",
+          "zh": "下载"
+        },
+        {
+          "surface": "foglio di calcolo",
+          "lemma": "foglio di calcolo",
+          "zh": "电子表格"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "Se invece hai poco tempo, puoi leggere il riassunto che si chiama Noi Italia in breve.",
+      "zh": "如果时间不多，可以读一份名叫《Noi Italia 简览》的摘要。",
+      "glosses": [
+        {
+          "surface": "riassunto",
+          "lemma": "riassunto",
+          "zh": "摘要"
+        },
+        {
+          "surface": "hai poco tempo",
+          "lemma": "hai poco tempo",
+          "zh": "你时间不多"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "text": "Non serve leggere tutto: puoi cominciare da una domanda che ti interessa e cercare i dati sul tema.",
+      "zh": "不必全部读完：你可以从一个感兴趣的问题入手，再找这个主题的数据。",
+      "glosses": []
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "popolazione",
+        "zh": "人口",
+        "sentenceId": "s1"
+      },
+      {
+        "text": "aggiornato",
+        "zh": "更新了",
+        "sentenceId": "s3",
+        "lemma": "aggiornare"
+      },
+      {
+        "text": "indicatori",
+        "zh": "指标",
+        "sentenceId": "s4",
+        "lemma": "indicatore"
+      },
+      {
+        "text": "settori",
+        "zh": "领域；分区",
+        "sentenceId": "s6",
+        "lemma": "settore"
+      },
+      {
+        "text": "glossario",
+        "zh": "术语表",
+        "sentenceId": "s7"
+      },
+      {
+        "text": "scaricare",
+        "zh": "下载",
+        "sentenceId": "s9"
+      },
+      {
+        "text": "riassunto",
+        "zh": "摘要",
+        "sentenceId": "s10"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "punto di partenza",
+        "zh": "起点",
+        "sentenceId": "s2"
+      },
+      {
+        "text": "le singole regioni",
+        "zh": "各个地区",
+        "sentenceId": "s8"
+      },
+      {
+        "text": "foglio di calcolo",
+        "zh": "电子表格",
+        "sentenceId": "s9"
+      },
+      {
+        "text": "hai poco tempo",
+        "zh": "你时间不多",
+        "sentenceId": "s10"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s9",
+        "note": "Se vuoi… puoi…：先给出需求，再说可以采取什么做法。"
+      },
+      {
+        "sentenceId": "s10",
+        "note": "invece 在这里引出另一种情况：如果时间不多，就读摘要。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "Quali dati vorresti cercare sulla tua città o sulla tua regione?",
+        "zh": "你想查找有关自己所在城市或地区的哪些数据？"
+      }
+    ],
+    "expressions": [
+      {
+        "text": "Vorrei confrontare due regioni.",
+        "zh": "我想比较两个地区。",
+        "note": "vorrei + 动词原形，委婉表达想做什么。"
+      }
+    ]
+  }
+}

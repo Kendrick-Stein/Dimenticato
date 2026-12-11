@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-11-it-istat-noi-italia",
+  "lang": "it",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "main-idea",
+      "prompt": "Che cosa puoi fare con Noi Italia?",
+      "options": [
+        "Consultare gli orari delle scuole della tua regione.",
+        "Consultare un calendario degli eventi in Italia.",
+        "Esplorare dati pubblici per tema e per territorio.",
+        "Seguire notizie sul lavoro pubblicate ogni giorno."
+      ],
+      "answerIndex": 2,
+      "evidence": [
+        "s4",
+        "s5",
+        "s8"
+      ],
+      "explanationZh": "网站提供的是按主题和地区查询的公开统计数据，不是学校时刻表或日更就业新闻。"
+    },
+    {
+      "id": "q2",
+      "kind": "detail",
+      "prompt": "Che cosa trovi accanto ai grafici di ogni settore?",
+      "options": [
+        "Un testo breve e un elenco di scuole.",
+        "Un testo breve e una guida ai termini.",
+        "Un calendario e una guida ai termini.",
+        "Un calendario e un elenco di scuole."
+      ],
+      "answerIndex": 1,
+      "evidence": [
+        "s7"
+      ],
+      "explanationZh": "第 7 句说每个领域都有简短说明、图表和术语表。guida ai termini 对应 glossario。"
+    },
+    {
+      "id": "q3",
+      "kind": "inference",
+      "prompt": "Luca vuole usare i numeri per fare un nuovo grafico sul suo computer. Quale opzione gli serve di più?",
+      "options": [
+        "Leggere la presentazione della nuova edizione.",
+        "Aprire il glossario delle parole tecniche.",
+        "Leggere il riassunto generale del sito.",
+        "Scaricare la tabella in formato CSV."
+      ],
+      "answerIndex": 3,
+      "evidence": [
+        "s9"
+      ],
+      "explanationZh": "第 9 句说明 CSV 数据表可用于电子表格。要用数字在自己电脑上制作新的图表，下载表格是最直接的。"
+    }
+  ]
+}

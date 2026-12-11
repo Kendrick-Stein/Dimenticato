@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-11-it-istat-noi-italia",
+  "lang": "it",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s3",
+      "start": 31,
+      "answer": "aggiornato",
+      "options": [
+        "visitato",
+        "aggiornato",
+        "chiuso",
+        "venduto"
+      ],
+      "explanation": "新版内容说明网站被更新了。ha 后用 passato prossimo 的过去分词 aggiornato。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s4",
+      "start": 31,
+      "answer": "indicatori",
+      "options": [
+        "edizioni",
+        "grafici",
+        "uffici",
+        "indicatori"
+      ],
+      "explanation": "这里指用来了解一个国家的指标，不是图表或机构。indicatori 为阳性复数，与 cento 后的复数用法一致。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s6",
+      "start": 38,
+      "answer": "settori",
+      "options": [
+        "settori",
+        "regioni",
+        "grafici",
+        "anni"
+      ],
+      "explanation": "十九个是主题下的细分领域，settore 的复数是 settori。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s7",
+      "start": 56,
+      "answer": "glossario",
+      "options": [
+        "archivio",
+        "calendario",
+        "glossario",
+        "questionario"
+      ],
+      "explanation": "解释专业词语的是术语表。glossario 是阳性单数，搭配 un。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s9",
+      "start": 51,
+      "answer": "scaricare",
+      "options": [
+        "stampare",
+        "disegnare",
+        "vendere",
+        "scaricare"
+      ],
+      "explanation": "把 CSV 下载到本地供电子表格使用，动词是 scaricare。puoi 后接动词原形。"
+    }
+  ]
+}
