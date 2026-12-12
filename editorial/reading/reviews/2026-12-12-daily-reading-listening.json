@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-12",
+  "baseline": "5e610657d1a81f4798309e2a2dc7d6afaa71f962",
+  "status": "passed-editorial-technical-and-private-browser-prepublication-gates",
+  "reading": [
+    {
+      "id": "2026-12-12-en-creative-careers",
+      "storyId": "govuk-creative-industries-jobs-plan-2026-12-07",
+      "sourceRegistryId": "govuk-dcms-english-news",
+      "source": "https://www.gov.uk/government/news/new-jobs-plan-to-open-up-opportunities-in-the-creative-industries",
+      "originalDate": "2026-12-07",
+      "rights": "GOV.UK article footer and terms https://www.gov.uk/help/terms-conditions: Open Government Licence v3.0 except where otherwise stated. Institutional narrative only, attributed and changed; no image, quotation, logos, or third-party materials.",
+      "evidence": "GOV.UK December 7 institutional news, publisher metadata matches DCMS registry. Main narrative supports national/local and training collaboration, ages 11–24, work experience and school encounters, and freelancer training. Definition of freelancer is editorial.",
+      "level": "A2 (editorial estimate)",
+      "bodyWords": 154,
+      "pairedSentences": 9,
+      "independentReview": {
+        "finalClozeMaskSha256": "699e9b25be141d4bb6d8d0a7831ce9f126f6a28b345de29760827a2303b27da2",
+        "finalReadingMaskSha256": "714ca64ce01eb9e259cdf0ed4e106647f8e854a803bcd172629a37e06a29e92e",
+        "practiceAnswerIndices": [
+          1,
+          3,
+          0,
+          2,
+          0
+        ],
+        "comprehensionAnswerIndices": [
+          2,
+          0,
+          3
+        ],
+        "notes": "Independent masked 8/8 and final recheck after clarifying in-school encounters, simplifying question option wording and tightening s9 Chinese. GOV.UK specifies in-school encounters."
+      },
+      "contentSha256": {
+        "article": "065f14f8059fbe09810b0dc1d51c7dfe7cb4bbd494f509f6d32d13ee0e8678b1",
+        "practice": "cace57f6875cb2791e1e1f50637ee2936d3158bf04ad489879765651bfaa27cc",
+        "comprehension": "9a46758b5129b00858268035abf1663f34a3489995520e395166b10fc62c2d8c"
+      }
+    }
+  ],
+  "missingReading": {
+    "it": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "fr": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "de": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "en": [
+      "B1",
+      "B2/C1"
+    ]
+  },
+  "listening": []
+}

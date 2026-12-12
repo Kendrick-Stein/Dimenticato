@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-12-en-creative-careers",
+  "lang": "en",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s2",
+      "start": 33,
+      "answer": "published",
+      "options": [
+        "cancelled",
+        "published",
+        "forgot",
+        "rejected"
+      ],
+      "explanation": "中文对应“发布”；主语发布了这项计划，过去式用 published。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s4",
+      "start": 77,
+      "answer": "training providers",
+      "options": [
+        "sports clubs",
+        "job seekers",
+        "local banks",
+        "training providers"
+      ],
+      "explanation": "与创意公司一起合作的是培训机构，即提供培训的机构。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s5",
+      "start": 30,
+      "answer": "employers",
+      "options": [
+        "employers",
+        "shoppers",
+        "volunteers",
+        "tourists"
+      ],
+      "explanation": "文中指招人的雇主需要哪些技能。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s7",
+      "start": 45,
+      "answer": "work experience",
+      "options": [
+        "travel insurance",
+        "a bank account",
+        "work experience",
+        "a train ticket"
+      ],
+      "explanation": "这里说为年轻人提供积累实际工作经验的机会。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s8",
+      "start": 100,
+      "answer": "clients",
+      "options": [
+        "clients",
+        "classmates",
+        "neighbours",
+        "relatives"
+      ],
+      "explanation": "自由职业者可以为不同客户做项目；这里的 clients 是服务对象。"
+    }
+  ]
+}

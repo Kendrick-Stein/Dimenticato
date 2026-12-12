@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-12-en-creative-careers",
+  "lang": "en",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "main-idea",
+      "prompt": "Which two things does the plan aim to help people do?",
+      "options": [
+        "Find a creative course and pass its final exam.",
+        "Open a creative business and sell its products.",
+        "Get a job in the creative industries and keep working there.",
+        "Move to a new city and find a place to live."
+      ],
+      "answerIndex": 2,
+      "evidence": [
+        "s2",
+        "s3",
+        "s9"
+      ],
+      "explanationZh": "计划既帮助人们入行，也为已在业内的人提供支持，帮助他们留下。"
+    },
+    {
+      "id": "q2",
+      "kind": "detail",
+      "prompt": "What could the programme for people aged 11 to 24 help them do?",
+      "options": [
+        "Meet people from the industry at school.",
+        "Apply for a course in another country.",
+        "Find clients for their own company.",
+        "Get money to open a studio."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s6",
+        "s7"
+      ],
+      "explanationZh": "第 7 句直接提到，项目可以让年轻人在学校接触业内人士，也可能提供工作体验。"
+    },
+    {
+      "id": "q3",
+      "kind": "inference",
+      "prompt": "Which person is the best match for the training mentioned near the end?",
+      "options": [
+        "A student looking for an industry talk at school.",
+        "A parent choosing a school for their child.",
+        "A visitor looking for a film to watch.",
+        "A designer who works for several clients."
+      ],
+      "answerIndex": 3,
+      "evidence": [
+        "s7",
+        "s8"
+      ],
+      "explanationZh": "第 8 句说结尾提到的培训面向自由职业者，为多个客户接项目的设计师符合这个描述。在学校听业内人士介绍属于前一段的青年项目。"
+    }
+  ]
+}

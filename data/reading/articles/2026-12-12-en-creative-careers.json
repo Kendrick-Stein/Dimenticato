@@ -1,0 +1,253 @@
+{
+  "schema": 1,
+  "id": "2026-12-12-en-creative-careers",
+  "storyId": "govuk-creative-industries-jobs-plan-2026-12-07",
+  "lang": "en",
+  "date": "2026-12-12",
+  "title": "How do you start a creative career?",
+  "titleZh": "怎样迈出创意行业的第一步？",
+  "summaryZh": "从在学校认识业内人士，到自由职业者参加培训，看看英国的新计划如何帮助人们入行和留下。",
+  "level": "A2",
+  "levelReason": "短段落按入行、学习和在职支持组织；较难的职业词汇有中译和语境说明。",
+  "category": "work-economy",
+  "topics": [
+    "创意行业",
+    "职业体验",
+    "技能学习"
+  ],
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "Department for Digital, Culture, Media and Sport / GOV.UK",
+    "title": "New jobs plan to open up opportunities in the creative industries",
+    "url": "https://www.gov.uk/government/news/new-jobs-plan-to-open-up-opportunities-in-the-creative-industries",
+    "publishedAt": "2026-12-07",
+    "lang": "en"
+  },
+  "license": {
+    "name": "Open Government Licence v3.0",
+    "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "attribution": "Contains public sector information from the Department for Digital, Culture, Media and Sport and co-publishers (GOV.UK, 7 December 2026), licensed under the Open Government Licence v3.0. Simplified and translated into Chinese by Dimenticato. No official endorsement is implied.",
+  "adaptation": "从 GOV.UK 机构新闻正文提炼入行和在职支持，用英语重新组织并分级改写，配中文翻译及原创练习；未转载图片、引语或附属报告。",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "Would you like to work in film, music or games?",
+      "zh": "你想在电影、音乐或游戏行业工作吗？",
+      "glosses": []
+    },
+    {
+      "id": "s2",
+      "text": "On 7 December, the UK government published a plan to help more people find work in these and other creative industries.",
+      "zh": "12 月 7 日，英国政府发布了一项计划，帮助更多人在这些行业及其他创意行业找到工作。",
+      "glosses": [
+        {
+          "surface": "published",
+          "lemma": "publish",
+          "zh": "发布了"
+        },
+        {
+          "surface": "creative industries",
+          "lemma": "creative industries",
+          "zh": "创意行业"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "The plan is about how people start their careers, but it is also about helping people who already work in the industry.",
+      "zh": "这项计划既关注人们如何开启职业生涯，也关注如何帮助已经在业内工作的人。",
+      "glosses": [
+        {
+          "surface": "careers",
+          "lemma": "career",
+          "zh": "职业生涯"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "In England, national and local leaders will work with creative companies and training providers.",
+      "zh": "在英格兰，中央和地方负责人将与创意公司及培训机构合作。",
+      "glosses": [
+        {
+          "surface": "training providers",
+          "lemma": "training providers",
+          "zh": "培训机构"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "They will look at what skills employers need and how people can learn them near where they live.",
+      "zh": "他们将了解雇主需要哪些技能，以及人们怎样在住处附近学到这些技能。",
+      "glosses": [
+        {
+          "surface": "skills",
+          "lemma": "skill",
+          "zh": "技能"
+        },
+        {
+          "surface": "employers",
+          "lemma": "employer",
+          "zh": "雇主"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "One programme is for people aged 11 to 24.",
+      "zh": "其中一个项目面向 11 至 24 岁的人。",
+      "glosses": [
+        {
+          "surface": "aged 11 to 24",
+          "lemma": "aged 11 to 24",
+          "zh": "年龄在 11 至 24 岁之间"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "It aims to give young people a chance to get work experience or to meet people from the industry during school events.",
+      "zh": "这个项目希望让年轻人有机会积累工作经验，或在学校活动中与业内人士见面。",
+      "glosses": [
+        {
+          "surface": "work experience",
+          "lemma": "work experience",
+          "zh": "工作经验"
+        },
+        {
+          "surface": "get work experience",
+          "lemma": "get work experience",
+          "zh": "积累工作经验"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "The plan also includes training for freelancers, who often work on different projects for different clients.",
+      "zh": "计划还包括为自由职业者提供培训；他们经常为不同客户做不同的项目。",
+      "glosses": [
+        {
+          "surface": "freelancers",
+          "lemma": "freelancer",
+          "zh": "自由职业者"
+        },
+        {
+          "surface": "clients",
+          "lemma": "client",
+          "zh": "客户"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "The idea is not just to help people into their first creative job, but also to help them stay in the industry.",
+      "zh": "这不只是为了帮人们找到第一份创意行业的工作，也是为了帮助他们继续在这个行业工作。",
+      "glosses": [
+        {
+          "surface": "stay in the industry",
+          "lemma": "stay in the industry",
+          "zh": "继续在这个行业工作"
+        }
+      ]
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "published",
+        "zh": "发布了",
+        "sentenceId": "s2",
+        "lemma": "publish"
+      },
+      {
+        "text": "training providers",
+        "zh": "培训机构",
+        "sentenceId": "s4"
+      },
+      {
+        "text": "work experience",
+        "zh": "工作经验",
+        "sentenceId": "s7"
+      },
+      {
+        "text": "careers",
+        "zh": "职业生涯",
+        "sentenceId": "s3",
+        "lemma": "career"
+      },
+      {
+        "text": "skills",
+        "zh": "技能",
+        "sentenceId": "s5",
+        "lemma": "skill"
+      },
+      {
+        "text": "employers",
+        "zh": "雇主",
+        "sentenceId": "s5",
+        "lemma": "employer"
+      },
+      {
+        "text": "freelancers",
+        "zh": "自由职业者",
+        "sentenceId": "s8",
+        "lemma": "freelancer"
+      },
+      {
+        "text": "clients",
+        "zh": "客户",
+        "sentenceId": "s8",
+        "lemma": "client"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "creative industries",
+        "zh": "创意行业",
+        "sentenceId": "s2"
+      },
+      {
+        "text": "aged 11 to 24",
+        "zh": "年龄在 11 至 24 岁之间",
+        "sentenceId": "s6"
+      },
+      {
+        "text": "get work experience",
+        "zh": "积累工作经验",
+        "sentenceId": "s7"
+      },
+      {
+        "text": "stay in the industry",
+        "zh": "继续在这个行业工作",
+        "sentenceId": "s9"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s7",
+        "note": "give someone a chance to do something：给某人做某事的机会。"
+      },
+      {
+        "sentenceId": "s9",
+        "note": "not just … but also …：不只是……，也是……。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "Which creative job would you like to try, and how could you get some experience?",
+        "zh": "你想尝试哪一份创意行业的工作？你怎样才能积累相关经验？"
+      }
+    ],
+    "expressions": [
+      {
+        "text": "I’d like to work in games. I could start with a small project.",
+        "zh": "我想在游戏行业工作。我可以先做个小项目。",
+        "note": "I’d like to … 表达意愿，I could start with … 表示一个可以尝试的起点。"
+      }
+    ]
+  }
+}
