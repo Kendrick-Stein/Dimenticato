@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-13-fr-patrimoine-vivant",
+  "lang": "fr",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "main-idea",
+      "prompt": "Comment le texte présente-t-il les traditions nouvellement inscrites ?",
+      "options": [
+        "En suivant l’histoire de la plus ancienne.",
+        "En montrant des exemples de plusieurs activités.",
+        "En comparant les budgets de plusieurs ateliers.",
+        "En classant les régions selon leurs fêtes."
+      ],
+      "answerIndex": 1,
+      "evidence": [
+        "s4",
+        "s5",
+        "s6",
+        "s8"
+      ],
+      "explanationZh": "文章举了用泥土筑墙、做奶酪、驾帆船和宗教游行的例子，没有只介绍一项传统，也没有比较预算。"
+    },
+    {
+      "id": "q2",
+      "kind": "detail",
+      "prompt": "Quels deux détails sont donnés dans le passage sur les bateaux de la Loire ?",
+      "options": [
+        "La voile est triangulaire et les mariniers observent les berges.",
+        "La voile est carrée et les mariniers observent le courant.",
+        "La voile est triangulaire et les mariniers observent le courant.",
+        "La voile est carrée et les mariniers observent les berges."
+      ],
+      "answerIndex": 1,
+      "evidence": [
+        "s6",
+        "s7"
+      ],
+      "explanationZh": "第 6 段说帆是方形的，第 7 段说船工会观察水流。C 只对了水流，D 只对了帆的形状。"
+    },
+    {
+      "id": "q3",
+      "kind": "detail",
+      "prompt": "Quel rôle ont les personnes qui connaissent une tradition dans son inscription ?",
+      "options": [
+        "Elles décrivent comment elles la pratiquent et veulent la protéger.",
+        "Elles présentent leur tradition lors d’une fête ou d’un atelier.",
+        "Elles choisissent les autres traditions à inscrire dans leur région.",
+        "Elles forment les visiteurs aux gestes de leur métier."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s9",
+        "s10"
+      ],
+      "explanationZh": "第 9 段说的是入选过程：熟悉传统的人说明如何延续和保护它。第 10 段的节庆和工作坊是公众体验的途径，不是入选步骤。"
+    }
+  ]
+}

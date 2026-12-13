@@ -71,6 +71,24 @@
       "contentType": "native-adaptation"
     },
     {
+      "id": "2026-12-13-fr-patrimoine-vivant",
+      "lang": "fr",
+      "date": "2026-12-13",
+      "title": "Comment faire vivre une tradition ?",
+      "titleZh": "一项传统是怎么传下来的？",
+      "summaryZh": "从生乳奶酪到卢瓦尔河帆船，看看法国人怎样把日常技艺和节庆传统传下去。",
+      "level": "A2",
+      "category": "culture",
+      "topics": [
+        "法国文化",
+        "民间技艺",
+        "地方传统"
+      ],
+      "sourceLang": "fr",
+      "sourcePublishedAt": "2026-12-03",
+      "contentType": "native-adaptation"
+    },
+    {
       "id": "2026-12-09-fr-caillebotte-orsay",
       "lang": "fr",
       "date": "2026-12-09",

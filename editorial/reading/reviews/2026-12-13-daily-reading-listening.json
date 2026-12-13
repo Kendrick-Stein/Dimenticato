@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-13",
+  "baseline": "3438d33a7bedd2b7d6fa47a5c0794d4ffff62c30",
+  "status": "passed-editorial-technical-and-private-browser-prepublication-gates",
+  "reading": [
+    {
+      "id": "2026-12-13-fr-patrimoine-vivant",
+      "storyId": "culture-fr-sept-pratiques-patrimoine-2026-12-03",
+      "sourceRegistryId": "culture-gouv-french-news",
+      "source": "https://www.culture.gouv.fr/actualites/fromage-fouets-navigation-sept-pratiques-au-patrimoine-culturel-immateriel",
+      "originalDate": "2026-12-03",
+      "rights": "Ministry-produced French article text; https://www.culture.gouv.fr/mentions-legales §4.3.1(a), CC BY-SA 3.0 FR; attribution and simplified FR + Chinese translation under the same licence. No photos, logos, third-party excerpts or quotations.",
+      "evidence": "Ministry article dated 3 December confirms the ceremony and inclusion of seven traditions in 2026, inventory created in 2008, earth construction, raw milk cheese, Loire sailing and the Lourdes procession; last section describes participation and public events. No exact date assigned to the inscription decision.",
+      "level": "A2 (editorial estimate)",
+      "bodyWords": 157,
+      "pairedSegments": 10,
+      "independentReview": {
+        "finalMaskSha256": "34fc3356b772fedd52eab7b052025c6dbdefc0c6b2a9607dcd1c07c16b8e2218",
+        "practiceAnswerIndices": [
+          0,
+          1,
+          2,
+          3,
+          0
+        ],
+        "comprehensionAnswerIndices": [
+          1,
+          1,
+          0
+        ],
+        "notes": "Separate masked solver checked all answers and subsequently rechecked revised prompts, rights and evidence. No-passage reviewer caught plausible shortcuts in two drafts of Q2; final options form a balanced 2×2, with correct s6–s7 detail pairing; structural check passed, not a fresh blind solve of the final options. Chinese cloze cues are intentional."
+      },
+      "contentSha256": {
+        "articles": "60a9985939d1402d47955e88ff5215b78eca6001de270bb5e6b136b3788d5ef3",
+        "practice": "f7ecf6b6c2af0897d5a188760f58e8441eed14db773a0e98dd707ac815ad834b",
+        "comprehension": "b87844dc39b2630a7ece9db144723896f613fb79ed4940181c851f2446095719"
+      }
+    }
+  ],
+  "missingReading": {
+    "fr": [
+      "B1",
+      "B2/C1"
+    ],
+    "it": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "de": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "en": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ]
+  },
+  "listening": []
+}

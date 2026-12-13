@@ -1,0 +1,304 @@
+{
+  "schema": 1,
+  "id": "2026-12-13-fr-patrimoine-vivant",
+  "storyId": "culture-fr-sept-pratiques-patrimoine-2026-12-03",
+  "lang": "fr",
+  "date": "2026-12-13",
+  "title": "Comment faire vivre une tradition ?",
+  "titleZh": "一项传统是怎么传下来的？",
+  "summaryZh": "从生乳奶酪到卢瓦尔河帆船，看看法国人怎样把日常技艺和节庆传统传下去。",
+  "level": "A2",
+  "levelReason": "编辑估计 A2：短段落、具体动作与场景；较难的工艺词汇配中文提示。",
+  "category": "culture",
+  "topics": [
+    "法国文化",
+    "民间技艺",
+    "地方传统"
+  ],
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "Ministère de la Culture (France)",
+    "title": "Fromage, fouets, navigation… : sept pratiques au patrimoine culturel immatériel",
+    "url": "https://www.culture.gouv.fr/actualites/fromage-fouets-navigation-sept-pratiques-au-patrimoine-culturel-immateriel",
+    "publishedAt": "2026-12-03",
+    "lang": "fr"
+  },
+  "license": {
+    "name": "CC BY-SA 3.0 France",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/fr/"
+  },
+  "attribution": "D’après « Fromage, fouets, navigation… : sept pratiques au patrimoine culturel immatériel », ministère de la Culture (France), 3 décembre 2026. Texte ministériel sous CC BY-SA 3.0 France. Version simplifiée en français et traduction chinoise par Dimenticato sous la même licence. Aucune approbation du ministère n’est impliquée.",
+  "adaptation": "选取法国文化部原语报道正文中的四项传统与入选说明，以法语重新组织、分级改写，配逐句中译和原创练习。未使用图片、第三方资料或引语。",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "En décembre 2026, le ministère de la Culture a présenté sept traditions. Elles viennent d’être inscrites sur une liste nationale.",
+      "zh": "2026 年 12 月，法国文化部介绍了七项刚被列入国家名录的传统。",
+      "glosses": [
+        {
+          "surface": "liste",
+          "zh": "名录",
+          "lemma": "liste"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "text": "Cette liste existe depuis 2008.",
+      "zh": "这份名录自 2008 年起就有了。",
+      "glosses": [
+        {
+          "surface": "depuis",
+          "zh": "从……起一直到现在",
+          "lemma": "depuis"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "Elle aide à faire connaître des pratiques que les gens apprennent et transmettent, parfois depuis des siècles.",
+      "zh": "它让更多人了解这些人们学习并传承的习俗和技艺，其中一些已延续数百年。",
+      "glosses": [
+        {
+          "surface": "transmettent",
+          "zh": "传承",
+          "lemma": "transmettre"
+        },
+        {
+          "surface": "faire connaître",
+          "zh": "让更多人知道",
+          "lemma": "faire connaître"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "Dans certaines régions, on sait encore construire des murs avec de la terre : on la tasse dans un cadre en bois.",
+      "zh": "在一些地区，人们仍懂得用泥土砌墙：把泥土放进木框里压实。",
+      "glosses": [
+        {
+          "surface": "tasse",
+          "zh": "压实",
+          "lemma": "tasser"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "D’autres personnes fabriquent du fromage avec du lait cru, c’est-à-dire du lait qui n’a pas été pasteurisé.",
+      "zh": "还有人用生乳做奶酪，也就是用没有经过巴氏杀菌的乳。",
+      "glosses": [
+        {
+          "surface": "lait cru",
+          "zh": "生乳",
+          "lemma": "lait cru"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "Sur la Loire, des mariniers orientent une grande voile carrée selon le vent.",
+      "zh": "在卢瓦尔河上，船工根据风向调整一面大方帆的朝向。",
+      "glosses": [
+        {
+          "surface": "vent",
+          "zh": "风",
+          "lemma": "vent"
+        },
+        {
+          "surface": "mariniers",
+          "zh": "内河船工",
+          "lemma": "marinier"
+        },
+        {
+          "surface": "selon le vent",
+          "zh": "根据风向",
+          "lemma": "selon"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "Ils observent aussi le courant pour choisir où passer.",
+      "zh": "他们也观察水流，决定从哪里通过。",
+      "glosses": [
+        {
+          "surface": "passer",
+          "zh": "经过；通过",
+          "lemma": "passer"
+        },
+        {
+          "surface": "courant",
+          "zh": "水流",
+          "lemma": "courant"
+        },
+        {
+          "surface": "choisir où passer",
+          "zh": "决定从哪里通过",
+          "lemma": "choisir"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "À Lourdes, ce sont les chants et les lumières d’une procession qui font vivre une autre tradition.",
+      "zh": "在卢尔德，宗教游行中有歌声和灯光，人们以这种方式延续另一项传统。",
+      "glosses": [
+        {
+          "surface": "procession",
+          "zh": "宗教游行",
+          "lemma": "procession"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "Pour inscrire une pratique sur la liste, les personnes qui la connaissent expliquent comment elles la font vivre et comment elles veulent la protéger.",
+      "zh": "要把一项传统列入名录，熟悉它的人会说明他们如何延续这项传统，以及打算怎样保护它。",
+      "glosses": [
+        {
+          "surface": "inscrire",
+          "zh": "列入",
+          "lemma": "inscrire"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "On peut ensuite découvrir ces gestes et traditions lors de fêtes ou d’ateliers.",
+      "zh": "公众还可以在节庆或工作坊中体验这些技艺和传统。",
+      "glosses": [
+        {
+          "surface": "lors de fêtes ou d’ateliers",
+          "zh": "在节庆或工作坊期间",
+          "lemma": "lors de"
+        }
+      ]
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "depuis",
+        "zh": "从……起一直到现在",
+        "sentenceId": "s2",
+        "lemma": "depuis"
+      },
+      {
+        "text": "vent",
+        "zh": "风",
+        "sentenceId": "s6",
+        "lemma": "vent"
+      },
+      {
+        "text": "passer",
+        "zh": "经过；通过",
+        "sentenceId": "s7",
+        "lemma": "passer"
+      },
+      {
+        "text": "liste",
+        "zh": "名录",
+        "sentenceId": "s1",
+        "lemma": "liste"
+      },
+      {
+        "text": "transmettent",
+        "zh": "传承",
+        "sentenceId": "s3",
+        "lemma": "transmettre"
+      },
+      {
+        "text": "tasse",
+        "zh": "压实",
+        "sentenceId": "s4",
+        "lemma": "tasser"
+      },
+      {
+        "text": "lait cru",
+        "zh": "生乳",
+        "sentenceId": "s5",
+        "lemma": "lait cru"
+      },
+      {
+        "text": "mariniers",
+        "zh": "内河船工",
+        "sentenceId": "s6",
+        "lemma": "marinier"
+      },
+      {
+        "text": "courant",
+        "zh": "水流",
+        "sentenceId": "s7",
+        "lemma": "courant"
+      },
+      {
+        "text": "procession",
+        "zh": "宗教游行",
+        "sentenceId": "s8",
+        "lemma": "procession"
+      },
+      {
+        "text": "inscrire",
+        "zh": "列入",
+        "sentenceId": "s9",
+        "lemma": "inscrire"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "faire connaître",
+        "zh": "让更多人知道",
+        "sentenceId": "s3",
+        "lemma": "faire connaître"
+      },
+      {
+        "text": "selon le vent",
+        "zh": "根据风向",
+        "sentenceId": "s6",
+        "lemma": "selon"
+      },
+      {
+        "text": "choisir où passer",
+        "zh": "决定从哪里通过",
+        "sentenceId": "s7",
+        "lemma": "choisir"
+      },
+      {
+        "text": "lors de fêtes ou d’ateliers",
+        "zh": "在节庆或工作坊期间",
+        "sentenceId": "s10",
+        "lemma": "lors de"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s2",
+        "note": "现在时 + depuis + 起点：表示从那时开始，一直持续到现在。"
+      },
+      {
+        "sentenceId": "s7",
+        "note": "où + 不定式：où passer 是“从哪里通过”。"
+      },
+      {
+        "sentenceId": "s9",
+        "note": "pour + 不定式表示目的；pour inscrire … 意为“为了把……列入”。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "Quelle tradition de ta région voudrais-tu faire connaître ?",
+        "zh": "你想让更多人了解你家乡的哪项传统？"
+      }
+    ],
+    "expressions": [
+      {
+        "text": "Chez moi, on apprend à préparer ce plat en famille.",
+        "zh": "在我家乡，大家跟家里人学做这道菜。",
+        "note": "Chez moi 可以指家里，也可以指自己家乡；en famille 表示和家人一起。"
+      }
+    ]
+  }
+}

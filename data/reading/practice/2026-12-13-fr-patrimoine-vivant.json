@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-13-fr-patrimoine-vivant",
+  "lang": "fr",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s2",
+      "start": 19,
+      "answer": "depuis",
+      "options": [
+        "depuis",
+        "pendant",
+        "vers",
+        "avant"
+      ],
+      "explanation": "时间起点是 2008 年，事情持续至今，用 depuis。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s4",
+      "start": 84,
+      "answer": "tasse",
+      "options": [
+        "verse",
+        "tasse",
+        "brûle",
+        "déplie"
+      ],
+      "explanation": "文中说把土压实；tasser 指压紧。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s6",
+      "start": 71,
+      "answer": "vent",
+      "options": [
+        "courant",
+        "soleil",
+        "vent",
+        "bruit"
+      ],
+      "explanation": "调的是帆，所以句中是根据风来调整；水流出现在下一句。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s8",
+      "start": 52,
+      "answer": "procession",
+      "options": [
+        "promenade",
+        "répétition",
+        "exposition",
+        "procession"
+      ],
+      "explanation": "这里讲卢尔德的宗教游行，法语用 une procession。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s7",
+      "start": 47,
+      "answer": "passer",
+      "options": [
+        "passer",
+        "poser",
+        "rester",
+        "couper"
+      ],
+      "explanation": "où passer 是“从哪里通过”。"
+    }
+  ]
+}
