@@ -2,6 +2,24 @@
   "schema": 1,
   "articles": [
     {
+      "id": "2026-12-14-it-lavoro-due-confronti",
+      "lang": "it",
+      "date": "2026-12-14",
+      "title": "Il lavoro in Italia: due confronti",
+      "titleZh": "意大利就业：为什么两组数字不一样？",
+      "summaryZh": "同一季度，就业人数为什么既少了又多了？先看比较的是上季度，还是去年同期。",
+      "level": "A2",
+      "category": "work-economy",
+      "topics": [
+        "就业",
+        "读懂统计",
+        "意大利"
+      ],
+      "sourceLang": "it",
+      "sourcePublishedAt": "2026-12-11",
+      "contentType": "native-adaptation"
+    },
+    {
       "id": "2026-12-11-it-istat-noi-italia",
       "lang": "it",
       "date": "2026-12-11",

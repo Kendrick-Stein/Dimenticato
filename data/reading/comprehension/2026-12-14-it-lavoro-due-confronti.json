@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-14-it-lavoro-due-confronti",
+  "lang": "it",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "main-idea",
+      "prompt": "Che cosa mostrano i due confronti sul terzo trimestre?",
+      "options": [
+        "Un calo rispetto al trimestre precedente e un calo rispetto a un anno prima.",
+        "Un aumento rispetto al trimestre precedente e un aumento rispetto a un anno prima.",
+        "Un calo rispetto al trimestre precedente e un aumento rispetto a un anno prima.",
+        "Un aumento rispetto al trimestre precedente e un calo rispetto a un anno prima."
+      ],
+      "answerIndex": 2,
+      "evidence": [
+        "s3",
+        "s4",
+        "s5",
+        "s5b"
+      ],
+      "explanationZh": "第三季度的就业人数比上季度少了 3.3 万人，却比去年同期多了 21.8 万人。两个比较的时间基准和数据处理方式不同。"
+    },
+    {
+      "id": "q2",
+      "kind": "detail",
+      "prompt": "Nel confronto con il 2025, che cosa succede ai due gruppi di dipendenti?",
+      "options": [
+        "Aumentano quelli a tempo indeterminato e diminuiscono quelli a termine.",
+        "Aumentano entrambi i gruppi.",
+        "Diminuiscono quelli a tempo indeterminato e aumentano quelli a termine.",
+        "Diminuiscono entrambi i gruppi."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s6",
+        "s7"
+      ],
+      "explanationZh": "无固定期限合同的雇员增加，固定期限合同的雇员减少。"
+    },
+    {
+      "id": "q3",
+      "kind": "detail",
+      "prompt": "Come viene presentato il dato relativo a ottobre?",
+      "options": [
+        "Come valore definitivo, confrontato con luglio.",
+        "Come prima stima, confrontata con luglio.",
+        "Come valore definitivo, confrontato con settembre.",
+        "Come prima stima, confrontata con settembre."
+      ],
+      "answerIndex": 3,
+      "evidence": [
+        "s8"
+      ],
+      "explanationZh": "第 8 段称十月的数据为 una prima stima（初步估算），并与九月相比。"
+    }
+  ]
+}

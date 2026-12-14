@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "id": "2026-12-14-it-lavoro-due-confronti",
+  "storyId": "istat-il-mercato-del-lavoro-2026-q3-2026-12-11",
+  "lang": "it",
+  "date": "2026-12-14",
+  "category": "work-economy",
+  "topics": [
+    "就业",
+    "读懂统计",
+    "意大利"
+  ],
+  "title": "Il lavoro in Italia: due confronti",
+  "titleZh": "意大利就业：为什么两组数字不一样？",
+  "summaryZh": "同一季度，就业人数为什么既少了又多了？先看比较的是上季度，还是去年同期。",
+  "level": "A2",
+  "levelReason": "编辑估计：常用动词和时间对照为主；少量就业与统计词汇附中文释义。",
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "Istat",
+    "title": "Il mercato del lavoro – III trimestre 2026",
+    "url": "https://www.istat.it/comunicato-stampa/il-mercato-del-lavoro-iii-trimestre-2026/",
+    "publishedAt": "2026-12-11",
+    "lang": "it"
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": "Istat, «Il mercato del lavoro – III trimestre 2026», 11 dicembre 2026, https://www.istat.it/comunicato-stampa/il-mercato-del-lavoro-iii-trimestre-2026/ (CC BY 4.0; condizioni: https://www.istat.it/note-legali/).",
+  "adaptation": "由 Dimenticato 同语简写、重组和添加中文对照、词汇与练习；非 Istat 原文，未使用原站图片。",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "L’11 dicembre 2026 l’Istat ha pubblicato nuovi dati sul lavoro in Italia.",
+      "zh": "2026 年 12 月 11 日，意大利国家统计局公布了意大利就业市场的新数据。",
+      "glosses": [
+        {
+          "surface": "pubblicato",
+          "lemma": "pubblicare",
+          "zh": "公布；发布"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "text": "Il rapporto parla soprattutto del terzo trimestre, cioè dei mesi da luglio a settembre.",
+      "zh": "这份报告主要讨论第三季度，也就是七月至九月。",
+      "glosses": [
+        {
+          "surface": "trimestre",
+          "lemma": "trimestre",
+          "zh": "季度"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "Per il terzo trimestre l’Istat stima circa 24,3 milioni di persone con un lavoro.",
+      "zh": "意大利国家统计局估算，第三季度约有 2430 万人有工作。",
+      "glosses": [
+        {
+          "surface": "stima",
+          "lemma": "stimare",
+          "zh": "估算（动词）"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "Erano 33 mila in meno rispetto al trimestre precedente, ma 218 mila in più rispetto allo stesso trimestre del 2025.",
+      "zh": "与上一季度相比少了 3.3 万人，但比 2025 年同期多了 21.8 万人。",
+      "glosses": [
+        {
+          "surface": "precedente",
+          "lemma": "precedente",
+          "zh": "上一个的；此前的"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "Per il primo confronto l’Istat corregge i dati per tenere conto della stagione, per esempio del lavoro estivo.",
+      "zh": "在第一组比较中，意大利国家统计局调整了数据，以考虑季节因素，例如夏季工作。",
+      "glosses": [
+        {
+          "surface": "stagione",
+          "lemma": "stagione",
+          "zh": "季节"
+        }
+      ]
+    },
+    {
+      "id": "s5b",
+      "text": "Il secondo confronto usa dati senza questa correzione: per leggere la notizia, contano sia le date sia il tipo di dati.",
+      "zh": "第二组比较使用的是未经这种调整的数据。因此读这则新闻时，既要看比较的日期，也要看数据类型。",
+      "glosses": [
+        {
+          "surface": "correzione",
+          "lemma": "correzione",
+          "zh": "调整；修正"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "Il rapporto mostra anche che, in un anno, sono aumentati i dipendenti con un contratto a tempo indeterminato.",
+      "zh": "报告还显示，在一年间，签有无固定期限合同的雇员人数增加了。",
+      "glosses": [
+        {
+          "surface": "dipendenti",
+          "lemma": "dipendente",
+          "zh": "雇员"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "Nello stesso confronto annuale, invece, sono diminuiti sia i dipendenti con un contratto a termine sia i lavoratori indipendenti.",
+      "zh": "在同一组同比比较中，签有固定期限合同的雇员和独立工作者人数则都减少了。",
+      "glosses": [
+        {
+          "surface": "diminuiti",
+          "lemma": "diminuire",
+          "zh": "减少"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "Il rapporto dà anche una prima stima per ottobre: le persone con un lavoro erano un po’ più numerose che a settembre.",
+      "zh": "报告还给出了十月的初步估算：这个月有工作的人比九月略多。",
+      "glosses": [
+        {
+          "surface": "stima",
+          "lemma": "stima",
+          "zh": "估算"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "Quando leggi una notizia sul lavoro, controlla il periodo di riferimento: un mese, tre mesi o un anno non raccontano sempre la stessa cosa.",
+      "zh": "读有关就业的新闻时，先看它的统计期：一个月、三个月或一年的数字不一定说明同一件事。",
+      "glosses": [
+        {
+          "surface": "periodo",
+          "lemma": "periodo",
+          "zh": "时期"
+        }
+      ]
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "pubblicato",
+        "lemma": "pubblicare",
+        "zh": "公布；发布",
+        "sentenceId": "s1"
+      },
+      {
+        "text": "trimestre",
+        "lemma": "trimestre",
+        "zh": "季度",
+        "sentenceId": "s2"
+      },
+      {
+        "text": "precedente",
+        "lemma": "precedente",
+        "zh": "上一个的；此前的",
+        "sentenceId": "s4"
+      },
+      {
+        "text": "diminuiti",
+        "lemma": "diminuire",
+        "zh": "减少",
+        "sentenceId": "s7"
+      },
+      {
+        "text": "stima",
+        "lemma": "stima",
+        "zh": "估算",
+        "sentenceId": "s8"
+      },
+      {
+        "text": "correzione",
+        "lemma": "correzione",
+        "zh": "调整",
+        "sentenceId": "s5b"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "rispetto allo stesso trimestre del 2025",
+        "zh": "与 2025 年同期相比",
+        "sentenceId": "s4"
+      },
+      {
+        "text": "a tempo indeterminato",
+        "zh": "无固定期限的",
+        "sentenceId": "s6"
+      },
+      {
+        "text": "un po’ più numerose",
+        "zh": "数量略多",
+        "sentenceId": "s8"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s4",
+        "note": "in meno / in più 表示较基准少／多；rispetto a 引入比较对象。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "Quando leggi un numero nelle notizie, come capisci con quale periodo viene confrontato?",
+        "zh": "看新闻里的数字时，你怎么判断它在和哪个时期比较？"
+      }
+    ],
+    "expressions": [
+      {
+        "text": "periodo di riferimento",
+        "zh": "统计期；所指的时期",
+        "note": "先看这组数据描述哪个时间段。",
+        "sentenceId": "s9"
+      }
+    ]
+  }
+}

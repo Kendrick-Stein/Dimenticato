@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-14-it-lavoro-due-confronti",
+  "lang": "it",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s1",
+      "start": 30,
+      "answer": "pubblicato",
+      "options": [
+        "nascosto",
+        "pubblicato",
+        "corretto",
+        "cancellato"
+      ],
+      "explanation": "这里指在指定日期向公众公布新数据。ha pubblicato 是近过去时。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s2",
+      "start": 40,
+      "answer": "trimestre",
+      "options": [
+        "semestre",
+        "bimestre",
+        "biennio",
+        "trimestre"
+      ],
+      "explanation": "七月至九月是连续三个月，所以用 trimestre（季度）。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s4",
+      "start": 44,
+      "answer": "precedente",
+      "options": [
+        "precedente",
+        "successivo",
+        "iniziale",
+        "finale"
+      ],
+      "explanation": "上一季度用 il trimestre precedente。形容词在 al 后的阳性单数名词 trimestre 之后。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s7",
+      "start": 45,
+      "answer": "diminuiti",
+      "options": [
+        "aumentati",
+        "rimasti",
+        "diminuiti",
+        "arrivati"
+      ],
+      "explanation": "与上一句 sono aumentati 对照：这两组人数反而减少。diminuire 在这里用 essere；分词与复数主语配合。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s8",
+      "start": 31,
+      "answer": "stima",
+      "options": [
+        "verifica",
+        "stima",
+        "smentita",
+        "conferma"
+      ],
+      "explanation": "“初步估算”是 una prima stima，不是最终确认；stima 为阴性单数。"
+    }
+  ]
+}
