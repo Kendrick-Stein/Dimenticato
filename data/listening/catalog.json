@@ -3,6 +3,48 @@
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
     {
+      "id": "it-rsi-facile-2026-12-14",
+      "lang": "it",
+      "title": "Notizie in lingua facile · 14 dicembre 2026",
+      "titleZh": "RSI 简明新闻｜12 月 14 日词汇与表达",
+      "provider": "RSI · Rete Uno",
+      "url": "https://www.rsi.ch/rete-uno/programmi/informazione/notizie-in-lingua-facile/Notizie-in-lingua-facile--4246306.html",
+      "level": "未分级",
+      "levelBasis": "editorial",
+      "levelLabel": "简明意语新闻 · 非 CEFR 分级",
+      "kind": "news",
+      "addedAt": "2026-12-14",
+      "sourcePublishedAt": "2026-12-14",
+      "duration": "约 2 分钟",
+      "evidenceStatus": "metadata_only",
+      "guideZh": "下面是本期值得记的词和表达。音频与原文请查看 RSI 原站；往播放器下方滑，找到「Svizzera」即可看到第一节文字稿。",
+      "verificationZh": "核对了 RSI 官方单集日期、时长、录音入口和意大利语稿件。未核验播放或音质；仅提供官方链接及词语释义。",
+      "vocabularyLabel": "原站稿件中的词和表达",
+      "vocabulary": [
+        {
+          "text": "il bilancio",
+          "zh": "预算、财务报表；本期指联邦预算"
+        },
+        {
+          "text": "respingere",
+          "zh": "驳回；否决（提案、预算等）"
+        },
+        {
+          "text": "approvare",
+          "zh": "批准；通过（提案、预算等）"
+        },
+        {
+          "text": "invece",
+          "zh": "却；相比之下，用来对照两种情况"
+        },
+        {
+          "text": "tenere aperti",
+          "zh": "让……保持开放；本期指让商店继续营业"
+        }
+      ],
+      "questions": []
+    },
+    {
       "id": "it-rsi-facile-2026-12-11",
       "lang": "it",
       "title": "Notizie in lingua facile · 11 dicembre 2026",
