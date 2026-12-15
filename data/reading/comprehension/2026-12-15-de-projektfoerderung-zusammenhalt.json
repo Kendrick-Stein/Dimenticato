@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-15-de-projektfoerderung-zusammenhalt",
+  "lang": "de",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "main-idea",
+      "prompt": "Was erklärt der Text am besten?",
+      "options": [
+        "Warum eine Beratung alle Förderentscheidungen ersetzt.",
+        "Warum die ÖGPB nur Projekte zum Jahresthema unterstützt.",
+        "Wie die ÖGPB einen Schwerpunkt setzt und andere Themen zulässt.",
+        "Wie die ÖGPB das Jahresthema von Einrichtungen wählen lässt."
+      ],
+      "answerIndex": 2,
+      "evidence": [
+        "s2",
+        "s3",
+        "s9",
+        "s10",
+        "s11"
+      ],
+      "explanationZh": "重点主题约占一半资金，另一部分仍可资助成人政治教育中的其他主题。"
+    },
+    {
+      "id": "q2",
+      "kind": "detail",
+      "prompt": "Wie ordnet der Text die beiden Termine ein?",
+      "options": [
+        "Dezember: Beratung; Januar bis März: Anträge.",
+        "Dezember: Anträge; Januar bis März: Beratung.",
+        "Dezember: Entscheidung; Januar bis März: Beratung.",
+        "Dezember: Beratung; Januar bis März: Entscheidung."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s12",
+        "s13",
+        "s14"
+      ],
+      "explanationZh": "12 月的活动用于咨询；次年 1 月 15 日至 3 月 15 日才是线上提交的时段。"
+    },
+    {
+      "id": "q3",
+      "kind": "inference",
+      "prompt": "Ein Verein plant politische Bildung für Erwachsene zu einem anderen Thema. Was folgt aus dem Text?",
+      "options": [
+        "Er muss seine Idee zuerst dem Jahresthema zuordnen.",
+        "Er kann Fördermittel für andere Themen der politischen Bildung beantragen.",
+        "Sein Antrag fällt automatisch unter das Schwerpunktthema.",
+        "Er darf nur an der Beratung teilnehmen, aber keinen Antrag stellen."
+      ],
+      "answerIndex": 1,
+      "evidence": [
+        "s9",
+        "s10",
+        "s11"
+      ],
+      "explanationZh": "其他成人政治教育主题也有资助资金，但不意味着一定获批。"
+    },
+    {
+      "id": "q4",
+      "kind": "detail",
+      "prompt": "Wie ist die Frage zur Betreuung von Kindern oder älteren Menschen im Text gemeint?",
+      "options": [
+        "Als Beispiel für ein schon bewilligtes Bildungsprojekt.",
+        "Als Bedingung für alle Anträge zur Erwachsenenbildung.",
+        "Als Tagesordnungspunkt der Online-Veranstaltung im Dezember.",
+        "Als Vorschlag für eine Diskussion über Generationen."
+      ],
+      "answerIndex": 3,
+      "evidence": [
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "explanationZh": "文中用它举例说明不同世代可讨论什么，并明确这不是既有获批项目。"
+    }
+  ]
+}

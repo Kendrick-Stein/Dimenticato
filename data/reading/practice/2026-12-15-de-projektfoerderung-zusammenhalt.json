@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-15-de-projektfoerderung-zusammenhalt",
+  "lang": "de",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s3",
+      "start": 102,
+      "answer": "Schwerpunkt",
+      "options": [
+        "Endpunkt",
+        "Schwerpunkt",
+        "Zeitpunkt",
+        "Treffpunkt"
+      ],
+      "explanation": "表示年度资助内容的重点：einen Schwerpunkt auf etwas setzen。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s8",
+      "start": 56,
+      "answer": "gefördertes",
+      "options": [
+        "abgelehntes",
+        "abgeschlossenes",
+        "gefördertes",
+        "zurückgezogenes"
+      ],
+      "explanation": "这里区分教学例子与已获资助的项目；gefördert 表示「获资助」。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s9",
+      "start": 51,
+      "answer": "Hälfte",
+      "options": [
+        "Hälfte",
+        "Viertel",
+        "Drittel",
+        "Zehntel"
+      ],
+      "explanation": "对应原计划约 50% 的资金。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s10",
+      "start": 8,
+      "answer": "übrigen",
+      "options": [
+        "beantragten",
+        "gespendeten",
+        "geliehenen",
+        "übrigen"
+      ],
+      "explanation": "übrig 表示「剩下的」，与上一句专用于重点主题的资金相对。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s13",
+      "start": 26,
+      "answer": "Beratung",
+      "options": [
+        "Auszahlung",
+        "Abstimmung",
+        "Beratung",
+        "Preisverleihung"
+      ],
+      "explanation": "上一句说有安排可供机构提问；线上活动用于咨询，而非发款、表决或颁奖。"
+    }
+  ]
+}

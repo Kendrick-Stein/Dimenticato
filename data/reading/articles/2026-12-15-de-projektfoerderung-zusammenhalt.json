@@ -1,0 +1,291 @@
+{
+  "schema": 1,
+  "id": "2026-12-15-de-projektfoerderung-zusammenhalt",
+  "storyId": "oegpb-projektfoerderung-2027-2026-12-01",
+  "lang": "de",
+  "date": "2026-12-15",
+  "category": "education",
+  "topics": [
+    "成人教育",
+    "社会参与"
+  ],
+  "title": "Wie fördert Österreich Projekte für den Zusammenhalt?",
+  "titleZh": "奥地利如何资助促进社会凝聚力的项目？",
+  "summaryZh": "同一个资助计划为何给不同主题留出空间？读懂重点主题、资助分配与正式申请之间的区别。",
+  "level": "B1",
+  "levelReason": "编辑估计。叙述围绕一项具体计划，以 obwohl、间接问句、转折和情态动词组织信息，配中文释义帮助理解政策词汇。",
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "ÖGPB / erwachsenenbildung.at",
+    "title": "Solidarität und gesellschaftlicher Zusammenhalt: ÖGPB-Projektförderung 2027",
+    "url": "https://erwachsenenbildung.at/aktuell/nachrichten/20998-oegpb-projektfoerderung-2027-solidaritaet-und-zusammenhalt.php",
+    "publishedAt": "2026-12-01",
+    "lang": "de"
+  },
+  "license": {
+    "name": "CC BY 4.0 International",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": "ÖGPB (Text), Heidi Buchecker (Redaktion), erwachsenenbildung.at, 01.12.2026; CC BY 4.0. 德语分级改写及中文对照：Dimenticato。",
+  "adaptation": "按原报道重新组织内容，简化德语、提供逐段中文对照。照顾儿童和老人的问题为教学举例；不使用原站图片、图表或第三方引文。",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "Wie können Menschen zusammenarbeiten, obwohl sie unterschiedliche Interessen und Erfahrungen haben?",
+      "zh": "人们的利益和经历各不相同，怎样才能合作呢？",
+      "glosses": []
+    },
+    {
+      "id": "s2",
+      "text": "Die Österreichische Gesellschaft für Politische Bildung, kurz ÖGPB, macht diese Frage zum Thema ihrer Projektförderung für das Jahr 2027.",
+      "zh": "奥地利政治教育协会（简称 ÖGPB）把这个问题作为 2027 年项目资助的主题。",
+      "glosses": []
+    },
+    {
+      "id": "s3",
+      "text": "Sie unterstützt politische Bildungsprojekte für Erwachsene in ganz Österreich und setzt diesmal einen Schwerpunkt auf Solidarität und gesellschaftlichen Zusammenhalt.",
+      "zh": "该协会支持奥地利各地的成人政治教育项目，这次特别关注互助和社会凝聚力。",
+      "glosses": [
+        {
+          "surface": "Schwerpunkt",
+          "lemma": "der Schwerpunkt",
+          "zh": "重点"
+        },
+        {
+          "surface": "Zusammenhalt",
+          "lemma": "der Zusammenhalt",
+          "zh": "凝聚力"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "Damit ist nicht gemeint, dass alle einer Meinung sein müssen.",
+      "zh": "这并不是说，每个人都必须持同样的意见。",
+      "glosses": []
+    },
+    {
+      "id": "s5",
+      "text": "Wichtiger ist, dass Menschen mit unterschiedlichen Sichtweisen ins Gespräch kommen und gemeinsam Verantwortung übernehmen können.",
+      "zh": "更重要的是，观点不同的人可以展开对话，共同承担责任。",
+      "glosses": [
+        {
+          "surface": "Sichtweisen",
+          "lemma": "die Sichtweise",
+          "zh": "观点"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "Die Ausschreibung wirft zum Beispiel die Frage auf, was verschiedene Generationen füreinander tun können und wie Chancen zwischen ihnen verteilt sind.",
+      "zh": "例如，征集公告提出了这样的问题：不同世代能为彼此做些什么？机会在他们之间是怎样分配的？",
+      "glosses": [
+        {
+          "surface": "Ausschreibung",
+          "lemma": "die Ausschreibung",
+          "zh": "征集公告"
+        },
+        {
+          "surface": "füreinander",
+          "lemma": "füreinander",
+          "zh": "为彼此"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "Ein Bildungsprojekt könnte diese Frage anhand einer Alltagssituation besprechen: Wer hat Zeit, sich um Kinder oder ältere Menschen zu kümmern?",
+      "zh": "一个教育项目可以结合日常情境讨论这个问题：谁有时间照顾儿童或老人？",
+      "glosses": []
+    },
+    {
+      "id": "s8",
+      "text": "Das ist ein mögliches Diskussionsthema und kein bereits gefördertes Projekt.",
+      "zh": "这只是一个可讨论的话题，不是已经获得资助的项目。",
+      "glosses": []
+    },
+    {
+      "id": "s9",
+      "text": "Für Vorhaben zum Schwerpunktthema ist ungefähr die Hälfte des Fördergeldes vorgesehen.",
+      "zh": "大约一半的资助资金预留给围绕重点主题的项目。",
+      "glosses": [
+        {
+          "surface": "Vorhaben",
+          "lemma": "das Vorhaben",
+          "zh": "拟开展的项目"
+        },
+        {
+          "surface": "Hälfte",
+          "lemma": "die Hälfte",
+          "zh": "一半"
+        },
+        {
+          "surface": "vorgesehen",
+          "lemma": "vorsehen",
+          "zh": "预留"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "Mit dem übrigen Geld können Projekte zu anderen Themen der politischen Erwachsenenbildung unterstützt werden.",
+      "zh": "其余资金可以用于支持成人政治教育领域其他主题的项目。",
+      "glosses": [
+        {
+          "surface": "übrigen",
+          "lemma": "übrig",
+          "zh": "其余的"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "text": "Eine Einrichtung muss also nicht jede Idee an das Jahresthema anpassen, kann sich aber auch nicht mit einem beliebigen Thema außerhalb der politischen Bildung bewerben.",
+      "zh": "因此，一个机构不必把每个点子都改成符合年度主题的方案，但也不能用政治教育之外的任意主题来申请。",
+      "glosses": [
+        {
+          "surface": "anpassen",
+          "lemma": "anpassen",
+          "zh": "使适应"
+        },
+        {
+          "surface": "bewerben",
+          "lemma": "sich bewerben",
+          "zh": "申请"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "text": "Für den 9. Dezember 2026 kündigte die ÖGPB eine kostenlose Online-Veranstaltung an, mit Gelegenheit für Fragen interessierter Einrichtungen.",
+      "zh": "ÖGPB 公告称，2026 年 12 月 9 日安排有一场免费线上活动，感兴趣的机构可以提问。",
+      "glosses": []
+    },
+    {
+      "id": "s13",
+      "text": "Die Veranstaltung war zur Beratung gedacht; sie war nicht der Beginn der Bewerbungsfrist.",
+      "zh": "这场活动是为了提供咨询，并不标志着申请期开始。",
+      "glosses": [
+        {
+          "surface": "Bewerbungsfrist",
+          "lemma": "die Bewerbungsfrist",
+          "zh": "申请期限"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "text": "Wer einen Antrag einreichen möchte, kann das vom 15. Januar bis zum 15. März 2027 online tun.",
+      "zh": "想提交申请的人可以在 2027 年 1 月 15 日到 3 月 15 日期间在线提交。",
+      "glosses": [
+        {
+          "surface": "einreichen",
+          "lemma": "einreichen",
+          "zh": "提交"
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "text": "Eine Projektidee und ein eingereichter Antrag sind deshalb nicht dasselbe: Erst muss aus der Idee ein Plan werden, der zu den Bedingungen der Förderung passt.",
+      "zh": "所以，项目点子和已提交的申请不是一回事：点子得先变成一份符合资助条件的方案。",
+      "glosses": []
+    },
+    {
+      "id": "s16",
+      "text": "Ein solcher Plan kann erklären, mit wem die Einrichtung arbeiten möchte und wie die Teilnehmenden ihre eigenen Fragen einbringen können.",
+      "zh": "这样的方案可以说明机构希望与谁合作，以及参与者怎样提出自己的问题。",
+      "glosses": []
+    },
+    {
+      "id": "s17",
+      "text": "Wie genau der Antrag aussehen muss, steht in den Richtlinien der ÖGPB.",
+      "zh": "申请具体应该如何准备，可以查阅 ÖGPB 的资助指南。",
+      "glosses": []
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "Schwerpunkt",
+        "zh": "重点",
+        "sentenceId": "s3"
+      },
+      {
+        "text": "Ausschreibung",
+        "zh": "征集公告",
+        "sentenceId": "s6"
+      },
+      {
+        "text": "Vorhaben",
+        "zh": "拟开展的项目",
+        "sentenceId": "s9"
+      },
+      {
+        "text": "einreichen",
+        "zh": "提交",
+        "sentenceId": "s14"
+      },
+      {
+        "text": "gefördertes",
+        "zh": "已获资助的",
+        "sentenceId": "s8"
+      },
+      {
+        "text": "Hälfte",
+        "zh": "一半",
+        "sentenceId": "s9"
+      },
+      {
+        "text": "übrigen",
+        "zh": "其余的",
+        "sentenceId": "s10"
+      },
+      {
+        "text": "Beratung",
+        "zh": "咨询",
+        "sentenceId": "s13"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "ins Gespräch kommen",
+        "zh": "开始对话",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "Verantwortung übernehmen",
+        "zh": "承担责任",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "einen Antrag einreichen",
+        "zh": "提交申请",
+        "sentenceId": "s14"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s11",
+        "note": "nicht jede 表示「并非每一个」，不等于 keine（一个也没有）；aber 引出仍然适用的主题范围。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "Welches Thema könnten verschiedene Generationen in deiner Stadt gemeinsam besprechen?",
+        "zh": "你所在城市的不同世代可以一起讨论什么话题？"
+      }
+    ],
+    "expressions": [
+      {
+        "text": "ins Gespräch kommen",
+        "zh": "开始交流",
+        "sentenceId": "s5",
+        "note": "用 mit + 第三格说明与谁开始对话。"
+      }
+    ]
+  }
+}

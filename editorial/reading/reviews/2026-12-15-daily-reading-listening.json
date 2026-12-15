@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-15",
+  "baseline": "86f7d2e6e684b47f415f4a8e676b39829c4f233d",
+  "status": "passed-editorial-technical-and-private-browser-prepublication-gates",
+  "reading": [
+    {
+      "id": "2026-12-15-de-projektfoerderung-zusammenhalt",
+      "storyId": "oegpb-projektfoerderung-2027-2026-12-01",
+      "sourceRegistryId": "erwachsenenbildung-at-news",
+      "source": "https://erwachsenenbildung.at/aktuell/nachrichten/20998-oegpb-projektfoerderung-2027-solidaritaet-und-zusammenhalt.php",
+      "originalDate": "2026-12-01",
+      "rights": "Explicit article text CC BY 4.0; ÖGPB text and Heidi Buchecker editorial credit; no images, logos or external work. Respect attribution, same-language modification and Chinese teaching disclosure.",
+      "evidence": "Original article: half of total funds on theme, the rest for other political adult education; free event was announced, not verified as held; online call 15 January–15 March 2027. Cross-checked funding and dates with https://www.politischebildung.at/projektfoerderung/ausschreibung/. Care example is a discussion example, not a grant decision.",
+      "level": "B1 (editorial estimate)",
+      "bodyWords": 280,
+      "pairedSegments": 17,
+      "independentReview": {
+        "initialMaskSha256": "ed8be99c02dcd475ffdb21bad42bf7c57b02b74f5419cf892c15bddcd30a03bd",
+        "finalMaskSha256": "e511b9c280b2ba069ed814041e043460755bfd86c496e508115c3a52f009f352",
+        "practiceAnswerIndices": [
+          1,
+          2,
+          0,
+          3,
+          2
+        ],
+        "comprehensionAnswerIndices": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "notes": "Independent masked solve before seeing any keys; rechecked final amendments on event announcement and eligibility wording."
+      },
+      "contentSha256": {
+        "data/reading/articles/2026-12-15-de-projektfoerderung-zusammenhalt.json": "bfeac6a138c3a5d2c8704b028d078927d0afa0a8900d329393001ce1574dc257",
+        "data/reading/practice/2026-12-15-de-projektfoerderung-zusammenhalt.json": "c4f40d810b9f0ae7f330d3d4aa8a5bdf555308d3c5d940f029ac353c2cadf157",
+        "data/reading/comprehension/2026-12-15-de-projektfoerderung-zusammenhalt.json": "8eb2e0a3973ed5de9a11bf0bf0f17011aac09e497af8fce309eade2182abfefe"
+      }
+    }
+  ],
+  "missingReading": {
+    "de": [
+      "A2",
+      "B2/C1"
+    ],
+    "it": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "fr": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "en": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ]
+  },
+  "listening": [],
+  "tests": "Full 47 harnesses / 491332 passed. Private 375/1280 px: German index, translation, practice/spelling, comprehension/evidence/redo, requests and fit.",
+  "dedup": "No source identity/title on current content and intake; no open PRs. December original is newer than unresolved November intake gap. No recovery claim for missing historical paperwork."
+}
