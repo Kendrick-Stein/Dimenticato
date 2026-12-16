@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-16",
+  "baseline": "2dfa1ac84101014fe790b0703e44154d5110454c",
+  "status": "passed-listening-editorial-and-private-preview-gates",
+  "reading": [],
+  "listening": [
+    {
+      "id": "it-rai-campioni-per-un-giorno-a2",
+      "source": "https://www.raiscuola.rai.it/raiscuola/articoli/2021/06/Benvenuti-in-casa-Ba---Campioni-per-un-giorno---Cittadinanza-e-sport-8f8e84d7-dbbb-47fd-9e97-2fbb4e6d4053.html",
+      "level": "A2 (provider)",
+      "providerLevelEvidence": "https://www.raiscuola.rai.it/percorsi/unita1-livelloa2",
+      "kind": "evergreen lesson; original air date not confirmed",
+      "rights": "Official external link and original teaching text/questions only; no media, script or provider exercises copied.",
+      "evidence": "Official same-page scenes 5, 7 and 8. Independent blind answers zero-based [1,3,0]; precision and idiom suggestions applied to the final options without changing keys.",
+      "catalogSha256": "a5ee83f12f8c2b31d62da3b49b17163405fdf79fff9807ed8f728b9d336d6761"
+    }
+  ],
+  "tests": "Listening 1314 assertions; full 47 harnesses/491364 assertions; private browser answered 3/3, reset, and verified the official link target. No audio quality claim.",
+  "dedup": "Checked official lesson title and URL across current listening catalog and editorial records; no open PRs. No reading candidate published."
+}

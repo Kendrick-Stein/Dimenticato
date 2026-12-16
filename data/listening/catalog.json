@@ -3,6 +3,82 @@
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
     {
+      "id": "it-rai-campioni-per-un-giorno-a2",
+      "lang": "it",
+      "title": "Benvenuti in casa Ba – Campioni per un giorno",
+      "titleZh": "巴家故事：当一天的冠军",
+      "provider": "Rai Scuola",
+      "url": "https://www.raiscuola.rai.it/raiscuola/articoli/2021/06/Benvenuti-in-casa-Ba---Campioni-per-un-giorno---Cittadinanza-e-sport-8f8e84d7-dbbb-47fd-9e97-2fbb4e6d4053.html",
+      "level": "A2",
+      "levelBasis": "provider",
+      "levelLabel": "A2 · 官方分级",
+      "kind": "lesson",
+      "addedAt": "2026-12-16",
+      "evidenceStatus": "official_transcript",
+      "summaryZh": "跟着 Fela 到运动场，听懂别人怎么聊训练经历、发出挑战和提出邀请。",
+      "guideZh": "常青课程，不是今日新闻，原站未明确标注首播日期。先听第 5、7、8 场，留意人物谈的是过去的经历，还是下一步打算。剧情中的体育资格规则不当作现行规定。",
+      "verificationZh": "按 Rai Scuola 官方同页剧本核对原创题；视频在原站播放，未实测音质。",
+      "vocabulary": [
+        {
+          "text": "atletica leggera",
+          "zh": "田径"
+        },
+        {
+          "text": "allenarsi",
+          "zh": "训练"
+        },
+        {
+          "text": "sfidare",
+          "zh": "向……发出挑战"
+        },
+        {
+          "text": "non fa per me",
+          "zh": "不适合我；不是我的菜"
+        }
+      ],
+      "questions": [
+        {
+          "id": "campioni-1",
+          "prompt": "Quando ha iniziato Eusebio a fare atletica?",
+          "options": [
+            "Quando era ancora alle elementari.",
+            "Quando era in seconda media.",
+            "Quando era già all’università.",
+            "Quando aveva già finito la scuola."
+          ],
+          "answerIndex": 1,
+          "evidenceRef": "official-transcript-scena5-inizio-allenamento",
+          "explanationZh": "第 5 场，Eusebio 说他初中二年级时跟朋友开始练田径。问的是他何时开始，不是练了多少年。"
+        },
+        {
+          "id": "campioni-2",
+          "prompt": "In quale sport Salif sfida gli altri?",
+          "options": [
+            "Nel calcio.",
+            "Nel nuoto.",
+            "Nel ciclismo.",
+            "Nella corsa."
+          ],
+          "answerIndex": 3,
+          "evidenceRef": "official-transcript-scena7-salif-sfida",
+          "explanationZh": "第 7 场，Salif 提议比跑步。足球在前面的对话中和 Fela 有关，不是他们这次比的项目。"
+        },
+        {
+          "id": "campioni-3",
+          "prompt": "Che cosa propone Eusebio a Fela dopo la gara?",
+          "options": [
+            "Di allenarsi insieme se Fela resta a Bari.",
+            "Di tornare insieme a vedere uno spettacolo.",
+            "Di provare insieme una partita di calcio.",
+            "Di iscriversi insieme a un’altra gara."
+          ],
+          "answerIndex": 0,
+          "evidenceRef": "official-transcript-scena8-eusebio-invito",
+          "explanationZh": "第 8 场比赛后，Eusebio 说，如果 Fela 在当地再待几天，他们可以一起训练。"
+        }
+      ]
+    },
+    {
       "id": "it-rsi-facile-2026-12-15",
       "lang": "it",
       "title": "Notizie in lingua facile · 15 dicembre 2026",
