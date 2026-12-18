@@ -1,0 +1,273 @@
+{
+  "schema": 1,
+  "id": "2026-12-18-en-scotland-community-space",
+  "storyId": "scottish-government-community-asset-transfers-2026-12-15",
+  "lang": "en",
+  "date": "2026-12-18",
+  "title": "What can a town do with an old school?",
+  "titleZh": "旧学校还能做什么？",
+  "summaryZh": "在苏格兰，当地团体可以申请使用公共机构的土地和建筑。看看他们怎样让闲置空间重新派上用场。",
+  "category": "society",
+  "topics": [
+    "社区",
+    "公共空间",
+    "苏格兰"
+  ],
+  "level": "A2",
+  "levelReason": "以旧学校和社区商店为例，用短段落与中文词注说明社区申请。少量机构与统计词提供语境释义。",
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "Scottish Government",
+    "title": "Almost 500 community transfers under landmark legislation",
+    "url": "https://www.gov.scot/news/almost-500-community-transfers-under-landmark-legislation/",
+    "publishedAt": "2026-12-15",
+    "lang": "en"
+  },
+  "license": {
+    "name": "Open Government Licence v3.0",
+    "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "attribution": "Contains Scottish Government public sector information (15 December 2026) licensed under the Open Government Licence v3.0. Simplified and translated into Chinese by Dimenticato. No official endorsement is implied.",
+  "adaptation": "依据苏格兰政府原语新闻及同日《Asset Transfer Statistics 2025-26》中的 Applications and Outcomes，用英语分级改写，配中译及原创练习；不转载引语或图片。",
+  "sentences": [
+    {
+      "text": "Think of a school that has closed.",
+      "zh": "想象有一所已经关闭的学校。",
+      "glosses": [],
+      "id": "s1"
+    },
+    {
+      "text": "Could it be useful again?",
+      "zh": "它还能重新派上用场吗？",
+      "glosses": [],
+      "id": "s2"
+    },
+    {
+      "text": "In Scotland, a local group can ask to use land or a building that belongs to a public body.",
+      "zh": "在苏格兰，当地团体可以申请使用公共机构拥有的土地或建筑。",
+      "glosses": [
+        {
+          "surface": "local group",
+          "zh": "当地团体",
+          "lemma": "local group"
+        },
+        {
+          "surface": "public body",
+          "zh": "公共机构",
+          "lemma": "public body"
+        }
+      ],
+      "id": "s3"
+    },
+    {
+      "text": "The group does not always have to buy the place.",
+      "zh": "团体不一定要买下这个地方。",
+      "glosses": [],
+      "id": "s4"
+    },
+    {
+      "text": "It can also ask to rent it, look after it or simply use it.",
+      "zh": "也可以申请租用、管理，或只是使用它。",
+      "glosses": [
+        {
+          "surface": "rent",
+          "zh": "租用",
+          "lemma": "rent"
+        },
+        {
+          "surface": "look after",
+          "zh": "管理；照看",
+          "lemma": "look after"
+        }
+      ],
+      "id": "s5"
+    },
+    {
+      "text": "A former school is one example.",
+      "zh": "旧学校是一个例子。",
+      "glosses": [
+        {
+          "surface": "former",
+          "zh": "原先的",
+          "lemma": "former"
+        }
+      ],
+      "id": "s6"
+    },
+    {
+      "text": "A sports centre or a green space could also be suitable.",
+      "zh": "体育中心或绿地也可能合适。",
+      "glosses": [
+        {
+          "surface": "green space",
+          "zh": "绿地",
+          "lemma": "green space"
+        },
+        {
+          "surface": "suitable",
+          "zh": "合适的",
+          "lemma": "suitable"
+        }
+      ],
+      "id": "s7"
+    },
+    {
+      "text": "The report looked at applications from January 2017 to March 2026.",
+      "zh": "报告统计了 2017 年 1 月至 2026 年 3 月期间的申请。",
+      "glosses": [],
+      "id": "s8"
+    },
+    {
+      "text": "There were 717 applications in all.",
+      "zh": "一共有 717 份申请。",
+      "glosses": [
+        {
+          "surface": "applications",
+          "zh": "申请",
+          "lemma": "applications"
+        }
+      ],
+      "id": "s9"
+    },
+    {
+      "text": "By the time of the report, 471 of them had led to a transfer.",
+      "zh": "截至报告发布，已有 471 份促成资产移交。",
+      "glosses": [
+        {
+          "surface": "transfer",
+          "zh": "资产移交；此处泛指通过申请取得相关资产或使用权",
+          "lemma": "transfer"
+        }
+      ],
+      "id": "s10"
+    },
+    {
+      "text": "That does not mean all the other requests were turned down.",
+      "zh": "这不意味着其他申请都被拒绝了。",
+      "glosses": [
+        {
+          "surface": "turned down",
+          "zh": "被拒绝",
+          "lemma": "turn down"
+        }
+      ],
+      "id": "s11"
+    },
+    {
+      "text": "For example, some groups were still waiting for a decision.",
+      "zh": "例如，有些团体仍在等决定。",
+      "glosses": [
+        {
+          "surface": "decision",
+          "zh": "决定",
+          "lemma": "decision"
+        }
+      ],
+      "id": "s12"
+    },
+    {
+      "text": "For some other requests, the report did not say what happened.",
+      "zh": "有些申请的结果，报告没有列出。",
+      "glosses": [],
+      "id": "s13"
+    },
+    {
+      "text": "The government gives an example from the Western Isles.",
+      "zh": "苏格兰政府举了西部群岛的一个例子。",
+      "glosses": [],
+      "id": "s14"
+    },
+    {
+      "text": "A local group runs a shop there.",
+      "zh": "当地一个团体在那里经营一家商店。",
+      "glosses": [
+        {
+          "surface": "runs",
+          "zh": "经营",
+          "lemma": "run"
+        }
+      ],
+      "id": "s15"
+    },
+    {
+      "text": "People can buy things in the shop, and visitors can ask for information.",
+      "zh": "人们可以在那里购物，游客也可以咨询信息。",
+      "glosses": [
+        {
+          "surface": "visitors",
+          "zh": "游客",
+          "lemma": "visitor"
+        }
+      ],
+      "id": "s16"
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "applications",
+        "zh": "申请",
+        "lemma": "application",
+        "sentenceId": "s9"
+      },
+      {
+        "text": "visitors",
+        "zh": "游客",
+        "lemma": "visitor",
+        "sentenceId": "s16"
+      },
+      {
+        "text": "local group",
+        "zh": "当地团体",
+        "lemma": "local group",
+        "sentenceId": "s3"
+      },
+      {
+        "text": "rent",
+        "zh": "租用",
+        "lemma": "rent",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "green space",
+        "zh": "绿地",
+        "lemma": "green space",
+        "sentenceId": "s7"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "look after",
+        "zh": "照看；此处指管理",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "turned down",
+        "zh": "被拒绝",
+        "lemma": "turn down",
+        "sentenceId": "s11"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s4",
+        "note": "does not always have to 是“不一定非得”，不是“不可以”。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "What would you do with an old school in your area?",
+        "zh": "如果你住的地方有一所闲置学校，你会怎么利用它？"
+      }
+    ],
+    "expressions": [
+      {
+        "text": "I’d use it as a place for people to meet.",
+        "zh": "我会把它用作大家见面的地方。",
+        "note": "用 I’d use it as… 意为“我会把它用作……”。"
+      }
+    ]
+  }
+}

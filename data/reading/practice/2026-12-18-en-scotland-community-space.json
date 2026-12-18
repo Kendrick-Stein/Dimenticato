@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-18-en-scotland-community-space",
+  "lang": "en",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s3",
+      "start": 15,
+      "answer": "local group",
+      "options": [
+        "public body",
+        "local group",
+        "sports centre",
+        "former school"
+      ],
+      "explanation": "提出申请的是当地团体，公共机构是土地或建筑的所有者。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s5",
+      "start": 19,
+      "answer": "rent",
+      "options": [
+        "sell",
+        "close",
+        "rent",
+        "move"
+      ],
+      "explanation": "中文提示是“租用”，用 rent；前文也说明不一定要买下。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s7",
+      "start": 21,
+      "answer": "green space",
+      "options": [
+        "green space",
+        "bus ticket",
+        "football match",
+        "school lesson"
+      ],
+      "explanation": "此处列举可申请使用的场所，green space 指绿地。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s9",
+      "start": 15,
+      "answer": "applications",
+      "options": [
+        "centres",
+        "transfers",
+        "visitors",
+        "applications"
+      ],
+      "explanation": "717 指申请数，471 才指已促成移交的申请。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s16",
+      "start": 39,
+      "answer": "visitors",
+      "options": [
+        "staff",
+        "visitors",
+        "sellers",
+        "neighbours"
+      ],
+      "explanation": "中文提示为“游客”。当地团体经营商店，来访的人可以咨询信息。"
+    }
+  ]
+}

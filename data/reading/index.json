@@ -2,6 +2,24 @@
   "schema": 1,
   "articles": [
     {
+      "id": "2026-12-18-en-scotland-community-space",
+      "lang": "en",
+      "date": "2026-12-18",
+      "title": "What can a town do with an old school?",
+      "titleZh": "旧学校还能做什么？",
+      "summaryZh": "在苏格兰，当地团体可以申请使用公共机构的土地和建筑。看看他们怎样让闲置空间重新派上用场。",
+      "level": "A2",
+      "category": "society",
+      "topics": [
+        "社区",
+        "公共空间",
+        "苏格兰"
+      ],
+      "sourceLang": "en",
+      "sourcePublishedAt": "2026-12-15",
+      "contentType": "native-adaptation"
+    },
+    {
       "id": "2026-12-14-it-lavoro-due-confronti",
       "lang": "it",
       "date": "2026-12-14",

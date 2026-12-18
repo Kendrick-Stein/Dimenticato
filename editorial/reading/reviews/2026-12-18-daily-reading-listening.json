@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-18",
+  "baseline": "6dcf0a5623a65e080b53643d71c0c25df4958498",
+  "status": "passed-editorial-technical-and-private-browser-prepublication-gates",
+  "reading": [
+    {
+      "id": "2026-12-18-en-scotland-community-space",
+      "storyId": "scottish-government-community-asset-transfers-2026-12-15",
+      "sourceRegistryId": "scottish-government-english-news",
+      "source": "https://www.gov.scot/news/almost-500-community-transfers-under-landmark-legislation/",
+      "originalDate": "2026-12-15",
+      "rights": "Scottish Government institutional reporting and statistics, OGL v3.0; no images, logos or quotations. Text rewritten and translated with attribution.",
+      "evidence": "https://www.gov.scot/publications/asset-transfer-statistics-2025-26/pages/applications-and-outcomes/ supports 717 applications, 471 resulting transfers, and pending and unknown outcomes. News release supports community shop and visitor hub.",
+      "level": "A2 editorial estimate",
+      "bodyWords": 164,
+      "pairedSegments": 16,
+      "independentReview": {
+        "finalMaskSha256": "8aa44abe746622fcd9645b25831dcee2164adfa129850fec351c4fa1debfc191",
+        "practiceAnswerIndices": [
+          1,
+          2,
+          0,
+          3,
+          1
+        ],
+        "comprehensionAnswerIndices": [
+          0,
+          0,
+          3
+        ],
+        "notes": "Blind assessment, wording revisions, recheck of revised choices; paragraph blocks split into single sentence pairs without altering the English wording. Practice uses Chinese cues by design. Q3 options balanced."
+      },
+      "contentSha256": {
+        "data/reading/articles/2026-12-18-en-scotland-community-space.json": "863757d1e3eec39c27b1485ab64d11ee564a6949bb559b89462f543d49a30adf",
+        "data/reading/practice/2026-12-18-en-scotland-community-space.json": "a1ab84d8456f9bc524a702e2ed86e455b680f789f35605d25bea11441f83861a",
+        "data/reading/comprehension/2026-12-18-en-scotland-community-space.json": "7fc5f00f830942dda80546779a48be1989a783ce63f81a6d37450896d6a53a66"
+      }
+    }
+  ],
+  "missingReading": {
+    "de": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "it": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "fr": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "en": [
+      "B1",
+      "B2/C1"
+    ]
+  },
+  "listening": [],
+  "tests": "Focused validators and 47 full harnesses / 491455 passed. Private real Chromium 375/1280px verified article route, translations, cloze choice/spelling, comprehension, explanation/evidence/redo and layout.",
+  "dedup": "No matching source or story on main in article/catalog/intake/history checks of known reserve, no open PRs. December original postdates known historical gap; no claim to have recovered missing lists."
+}

@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-18-en-scotland-community-space",
+  "lang": "en",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "main-idea",
+      "prompt": "What does the article mainly explain?",
+      "options": [
+        "How local groups can ask to use land and buildings owned by public bodies.",
+        "How public bodies can help local groups run sports clubs.",
+        "How visitors can support shops in the Western Isles.",
+        "How local groups can ask the government to build schools."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s3",
+        "s5",
+        "s7"
+      ],
+      "explanationZh": "文章解释了当地团体如何申请使用公共机构拥有的土地和建筑。商店只是文末的例子。"
+    },
+    {
+      "id": "q2",
+      "kind": "detail",
+      "prompt": "Which statement matches the report?",
+      "options": [
+        "Some groups were still waiting for a decision.",
+        "The 471 figure counts requests that were refused.",
+        "The 717 figure counts transfers that had already happened.",
+        "Some groups in the Western Isles were waiting for a school to close."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13"
+      ],
+      "explanationZh": "有些申请仍在等待决定。717 是申请数，471 是其中已促成移交的数量。文章没有说西部群岛的团体在等学校关闭。"
+    },
+    {
+      "id": "q3",
+      "kind": "detail",
+      "prompt": "According to the article, what two things can people do at the shop in the Western Isles?",
+      "options": [
+        "Buy things and collect parcels.",
+        "Drop off donations and ask for information.",
+        "Drop off donations and collect parcels.",
+        "Buy things and ask for information."
+      ],
+      "answerIndex": 3,
+      "evidence": [
+        "s16"
+      ],
+      "explanationZh": "最后一段说可以购物，也可以咨询信息。没有提到取包裹或送捐赠物。"
+    }
+  ]
+}
