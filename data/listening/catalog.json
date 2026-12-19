@@ -1,7 +1,41 @@
 {
-  "verifiedAt": "2026-12-10",
+  "verifiedAt": "2026-12-19",
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
+    {
+      "id": "de-logo-schnee-entstehung",
+      "lang": "de",
+      "title": "So entsteht Schnee",
+      "titleZh": "雪花是怎么形成的？",
+      "provider": "ZDF logo!",
+      "url": "https://www.logo.de/erklaerstueck-schnee-100.html",
+      "level": "未分级",
+      "levelBasis": "editorial",
+      "levelLabel": "母语儿童内容 · 非 CEFR 分级",
+      "kind": "lesson",
+      "addedAt": "2026-12-19",
+      "sourcePublishedAt": "2026-01-04",
+      "duration": "1 分 27 秒",
+      "evidenceStatus": "metadata_only",
+      "guideZh": "先不看字幕，听听节目用了哪些词描述雪花。第二遍试着记下一个听清的词，用它说一句关于雪的德语。",
+      "verificationZh": "核对了 ZDF logo! 官方节目页、视频日期与时长。仅链接原站，未验证实际播放或音质；没有对应文字稿，不设理解题。",
+      "vocabularyLabel": "主题预习词",
+      "vocabulary": [
+        {
+          "text": "die Schneeflocke",
+          "zh": "雪花"
+        },
+        {
+          "text": "entstehen",
+          "zh": "形成；产生"
+        },
+        {
+          "text": "einzigartig",
+          "zh": "独一无二的"
+        }
+      ],
+      "questions": []
+    },
     {
       "id": "it-rsi-facile-2026-12-17",
       "lang": "it",
