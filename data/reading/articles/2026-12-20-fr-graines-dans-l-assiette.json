@@ -1,0 +1,264 @@
+{
+  "schema": 1,
+  "id": "2026-12-20-fr-graines-dans-l-assiette",
+  "storyId": "inrae-graines-d-avenir-2026-12-16",
+  "lang": "fr",
+  "date": "2026-12-20",
+  "title": "Des graines dans l’assiette",
+  "titleZh": "从田里到餐桌：一堂谷物课",
+  "summaryZh": "法国南部约百名职业教育学生和学徒参加工作坊，了解谷物、豆类怎么种、怎么吃。",
+  "category": "education",
+  "topics": [
+    "法国",
+    "学校",
+    "饮食"
+  ],
+  "level": "A2",
+  "levelReason": "以食物、学校、职业等熟悉主题为主，用逐句中译和词注支持少量农业词汇及较长句。",
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "INRAE · Communication centre Occitanie-Montpellier",
+    "title": "INRAE sensibilise les jeunes à l’alimentation durable avec le programme Graines d’Avenir 2026",
+    "url": "https://www.inrae.fr/actualites/inrae-sensibilise-jeunes-lalimentation-durable-programme-graines-davenir-2026-rendez-vous-terres-sciences",
+    "publishedAt": "2026-12-16",
+    "lang": "fr"
+  },
+  "license": {
+    "name": "Licence Ouverte Etalab 2.0",
+    "url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2-0"
+  },
+  "attribution": "INRAE, Communication du centre Occitanie-Montpellier, 16 décembre 2026, Licence Ouverte Etalab 2.0. Texte simplifié en français, traduit en chinois et accompagné d’exercices par Dimenticato, sans approbation d’INRAE.",
+  "adaptation": "依据 INRAE 原语报道分级改写；未转载图片、引语或第三方材料。",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "Le blé et les lentilles font partie de nos repas, mais à l’école, ils peuvent aussi devenir un sujet de science.",
+      "zh": "小麦和扁豆是我们日常饮食的一部分，但在学校，它们也能成为科学课的话题。",
+      "glosses": []
+    },
+    {
+      "id": "s2",
+      "text": "Dans le sud de la France, le projet Graines d’Avenir a proposé des ateliers sur les céréales et les légumineuses.",
+      "zh": "在法国南部，Graines d’Avenir 项目开设了关于谷物和豆类的工作坊。",
+      "glosses": [
+        {
+          "surface": "légumineuses",
+          "zh": "豆类作物",
+          "lemma": "légumineuse"
+        },
+        {
+          "surface": "céréales",
+          "zh": "谷物",
+          "lemma": "céréale"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "Cette année, une centaine de jeunes ont participé aux activités dans le Gard et l’Hérault.",
+      "zh": "今年，约有一百名年轻人参加了在加尔省和埃罗省开展的活动。",
+      "glosses": [
+        {
+          "surface": "une centaine de",
+          "zh": "大约一百",
+          "lemma": "une centaine de"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "Quatre ateliers ont eu lieu dans trois établissements professionnels.",
+      "zh": "四场工作坊在三所职业教育机构举办。",
+      "glosses": [
+        {
+          "surface": "ateliers",
+          "zh": "工作坊",
+          "lemma": "atelier"
+        },
+        {
+          "surface": "ont eu lieu",
+          "zh": "举行了；发生了",
+          "lemma": "avoir lieu"
+        },
+        {
+          "surface": "établissements professionnels",
+          "zh": "职业教育机构",
+          "lemma": "établissement professionnel"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "Certains jeunes se préparent à travailler dans l’agriculture ; d’autres apprennent un métier de la restauration.",
+      "zh": "有些年轻人准备从事农业工作，另一些则在学习餐饮行业的技能。",
+      "glosses": [
+        {
+          "surface": "agriculture",
+          "zh": "农业",
+          "lemma": "agriculture"
+        },
+        {
+          "surface": "restauration",
+          "zh": "餐饮业",
+          "lemma": "restauration"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "L’équipe a préparé des activités à partir de quarante espèces cultivées.",
+      "zh": "团队以四十种栽培作物为基础设计了活动。",
+      "glosses": [
+        {
+          "surface": "espèces cultivées",
+          "zh": "栽培物种",
+          "lemma": "espèce cultivée"
+        },
+        {
+          "surface": "à partir de",
+          "zh": "以……为出发点；基于",
+          "lemma": "à partir de"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "Les activités relient ce qui pousse dans les champs à ce que l’on peut préparer en cuisine.",
+      "zh": "这些活动把田里种植的作物和厨房里能做的食物联系起来。",
+      "glosses": [
+        {
+          "surface": "champs",
+          "zh": "田地",
+          "lemma": "champ"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "Par exemple, on peut se demander comment utiliser une plante dans un plat ou ce que cette plante apporte à notre alimentation.",
+      "zh": "比如，我们可以想想怎样用某种植物做一道菜，或者它能为我们的饮食提供什么。",
+      "glosses": []
+    },
+    {
+      "id": "s9",
+      "text": "Les activités abordent aussi une autre question : quelles plantes peut-on cultiver quand le climat change ?",
+      "zh": "活动还探讨了另一个问题：气候变化时，可以种哪些作物？",
+      "glosses": [
+        {
+          "surface": "cultiver",
+          "zh": "种植",
+          "lemma": "cultiver"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "L’association Kimiyo porte le projet avec plusieurs partenaires, dont l’INRAE.",
+      "zh": "Kimiyo 协会与包括法国国家农业、食品与环境研究院（INRAE）在内的多个合作方共同推进这个项目。",
+      "glosses": []
+    },
+    {
+      "id": "s11",
+      "text": "Les organisateurs envisagent de continuer en 2027, mais ce n’est pas encore confirmé.",
+      "zh": "组织者考虑在 2027 年继续开展活动，但还没有确定。",
+      "glosses": [
+        {
+          "surface": "envisagent",
+          "zh": "考虑；打算",
+          "lemma": "envisager"
+        }
+      ]
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "ateliers",
+        "zh": "工作坊",
+        "lemma": "atelier",
+        "sentenceId": "s4"
+      },
+      {
+        "text": "agriculture",
+        "zh": "农业",
+        "lemma": "agriculture",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "champs",
+        "zh": "田地",
+        "lemma": "champ",
+        "sentenceId": "s7"
+      },
+      {
+        "text": "cultiver",
+        "zh": "种植",
+        "lemma": "cultiver",
+        "sentenceId": "s9"
+      },
+      {
+        "text": "légumineuses",
+        "zh": "豆类作物",
+        "lemma": "légumineuse",
+        "sentenceId": "s2"
+      },
+      {
+        "text": "céréales",
+        "zh": "谷物",
+        "lemma": "céréale",
+        "sentenceId": "s2"
+      },
+      {
+        "text": "restauration",
+        "zh": "餐饮业",
+        "lemma": "restauration",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "espèces cultivées",
+        "zh": "栽培物种",
+        "lemma": "espèce cultivée",
+        "sentenceId": "s6"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "une centaine de",
+        "zh": "大约一百",
+        "sentenceId": "s3"
+      },
+      {
+        "text": "ont eu lieu",
+        "zh": "举行了；发生了",
+        "lemma": "avoir lieu",
+        "sentenceId": "s4"
+      },
+      {
+        "text": "à partir de",
+        "zh": "以……为出发点；基于",
+        "sentenceId": "s6"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s11",
+        "note": "envisager de + 动词原形是“考虑做……”，表示计划尚未确定。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "Quelle céréale ou légumineuse utilisez-vous souvent en cuisine ? Dans quel plat ?",
+        "zh": "做饭时，你常用哪种谷物或豆类？用来做什么菜？"
+      }
+    ],
+    "expressions": [
+      {
+        "text": "Chez moi, on prépare souvent… avec…",
+        "zh": "在我家，我们常用……做……",
+        "note": "说出你熟悉的一道菜和一种食材，例如 on prépare souvent une soupe avec des lentilles。"
+      }
+    ]
+  }
+}

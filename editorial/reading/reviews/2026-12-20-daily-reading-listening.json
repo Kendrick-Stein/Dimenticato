@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-20",
+  "baseline": "dc74f96f7d01872aafb746689b218ce8d1a6211e",
+  "status": "passed-editorial-technical-and-private-browser-prepublication-gates",
+  "reading": [
+    {
+      "id": "2026-12-20-fr-graines-dans-l-assiette",
+      "storyId": "inrae-graines-d-avenir-2026-12-16",
+      "sourceRegistryId": "inrae-french-news",
+      "source": "https://www.inrae.fr/actualites/inrae-sensibilise-jeunes-lalimentation-durable-programme-graines-davenir-2026-rendez-vous-terres-sciences",
+      "originalDate": "2026-12-16",
+      "rights": "Public institutional text under Etalab Licence Ouverte 2.0, verified against INRAE reuse terms. Pedagogical French rewrite and Chinese translation only, with attribution; excluded source photographs, logos and third-party media.",
+      "level": "A2 editorial estimate",
+      "bodyWords": 171,
+      "pairedSegments": 11,
+      "independentReview": {
+        "stage": "blind-before-key; exact final content separately rechecked",
+        "practiceAnswerIndices": [
+          1,
+          2,
+          3,
+          0,
+          1
+        ],
+        "comprehensionAnswerIndices": [
+          1,
+          3,
+          0
+        ],
+        "notes": "Reviewed wording, cues, facts, translations, semantic evidence and exact practice offsets. S3 Chinese location alignment and selected glosses refined."
+      },
+      "contentSha256": {
+        "data/reading/articles/2026-12-20-fr-graines-dans-l-assiette.json": "326cf89f8e26f65400a555ecb7a4533eda029e5e64510c8df3b11a8889a2d4c7",
+        "data/reading/practice/2026-12-20-fr-graines-dans-l-assiette.json": "14c354b9e4b81e2d20e0f65b3c7e172b6830a94a54965825ede70b5a4ff05689",
+        "data/reading/comprehension/2026-12-20-fr-graines-dans-l-assiette.json": "48e0e84ce7647081941061cf0afab6d0ad3d9f90c0b3922f809e80f98c172122"
+      }
+    }
+  ],
+  "missingReading": {
+    "it": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "de": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "fr": [
+      "B1",
+      "B2/C1"
+    ],
+    "en": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ]
+  },
+  "listening": [
+    {
+      "id": "it-rai-corri-alla-posta-a2",
+      "source": "https://www.raiscuola.rai.it/italianoperstranieri/articoli/2021/06/Le-parole-dellitaliano-corri-subito-alla-posta--ef43ec17-774c-413b-b4b8-4c1401b13314.html",
+      "evidence": "Rai Scuola official A2 page, corresponding conversation with Anna, the tobacconist and Olga. Older educational resource, not reported as news or current postage. No audiovisual playback claim.",
+      "independentAnswerIndices": [
+        2,
+        0,
+        3
+      ],
+      "catalogSha256": "6925f9f658cb56ce4518b138b7f260f8367db0634600ec6306401f0a9d894923"
+    }
+  ],
+  "missingListening": [
+    "de",
+    "fr",
+    "en"
+  ],
+  "tests": "Focused content validators and 47 harnesses / 491556 assertions passed. Private desktop Chromium verified translation toggle, comprehension answer and evidence, cloze option scoring, all three listening answers and exact official link. Narrow embeds 360px content width without horizontal overflow on either lesson.",
+  "dedup": "No matching source or story in main reading/catalog/intake/editorial review inventory; no open PRs. Already published English Missing a class not added."
+}

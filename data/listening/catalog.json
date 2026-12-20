@@ -1,7 +1,83 @@
 {
-  "verifiedAt": "2026-12-19",
+  "verifiedAt": "2026-12-20",
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
+    {
+      "id": "it-rai-corri-alla-posta-a2",
+      "lang": "it",
+      "title": "Le parole dell’italiano: corri subito alla posta!",
+      "titleZh": "去邮局：寄信和填表",
+      "provider": "Rai Scuola",
+      "url": "https://www.raiscuola.rai.it/italianoperstranieri/articoli/2021/06/Le-parole-dellitaliano-corri-subito-alla-posta--ef43ec17-774c-413b-b4b8-4c1401b13314.html",
+      "level": "A2",
+      "levelBasis": "provider",
+      "levelLabel": "A2 · 官方分级",
+      "kind": "lesson",
+      "addedAt": "2026-12-20",
+      "evidenceStatus": "official_transcript",
+      "summaryZh": "听懂邮局情境里的目的地、填表和缴费单。",
+      "guideZh": "常青课程，不是今日新闻。先听 Anna 买邮票和 Olga 交代寄信的两段，再留意她们把缴费单放在哪儿。对话中的邮资不代表现行价格。",
+      "verificationZh": "按 Rai Scuola 官方同页对话文字核对原创题；音视频在原站播放，未实测音质。",
+      "vocabulary": [
+        {
+          "text": "il francobollo",
+          "zh": "邮票"
+        },
+        {
+          "text": "la raccomandata con ricevuta di ritorno",
+          "zh": "附回执的挂号信"
+        },
+        {
+          "text": "compilare il modulo",
+          "zh": "填写表格"
+        },
+        {
+          "text": "il bollettino",
+          "zh": "缴费单；这里指邮政缴费单"
+        }
+      ],
+      "questions": [
+        {
+          "id": "posta-1",
+          "prompt": "Per quale Paese Anna chiede un francobollo?",
+          "options": [
+            "Per il Marocco.",
+            "Per l’Italia.",
+            "Per la Svizzera.",
+            "Per la Francia."
+          ],
+          "answerIndex": 2,
+          "evidenceRef": "official-dialogue-anna-tabaccaio",
+          "explanationZh": "店员问寄意大利还是国外，Anna 回答寄瑞士。"
+        },
+        {
+          "id": "posta-2",
+          "prompt": "Che cosa deve fare Anna alle Poste per la spedizione preparata da Olga?",
+          "options": [
+            "Compilare il modulo che le danno alle Poste.",
+            "Pagare in anticipo le bollette di Olga.",
+            "Ritirare un vaglia allo sportello.",
+            "Consegnare il pacco al giornale."
+          ],
+          "answerIndex": 0,
+          "evidenceRef": "official-dialogue-olga-raccomandata",
+          "explanationZh": "Olga 告诉 Anna，这是附回执的挂号信，要填写邮局发的表。"
+        },
+        {
+          "id": "posta-3",
+          "prompt": "Dove sono i bollettini, secondo Olga?",
+          "options": [
+            "Nella cassetta delle lettere.",
+            "Nella borsa di Anna.",
+            "Allo sportello della posta.",
+            "Sul tavolo."
+          ],
+          "answerIndex": 3,
+          "evidenceRef": "official-dialogue-olga-bollettini",
+          "explanationZh": "Anna 问有没有拿到缴费单，Olga 说缴费单就在桌上。"
+        }
+      ]
+    },
     {
       "id": "de-logo-schnee-entstehung",
       "lang": "de",

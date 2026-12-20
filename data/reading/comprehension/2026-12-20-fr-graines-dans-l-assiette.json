@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-20-fr-graines-dans-l-assiette",
+  "lang": "fr",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "detail",
+      "prompt": "Qui a participé aux ateliers ?",
+      "options": [
+        "Des cuisiniers déjà employés dans des restaurants.",
+        "Des jeunes qui apprennent des métiers de l’agriculture ou de la restauration.",
+        "Des enseignants qui préparent un nouveau programme scolaire.",
+        "Des chercheurs qui travaillent dans les champs."
+      ],
+      "answerIndex": 1,
+      "evidence": [
+        "s3",
+        "s5"
+      ],
+      "explanationZh": "参加的是学习农业或餐饮专业的年轻人，并非已经就业的厨师或研究人员。"
+    },
+    {
+      "id": "q2",
+      "kind": "cause",
+      "prompt": "Pourquoi les activités parlent-elles à la fois des champs et de la cuisine ?",
+      "options": [
+        "Pour montrer comment vendre plus de céréales dans les magasins.",
+        "Pour apprendre aux élèves à choisir entre deux métiers.",
+        "Pour expliquer comment les aliments arrivent dans les restaurants.",
+        "Pour relier les plantes cultivées aux plats qu’on peut préparer."
+      ],
+      "answerIndex": 3,
+      "evidence": [
+        "s7",
+        "s8"
+      ],
+      "explanationZh": "工作坊把种出来的作物与可以用它们做的菜联系起来，也讨论它们在饮食里的作用。"
+    },
+    {
+      "id": "q3",
+      "kind": "detail",
+      "prompt": "Que sait-on des ateliers pour 2027 ?",
+      "options": [
+        "Les organisateurs pensent à les poursuivre, sans confirmation pour le moment.",
+        "Trois établissements ont déjà annoncé les dates des prochains ateliers.",
+        "Les ateliers auront lieu, mais seulement pour les jeunes qui étudient la cuisine.",
+        "Il faudra attendre 2027 pour organiser les premiers ateliers."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s11"
+      ],
+      "explanationZh": "组织者在考虑 2027 年继续开展，目前没有确定。"
+    }
+  ]
+}

@@ -2,6 +2,24 @@
   "schema": 1,
   "articles": [
     {
+      "id": "2026-12-20-fr-graines-dans-l-assiette",
+      "lang": "fr",
+      "date": "2026-12-20",
+      "title": "Des graines dans l’assiette",
+      "titleZh": "从田里到餐桌：一堂谷物课",
+      "summaryZh": "法国南部约百名职业教育学生和学徒参加工作坊，了解谷物、豆类怎么种、怎么吃。",
+      "level": "A2",
+      "category": "education",
+      "topics": [
+        "法国",
+        "学校",
+        "饮食"
+      ],
+      "sourceLang": "fr",
+      "sourcePublishedAt": "2026-12-16",
+      "contentType": "native-adaptation"
+    },
+    {
       "id": "2026-12-18-en-scotland-community-space",
       "lang": "en",
       "date": "2026-12-18",

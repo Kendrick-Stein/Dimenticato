@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-20-fr-graines-dans-l-assiette",
+  "lang": "fr",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s4",
+      "start": 7,
+      "answer": "ateliers",
+      "options": [
+        "stages",
+        "ateliers",
+        "concours",
+        "examens"
+      ],
+      "explanation": "这里说四场工作坊。atelier 是阳性名词，quatre 后用复数 ateliers。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s5",
+      "start": 49,
+      "answer": "agriculture",
+      "options": [
+        "industrie",
+        "éducation",
+        "agriculture",
+        "édition"
+      ],
+      "explanation": "这里说从事农业，agriculture 是阴性名词，元音开头，前面用 l’。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s7",
+      "start": 45,
+      "answer": "champs",
+      "options": [
+        "jardins",
+        "magasins",
+        "marchés",
+        "champs"
+      ],
+      "explanation": "这里说地里长出来的东西。champ 是田地，dans les champs 用复数。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s9",
+      "start": 74,
+      "answer": "cultiver",
+      "options": [
+        "cultiver",
+        "cuisiner",
+        "acheter",
+        "récolter"
+      ],
+      "explanation": "这里问可以种什么作物，cultiver 是种植。peut 后用不定式。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s2",
+      "start": 100,
+      "answer": "légumineuses",
+      "options": [
+        "épices",
+        "légumineuses",
+        "boissons",
+        "viandes"
+      ],
+      "explanation": "这里说谷物和豆类。légumineuse 是豆科作物，les 后用复数 légumineuses。"
+    }
+  ]
+}
