@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-21-en-norfolk-coast-walk",
+  "lang": "en",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s2",
+      "start": 85,
+      "answer": "walkers",
+      "options": [
+        "drivers",
+        "walkers",
+        "sailors",
+        "cyclists"
+      ],
+      "explanation": "文章说向徒步者开放；walker 的复数是 walkers。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s4",
+      "start": 47,
+      "answer": "landowners",
+      "options": [
+        "passengers",
+        "students",
+        "landowners",
+        "gardeners"
+      ],
+      "explanation": "当地合作方包括土地所有者。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s6",
+      "start": 33,
+      "answer": "birds",
+      "options": [
+        "rabbits",
+        "insects",
+        "fish",
+        "birds"
+      ],
+      "explanation": "这里说可以看到在海岸过冬的鸟类。bird 的复数为 birds。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s8",
+      "start": 57,
+      "answer": "inland",
+      "options": [
+        "inland",
+        "abroad",
+        "upstairs",
+        "outdoors"
+      ],
+      "explanation": "这里说海岸受到侵蚀时，步道可以向内陆移动。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s9",
+      "start": 18,
+      "answer": "buses",
+      "options": [
+        "trains",
+        "buses",
+        "planes",
+        "ferries"
+      ],
+      "explanation": "沿海城镇之间有定期公交车。"
+    }
+  ]
+}

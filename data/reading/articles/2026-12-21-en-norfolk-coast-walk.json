@@ -1,0 +1,279 @@
+{
+  "schema": 1,
+  "id": "2026-12-21-en-norfolk-coast-walk",
+  "storyId": "natural-england-norfolk-path-2026-12-16",
+  "lang": "en",
+  "date": "2026-12-21",
+  "title": "A winter walk along the Norfolk coast",
+  "titleZh": "沿着诺福克海岸去徒步",
+  "summaryZh": "诺福克郡海岸步道最后一段开放。来认识海边步道、冬季鸟类和海岸侵蚀。",
+  "category": "environment",
+  "topics": [
+    "英国",
+    "旅行",
+    "自然"
+  ],
+  "level": "A2",
+  "levelReason": "日常旅行主题、短句与常见时态，少量地理词汇由中文词注辅助。",
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "Natural England",
+    "title": "Norfolk path completed as final 37-mile stretch opens for walkers",
+    "url": "https://www.gov.uk/government/news/norfolk-path-completed-as-final-37-mile-stretch-opens-for-walkers",
+    "publishedAt": "2026-12-16",
+    "lang": "en"
+  },
+  "license": {
+    "name": "Open Government Licence v3.0",
+    "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "attribution": "Natural England, 16 December 2026, GOV.UK. Contains public sector information licensed under the Open Government Licence v3.0. Simplified and translated into Chinese by Dimenticato; no endorsement is implied.",
+  "adaptation": "依据 Natural England 英语报道改写并逐句中译；不使用照片、引语、第三方素材。",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "Do you like walking by the sea? This winter there is a new reason to visit Norfolk, in eastern England.",
+      "zh": "你喜欢在海边散步吗？今年冬天，你又多了一个游览英格兰东部诺福克郡的理由。",
+      "glosses": []
+    },
+    {
+      "id": "s2",
+      "text": "On 16 December 2026, the final unopened section of the county’s coast path opened to walkers.",
+      "zh": "2026年12月16日，该郡海岸步道最后一段尚未开放的路段向徒步者开放。",
+      "glosses": [
+        {
+          "surface": "coast path",
+          "lemma": "coast path",
+          "zh": "海岸步道"
+        },
+        {
+          "surface": "walkers",
+          "lemma": "walker",
+          "zh": "徒步者"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "It runs from Weybourne to Hunstanton and is 37.6 miles long.",
+      "zh": "它从韦伯恩延伸到亨斯坦顿，全长37.6英里。",
+      "glosses": []
+    },
+    {
+      "id": "s4",
+      "text": "Natural England worked with the local council, landowners and people in nearby communities for years to make this possible.",
+      "zh": "为了实现这一目标，英国自然署与地方议会、土地所有者及附近社区居民合作多年。",
+      "glosses": [
+        {
+          "surface": "landowners",
+          "lemma": "landowner",
+          "zh": "土地所有者"
+        },
+        {
+          "surface": "communities",
+          "lemma": "community",
+          "zh": "社区"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "A lot of the route uses paths that were already there, but one part near Brancaster is now closer to the sea than before.",
+      "zh": "路线中的许多部分利用了原有步道，但布兰卡斯特附近有一段现在比以前更靠近大海。",
+      "glosses": [
+        {
+          "surface": "route",
+          "lemma": "route",
+          "zh": "路线"
+        },
+        {
+          "surface": "closer to",
+          "lemma": "close to",
+          "zh": "更加靠近"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "People can enjoy beaches and see birds that spend the winter on the coast.",
+      "zh": "人们可以欣赏海滩，也能看到在海岸过冬的鸟类。",
+      "glosses": [
+        {
+          "surface": "spend the winter",
+          "lemma": "spend the winter",
+          "zh": "过冬"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "The sea can slowly change the shape of the land.",
+      "zh": "海水可以逐渐改变陆地的形状。",
+      "glosses": []
+    },
+    {
+      "id": "s8",
+      "text": "If cliffs or sand dunes wear away, the path can be moved inland so that walking remains possible.",
+      "zh": "如果悬崖或沙丘遭到侵蚀，步道可以向内陆移动，以便人们仍能徒步。",
+      "glosses": [
+        {
+          "surface": "cliffs",
+          "lemma": "cliff",
+          "zh": "悬崖"
+        },
+        {
+          "surface": "dunes",
+          "lemma": "dune",
+          "zh": "沙丘"
+        },
+        {
+          "surface": "wear away",
+          "lemma": "wear away",
+          "zh": "逐渐被侵蚀；磨损"
+        },
+        {
+          "surface": "inland",
+          "lemma": "inland",
+          "zh": "向内陆"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "There are regular buses between several coastal towns, so a visitor can plan a walk without driving all the way.",
+      "zh": "几个沿海城镇之间有固定班次的公交车，因此游客可以规划一次不必全程开车的徒步旅行。",
+      "glosses": [
+        {
+          "surface": "regular",
+          "lemma": "regular",
+          "zh": "定期的"
+        },
+        {
+          "surface": "coastal",
+          "lemma": "coastal",
+          "zh": "沿海的"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "Norfolk’s path is complete, but the project to connect the entire coast of England is not finished yet.",
+      "zh": "诺福克郡的步道已经贯通，但连接英格兰整个海岸的项目还没有全部完成。",
+      "glosses": [
+        {
+          "surface": "entire",
+          "lemma": "entire",
+          "zh": "整个的"
+        },
+        {
+          "surface": "not finished yet",
+          "lemma": "not finished yet",
+          "zh": "尚未完成"
+        }
+      ]
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "walkers",
+        "zh": "徒步者",
+        "sentenceId": "s2",
+        "lemma": "walker"
+      },
+      {
+        "text": "landowners",
+        "zh": "土地所有者",
+        "sentenceId": "s4",
+        "lemma": "landowner"
+      },
+      {
+        "text": "communities",
+        "zh": "社区",
+        "sentenceId": "s4",
+        "lemma": "community"
+      },
+      {
+        "text": "route",
+        "zh": "路线",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "cliffs",
+        "zh": "悬崖",
+        "sentenceId": "s8",
+        "lemma": "cliff"
+      },
+      {
+        "text": "inland",
+        "zh": "向内陆",
+        "sentenceId": "s8"
+      },
+      {
+        "text": "coastal",
+        "zh": "沿海的",
+        "sentenceId": "s9"
+      },
+      {
+        "text": "entire",
+        "zh": "整个的",
+        "sentenceId": "s10"
+      },
+      {
+        "text": "winter",
+        "zh": "冬季",
+        "sentenceId": "s6"
+      },
+      {
+        "text": "buses",
+        "zh": "公共汽车",
+        "lemma": "bus",
+        "sentenceId": "s9"
+      },
+      {
+        "text": "birds",
+        "zh": "鸟类",
+        "sentenceId": "s6",
+        "lemma": "bird"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "closer to",
+        "zh": "更加靠近",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "spend the winter",
+        "zh": "过冬",
+        "sentenceId": "s6"
+      },
+      {
+        "text": "wear away",
+        "zh": "逐渐被侵蚀；磨损",
+        "sentenceId": "s8"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s8",
+        "note": "If 引导条件从句；can be moved 是情态动词加被动语态，表示“可以被移到”。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "Would you prefer to walk along the coast or through a forest? Why?",
+        "zh": "你更喜欢沿海岸徒步还是在森林里徒步？为什么？"
+      }
+    ],
+    "expressions": [
+      {
+        "text": "I would prefer to… because…",
+        "zh": "我更愿意……因为……",
+        "note": "用 because 引出理由，例如 because I like the sea."
+      }
+    ]
+  }
+}

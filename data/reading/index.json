@@ -2,6 +2,24 @@
   "schema": 1,
   "articles": [
     {
+      "id": "2026-12-21-en-norfolk-coast-walk",
+      "lang": "en",
+      "date": "2026-12-21",
+      "title": "A winter walk along the Norfolk coast",
+      "titleZh": "沿着诺福克海岸去徒步",
+      "summaryZh": "诺福克郡海岸步道最后一段开放。来认识海边步道、冬季鸟类和海岸侵蚀。",
+      "level": "A2",
+      "category": "environment",
+      "topics": [
+        "英国",
+        "旅行",
+        "自然"
+      ],
+      "sourceLang": "en",
+      "sourcePublishedAt": "2026-12-16",
+      "contentType": "native-adaptation"
+    },
+    {
       "id": "2026-12-20-fr-graines-dans-l-assiette",
       "lang": "fr",
       "date": "2026-12-20",

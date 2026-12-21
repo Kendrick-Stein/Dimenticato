@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-21-en-norfolk-coast-walk",
+  "lang": "en",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "detail",
+      "prompt": "What is different about the path near Brancaster?",
+      "options": [
+        "It now goes farther from the sea.",
+        "It now follows a railway.",
+        "It now runs nearer the sea.",
+        "It now ends in the town."
+      ],
+      "answerIndex": 2,
+      "evidence": [
+        "s5"
+      ],
+      "explanationZh": "布兰卡斯特附近有一段步道现在比以前更靠近大海。"
+    },
+    {
+      "id": "q2",
+      "kind": "cause",
+      "prompt": "Why might part of the path move inland in the future?",
+      "options": [
+        "The coast itself can change over time.",
+        "The local buses need more space.",
+        "Winter visitors prefer walking away from the sea.",
+        "The path has to reach a different town."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s7",
+        "s8"
+      ],
+      "explanationZh": "海水会改变陆地形状，悬崖和沙丘可能侵蚀，因此步道可能向内陆调整。"
+    },
+    {
+      "id": "q3",
+      "kind": "main-idea",
+      "prompt": "Which statement describes the project at the end of the article?",
+      "options": [
+        "The path across the whole English coast was completed in December.",
+        "The Norfolk route opened only to people from the county.",
+        "Work has stopped on the whole English coast path.",
+        "The Norfolk route is complete, while the longer English route is still being developed."
+      ],
+      "answerIndex": 3,
+      "evidence": [
+        "s10"
+      ],
+      "explanationZh": "诺福克郡步道完成，但整个英格兰海岸步道工程尚未完成。"
+    }
+  ]
+}

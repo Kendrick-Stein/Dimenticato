@@ -1,7 +1,83 @@
 {
-  "verifiedAt": "2026-12-20",
+  "verifiedAt": "2026-12-21",
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
+    {
+      "id": "en-bc-booking-table-a1",
+      "lang": "en",
+      "title": "Booking a table",
+      "titleZh": "电话订餐：改人数和时间",
+      "provider": "British Council LearnEnglish",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/listening/a1/booking-table",
+      "level": "A1",
+      "levelBasis": "provider",
+      "levelLabel": "A1 · 官方分级",
+      "kind": "lesson",
+      "addedAt": "2026-12-21",
+      "evidenceStatus": "official_transcript",
+      "summaryZh": "听两次订餐电话，辨认人数、时间和座位变化。",
+      "guideZh": "第一次先听懂最初的预订；第二次留意店员误解了哪个数字，以及双方最终怎样修改预订。",
+      "verificationZh": "原创题依据官方对应对话文字核验；媒体在原站播放，未实测音质。",
+      "vocabulary": [
+        {
+          "text": "book a table",
+          "zh": "预订餐桌"
+        },
+        {
+          "text": "half seven",
+          "zh": "七点半（英式口语）"
+        },
+        {
+          "text": "instead",
+          "zh": "改为；代替"
+        },
+        {
+          "text": "nearer",
+          "zh": "更靠近"
+        }
+      ],
+      "questions": [
+        {
+          "id": "table-1",
+          "prompt": "At the start of the second call, what does the staff member misunderstand?",
+          "options": [
+            "The name of the customer.",
+            "The number six: the staff member thinks it is a time.",
+            "The day of the booking.",
+            "The name of the restaurant."
+          ],
+          "answerIndex": 1,
+          "evidenceRef": "official-dialogue-second-call-six",
+          "explanationZh": "顾客想改为六个人，店员起初误以为顾客想改到六点。"
+        },
+        {
+          "id": "table-2",
+          "prompt": "Where will the new table be?",
+          "options": [
+            "By the entrance.",
+            "Next to a window.",
+            "Outside the restaurant.",
+            "Closer to the kitchen."
+          ],
+          "answerIndex": 3,
+          "evidenceRef": "official-dialogue-second-call-location",
+          "explanationZh": "店员说更大的桌子会离厨房更近。"
+        },
+        {
+          "id": "table-3",
+          "prompt": "Which booking do they agree on at the end?",
+          "options": [
+            "Six people at eight.",
+            "Four people at eight.",
+            "Six people at half past seven.",
+            "Four people at nine."
+          ],
+          "answerIndex": 0,
+          "evidenceRef": "official-dialogue-second-call-final",
+          "explanationZh": "第二通电话最终改为六个人，晚上八点。"
+        }
+      ]
+    },
     {
       "id": "it-rai-corri-alla-posta-a2",
       "lang": "it",

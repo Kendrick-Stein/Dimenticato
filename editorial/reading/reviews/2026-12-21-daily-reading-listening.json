@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-21",
+  "baseline": "e0fa51e150e085762eb2f46e28fbb6ce7709bba7",
+  "status": "passed-editorial-technical-and-private-browser-prepublication-gates",
+  "reading": [
+    {
+      "id": "2026-12-21-en-norfolk-coast-walk",
+      "storyId": "natural-england-norfolk-path-2026-12-16",
+      "sourceRegistryId": "govuk-natural-england-english",
+      "source": "https://www.gov.uk/government/news/norfolk-path-completed-as-final-37-mile-stretch-opens-for-walkers",
+      "originalDate": "2026-12-16",
+      "rights": "Natural England institutional narrative, OGL v3 footer verified; excluded photos, third-party quotations and linked materials. Original English educational rewriting and Chinese translation with attribution.",
+      "level": "A2 editorial estimate",
+      "bodyWords": 170,
+      "pairedSegments": 10,
+      "independentReview": {
+        "stage": "blind-before-key; revised answer-free packet rechecked",
+        "practiceAnswerIndices": [
+          1,
+          2,
+          3,
+          0,
+          1
+        ],
+        "comprehensionAnswerIndices": [
+          2,
+          0,
+          3
+        ],
+        "notes": "Revised final unopened section; improved Chinese bus and erosion wording; replaced title-cued winter with birds; rechecked exact offsets and all summary items. Cloze is bilingual reconstruction, not independent language comprehension."
+      },
+      "contentSha256": {
+        "data/reading/articles/2026-12-21-en-norfolk-coast-walk.json": "b21b0cd516f05d9889fe9c396f43827850821f48edf39fe81029a434ea43c9ca",
+        "data/reading/practice/2026-12-21-en-norfolk-coast-walk.json": "524c05098ae271fe87bd0248158394a407bac37563f0334d65e53bbf715f04e8",
+        "data/reading/comprehension/2026-12-21-en-norfolk-coast-walk.json": "767828db4e660285d8770fc0a3699bcf06184a419a97682400fbb2046a61e890"
+      }
+    }
+  ],
+  "missingReading": {
+    "it": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "fr": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "de": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "en": [
+      "B1",
+      "B2/C1"
+    ]
+  },
+  "listening": [
+    {
+      "id": "en-bc-booking-table-a1",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/listening/a1/booking-table",
+      "evidence": "Official A1 page with corresponding two-call transcript. External media only; no playback claim. Original questions, no source worksheet copying.",
+      "independentAnswerIndices": [
+        1,
+        3,
+        0
+      ],
+      "catalogSha256": "642dafedd0c6605f4e4d27f11c8d8d5157de46ad885e74b83fc20197dfc486ef"
+    }
+  ],
+  "missingListening": [
+    "it",
+    "fr",
+    "de"
+  ],
+  "tests": "Focused content validators and 47 harnesses / 491646 assertions passed. Private browser verified translation off/on, first comprehension score/evidence, first cloze score, all three listening answers and exact source link; 375px frames both 360px client/scroll width.",
+  "dedup": "No matching story, title, URL or canonical lesson in main article files, reading intake, editorial reviews, listening catalog; zero open PRs. German Destatis 445 held due third-party dataset provenance and unregistered source; other language candidates not fully reviewed."
+}
