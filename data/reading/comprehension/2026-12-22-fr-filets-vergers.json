@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-22-fr-filets-vergers",
+  "lang": "fr",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "detail",
+      "prompt": "Comment les chercheurs ont-ils choisi les vergers à comparer ?",
+      "options": [
+        "Deux vergers avec des filets de tailles différentes.",
+        "Deux vergers sans filet dans des régions éloignées.",
+        "Un verger avec des filets et un verger voisin sans filet.",
+        "Un verger de pommiers et un verger de poiriers."
+      ],
+      "answerIndex": 2,
+      "evidence": [
+        "s3",
+        "s4"
+      ],
+      "explanationZh": "研究人员把装网果园和附近未装网的果园配对比较。"
+    },
+    {
+      "id": "q2",
+      "kind": "detail",
+      "prompt": "Où les dégâts de cet insecte étaient-ils plus importants ?",
+      "options": [
+        "Dans les vergers sans filet, quand beaucoup de vergers voisins avaient des filets.",
+        "Dans les vergers avec filet, loin des autres exploitations.",
+        "Dans les vergers voisins qui avaient eux aussi des filets.",
+        "Dans les vergers sans filet où il y avait peu de filets autour."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s5",
+        "s6"
+      ],
+      "explanationZh": "没有装网的果园中，周边网越多，观察到这种昆虫造成的损害越明显。"
+    },
+    {
+      "id": "q3",
+      "kind": "inference",
+      "prompt": "Quelle conclusion est la mieux soutenue par les observations ?",
+      "options": [
+        "Les oiseaux ont davantage souffert que les insectes dans les vergers protégés.",
+        "Les filets sont utiles aux pommiers protégés, mais il faut aussi tenir compte de leurs effets autour.",
+        "Les haies protègent les pommes aussi efficacement que les filets.",
+        "Les vergers équipés et les vergers non équipés ont eu les mêmes résultats."
+      ],
+      "answerIndex": 1,
+      "evidence": [
+        "s5",
+        "s6",
+        "s8"
+      ],
+      "explanationZh": "装网的果园害虫更少，但周边未装网的果园可能出现更多损害，因此不能只看装网的果园。"
+    }
+  ]
+}

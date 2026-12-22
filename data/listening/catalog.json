@@ -1,7 +1,41 @@
 {
-  "verifiedAt": "2026-12-21",
+  "verifiedAt": "2026-12-22",
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
+    {
+      "id": "de-logo-2026-12-21-weihnachtstraditionen-schule",
+      "lang": "de",
+      "title": "Eure Weihnachtstraditionen in der Schule?",
+      "titleZh": "学校里怎么过圣诞节？",
+      "provider": "ZDF logo!",
+      "url": "https://www.logo.de/weihnachtstradition-schule-100.html",
+      "level": "B1",
+      "levelBasis": "editorial",
+      "levelLabel": "B1 · 编辑估计",
+      "kind": "news",
+      "addedAt": "2026-12-22",
+      "sourcePublishedAt": "2026-12-21",
+      "duration": "1:04",
+      "evidenceStatus": "metadata_only",
+      "summaryZh": "一分钟德语街访：学校放假前，孩子们有哪些圣诞活动？",
+      "guideZh": "先听孩子们说了哪些活动，再任选一项用德语复述。可以留意 Wichteln（抽签互送小礼物）和 Ferien（假期）。",
+      "verificationZh": "已核对 ZDF 原站日期、片长与节目简介；未核实逐字稿或播放，不设判分题。",
+      "vocabulary": [
+        {
+          "text": "Wichteln",
+          "zh": "抽签互送小礼物"
+        },
+        {
+          "text": "Filme gucken",
+          "zh": "看电影（口语）"
+        },
+        {
+          "text": "das Klassenzimmer",
+          "zh": "教室"
+        }
+      ],
+      "questions": []
+    },
     {
       "id": "en-bc-booking-table-a1",
       "lang": "en",

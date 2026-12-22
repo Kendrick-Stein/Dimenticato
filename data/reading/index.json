@@ -56,6 +56,23 @@
       "contentType": "native-adaptation"
     },
     {
+      "id": "2026-12-22-fr-filets-vergers",
+      "lang": "fr",
+      "date": "2026-12-22",
+      "title": "Des filets pour protéger les pommes",
+      "titleZh": "给苹果树罩上防虫网",
+      "summaryZh": "果园里的防虫网能保护苹果，但隔壁没装网的果园也可能受到影响。",
+      "level": "A2",
+      "category": "environment",
+      "topics": [
+        "果园",
+        "防虫网"
+      ],
+      "sourceLang": "fr",
+      "sourcePublishedAt": "2026-12-14",
+      "contentType": "native-adaptation"
+    },
+    {
       "id": "2026-12-14-it-lavoro-due-confronti",
       "lang": "it",
       "date": "2026-12-14",

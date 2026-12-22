@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-22-fr-filets-vergers",
+  "lang": "fr",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s1",
+      "start": 83,
+      "answer": "filets",
+      "options": [
+        "portes",
+        "filets",
+        "murs",
+        "toits"
+      ],
+      "explanation": "filet 是“网”，avec des 后用复数。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s3",
+      "start": 49,
+      "answer": "vergers",
+      "options": [
+        "villages",
+        "marchés",
+        "champs",
+        "vergers"
+      ],
+      "explanation": "verger 是种植果树的果园。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s4",
+      "start": 79,
+      "answer": "voisin",
+      "options": [
+        "voisin",
+        "public",
+        "ancien",
+        "vide"
+      ],
+      "explanation": "voisin 此处是形容词，修饰阳性单数 verger。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s5",
+      "start": 41,
+      "answer": "larves",
+      "options": [
+        "oiseaux",
+        "graines",
+        "larves",
+        "feuilles"
+      ],
+      "explanation": "larve 是幼虫；moins de larves 表示幼虫更少。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s6",
+      "start": 57,
+      "answer": "dégâts",
+      "options": [
+        "dégâts",
+        "bienfaits",
+        "récoltes",
+        "remèdes"
+      ],
+      "explanation": "dégâts 表示破坏、损害。"
+    }
+  ]
+}

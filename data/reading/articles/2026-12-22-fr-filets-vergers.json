@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "id": "2026-12-22-fr-filets-vergers",
+  "storyId": "inrae-filets-vergers-durance-2026-12-14",
+  "lang": "fr",
+  "date": "2026-12-22",
+  "category": "environment",
+  "topics": [
+    "果园",
+    "防虫网"
+  ],
+  "title": "Des filets pour protéger les pommes",
+  "titleZh": "给苹果树罩上防虫网",
+  "summaryZh": "果园里的防虫网能保护苹果，但隔壁没装网的果园也可能受到影响。",
+  "level": "A2",
+  "levelReason": "短篇分级改写；以熟悉的水果和农田为主题，少数农业词附中文。",
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "INRAE",
+    "title": "Les filets en vergers, une protection efficace aux effets limités sur la biodiversité",
+    "url": "https://www.inrae.fr/actualites/filets-vergers-protection-efficace-aux-effets-limites-biodiversite",
+    "publishedAt": "2026-12-14",
+    "lang": "fr"
+  },
+  "license": {
+    "name": "Licence Ouverte Etalab 2.0",
+    "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence"
+  },
+  "attribution": "Arnaud Ridel / INRAE, 14 décembre 2026, Licence Ouverte Etalab 2.0. Texte institutionnel uniquement.",
+  "adaptation": "Adaptation pédagogique en français simplifié et traduction chinoise par Dimenticato. Sans images ni reproduction des articles scientifiques cités.",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "Dans le sud de la France, des producteurs de pommes couvrent leurs arbres avec des filets.",
+      "zh": "在法国南部，有些苹果种植户用网罩住果树。",
+      "glosses": [
+        {
+          "surface": "filets",
+          "lemma": "filet",
+          "zh": "网"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "text": "Ces filets sont une façon de protéger les fruits contre les insectes qui les abîment.",
+      "zh": "这些网可以保护果实，避免被害虫损坏。",
+      "glosses": [
+        {
+          "surface": "abîment",
+          "lemma": "abîmer",
+          "zh": "损坏"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "De 2021 à 2023, une équipe de l’INRAE a suivi 46 vergers de pommiers en agriculture biologique.",
+      "zh": "2021 至 2023 年，法国国家农业、食品与环境研究院的一支团队追踪调查了 46 座有机苹果园。",
+      "glosses": [
+        {
+          "surface": "vergers",
+          "lemma": "verger",
+          "zh": "果园"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "Pour chaque verger avec des filets, les chercheurs ont aussi observé un verger voisin sans filet.",
+      "zh": "每研究一座装网的果园，研究人员也会观察附近一座没有装网的果园。",
+      "glosses": [
+        {
+          "surface": "voisin",
+          "lemma": "voisin",
+          "zh": "附近的；相邻的"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "Sous les filets, ils ont trouvé moins de larves d’un papillon qui attaque les pommes.",
+      "zh": "在网下，他们发现一种危害苹果的蛾类幼虫更少。",
+      "glosses": [
+        {
+          "surface": "larves",
+          "lemma": "larve",
+          "zh": "幼虫"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "Dans les vergers sans filet, cet insecte causait plus de dégâts quand beaucoup de vergers voisins avaient des filets.",
+      "zh": "没有装网的果园，如果周围许多果园装了网，这种昆虫造成的损害就更大。",
+      "glosses": [
+        {
+          "surface": "dégâts",
+          "lemma": "dégât",
+          "zh": "损害"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "Les oiseaux et la plupart des autres petits animaux observés n’ont pas été fortement touchés.",
+      "zh": "研究人员观察到的鸟类和大多数其他小动物，没有受到明显影响。",
+      "glosses": [
+        {
+          "surface": "touchés",
+          "lemma": "toucher",
+          "zh": "受到影响"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "Les chercheurs ont même trouvé davantage de perce-oreilles sous les filets.",
+      "zh": "研究人员甚至在网下发现了更多蠼螋。",
+      "glosses": [
+        {
+          "surface": "perce-oreilles",
+          "lemma": "perce-oreille",
+          "zh": "蠼螋（一种小昆虫）"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "Il y avait aussi beaucoup de haies autour des vergers, ce qui pourrait expliquer pourquoi les oiseaux ont été peu touchés.",
+      "zh": "果园周围还有许多树篱，这可能解释了为什么鸟类受到的影响不大。",
+      "glosses": [
+        {
+          "surface": "haies",
+          "lemma": "haie",
+          "zh": "树篱"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "Les filets peuvent donc aider une exploitation, mais les chercheurs conseillent aussi de regarder ce qui se passe chez les voisins.",
+      "zh": "所以防护网能帮助单个农场，但研究人员建议也要观察周边农场的情况。",
+      "glosses": [
+        {
+          "surface": "exploitation",
+          "lemma": "exploitation",
+          "zh": "农场；农业经营单位"
+        }
+      ]
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "filets",
+        "lemma": "filet",
+        "zh": "网",
+        "sentenceId": "s1"
+      },
+      {
+        "text": "abîment",
+        "lemma": "abîmer",
+        "zh": "损坏",
+        "sentenceId": "s2"
+      },
+      {
+        "text": "vergers",
+        "lemma": "verger",
+        "zh": "果园",
+        "sentenceId": "s3"
+      },
+      {
+        "text": "voisin",
+        "lemma": "voisin",
+        "zh": "附近的；相邻的",
+        "sentenceId": "s4"
+      },
+      {
+        "text": "larves",
+        "lemma": "larve",
+        "zh": "幼虫",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "dégâts",
+        "lemma": "dégât",
+        "zh": "损害",
+        "sentenceId": "s6"
+      },
+      {
+        "text": "touchés",
+        "lemma": "toucher",
+        "zh": "受到影响",
+        "sentenceId": "s7"
+      },
+      {
+        "text": "exploitation",
+        "lemma": "exploitation",
+        "zh": "农场；农业经营单位",
+        "sentenceId": "s8"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "protéger les fruits contre",
+        "zh": "保护水果免受……侵害",
+        "sentenceId": "s2"
+      },
+      {
+        "text": "ce qui se passe",
+        "zh": "发生的事；实际情况",
+        "sentenceId": "s8"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s4",
+        "note": "pour chaque 表示“每……”。avec 和 sans 对照有网与无网。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "Pourquoi est-il utile d’observer aussi les vergers voisins ?",
+        "zh": "为什么也要观察附近果园？"
+      }
+    ]
+  }
+}

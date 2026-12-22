@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-22",
+  "baseline": "d5beabdf21ef0a23652ee807ecfced4b0033895b",
+  "status": "passed-editorial-technical-and-private-browser-prepublication-gates",
+  "reading": [
+    {
+      "id": "2026-12-22-fr-filets-vergers",
+      "storyId": "inrae-filets-vergers-durance-2026-12-14",
+      "sourceRegistryId": "inrae-french-news",
+      "source": "https://www.inrae.fr/actualites/filets-vergers-protection-efficace-aux-effets-limites-biodiversite",
+      "originalDate": "2026-12-14",
+      "rights": "INRAE Ridel institutional public text; CGU Etalab 2.0 reviewed; excludes credited photo, third-party papers and linked materials. Same-language adaptation and original Chinese translation.",
+      "level": "A2 editorial estimate",
+      "bodyWords": 166,
+      "independentReview": {
+        "practiceAnswerIndices": [
+          1,
+          3,
+          0,
+          2,
+          0
+        ],
+        "comprehensionAnswerIndices": [
+          2,
+          0,
+          1
+        ],
+        "notes": "Final answer-free pass; offsets and passage-dependent choices validated. Cloze asks to reconstruct the passage, not unrestricted translation."
+      }
+    }
+  ],
+  "missingReading": {
+    "it": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "fr": [
+      "B1",
+      "B2/C1"
+    ],
+    "de": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "en": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ]
+  },
+  "listening": [
+    {
+      "id": "de-logo-2026-12-21-weihnachtstraditionen-schule",
+      "source": "https://www.logo.de/weihnachtstradition-schule-100.html",
+      "sourceDate": "2026-12-21",
+      "evidence": "Official source date, 1:04 clip and summary. Outbound link only; no graded items or media playback claim."
+    }
+  ],
+  "missingListening": [
+    "it",
+    "fr",
+    "en"
+  ],
+  "tests": "47 harnesses, 491737 passed; targeted content and exercise tests; private browser first cloze and comprehension graded correct, German official source link present; both at 375px nominal width (360px scroll/client).",
+  "dedup": "Both stable source paths absent from live catalog and editorial intake/reviews, no open PRs; older and incompletely verified candidates deferred.",
+  "contentSha256": {
+    "data/reading/articles/2026-12-22-fr-filets-vergers.json": "5a66a27ebdc3e7cdfeb910540d52a697bd3f36d9ca3e630d6b5066d4c1a079e6",
+    "data/reading/practice/2026-12-22-fr-filets-vergers.json": "ce002dc7f94071ea9886cd04c2fae540c0b0a16c60ef34cdf70dd7cf06f2ac78",
+    "data/reading/comprehension/2026-12-22-fr-filets-vergers.json": "3bb3897efb3a51bcc77383818a65b1556509c7e2f07d1e5d238eaf1cdc699a79",
+    "data/reading/index.json": "28c09718f8ce607413e507f68dcdb5040b5da6a1852e1a3654aafe64477fd6bd",
+    "data/listening/catalog.json": "13d3ce0037c1b05759ee6f335c310bd11b265c68435b23000e2ff29d77a9ef8d"
+  }
+}
