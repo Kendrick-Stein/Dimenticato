@@ -1,0 +1,247 @@
+{
+  "schema": 1,
+  "id": "2026-12-23-en-christmas-food-workers",
+  "storyId": "defra-christmas-food-workers-2026-12-21",
+  "lang": "en",
+  "date": "2026-12-23",
+  "category": "work-economy",
+  "topics": [
+    "圣诞饮食",
+    "食品供应链"
+  ],
+  "title": "The people behind Christmas dinner",
+  "titleZh": "圣诞餐桌背后的劳动者",
+  "summaryZh": "节日大餐背后有哪些工作？英国政府介绍食品从业者与农场生产。",
+  "level": "A2",
+  "levelReason": "日常节日与食物主题；短段叙述，少量行业词配中文，编辑估计。",
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "Department for Environment, Food & Rural Affairs / GOV.UK",
+    "title": "Environment Secretary hails British farmers and food producers at the “heart of Christmas”",
+    "url": "https://www.gov.uk/government/news/environment-secretary-hails-british-farmers-and-food-producers-at-the-heart-of-christmas",
+    "publishedAt": "2026-12-21",
+    "lang": "en"
+  },
+  "license": {
+    "name": "Open Government Licence v3.0",
+    "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Department for Environment, Food & Rural Affairs, GOV.UK, 21 December 2026.",
+  "adaptation": "Simplified English educational adaptation and Chinese translation by Dimenticato. Institutional narrative only; no images, external quotations or linked content.",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "Many families in Britain are getting ready for Christmas dinner, but the food does not simply appear on the table.",
+      "zh": "英国许多家庭正准备圣诞大餐，但食物并不是凭空出现在餐桌上的。",
+      "glosses": [
+        {
+          "surface": "appear",
+          "lemma": "appear",
+          "zh": "出现"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "text": "More than four million people work in the food industry, from growing vegetables to transporting and selling food.",
+      "zh": "超过四百万人在食品行业工作，涵盖种植蔬菜、运输和销售食品等环节。",
+      "glosses": [
+        {
+          "surface": "industry",
+          "lemma": "industry",
+          "zh": "行业"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "According to the government, hundreds of thousands of these workers will be working on Christmas Day.",
+      "zh": "英国政府称，这些从业者中有数十万人将在圣诞节当天工作。",
+      "glosses": [
+        {
+          "surface": "workers",
+          "lemma": "worker",
+          "zh": "劳动者"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "The summer of 2026 was very hot, and the dry weather made life difficult for farmers.",
+      "zh": "2026 年夏天天气非常炎热，干旱给农民带来了困难。",
+      "glosses": [
+        {
+          "surface": "dry",
+          "lemma": "dry",
+          "zh": "干燥的；干旱的"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "The government is offering financial support to farmers affected by the drought.",
+      "zh": "政府正为受干旱影响的农民提供资金支持。",
+      "glosses": [
+        {
+          "surface": "drought",
+          "lemma": "drought",
+          "zh": "干旱"
+        },
+        {
+          "surface": "support",
+          "lemma": "support",
+          "zh": "支持；援助"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "Some of this money will help farms build places where water can be stored for later use.",
+      "zh": "部分资金将用于帮助农场建设储水设施，以备日后使用。",
+      "glosses": [
+        {
+          "surface": "stored",
+          "lemma": "store",
+          "zh": "储存"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "In a statement published on 21 December, the environment secretary thanked the people who produce and deliver festive food.",
+      "zh": "在 12 月 21 日发布的声明中，环境大臣向生产和运送节日食品的人致谢。",
+      "glosses": [
+        {
+          "surface": "deliver",
+          "lemma": "deliver",
+          "zh": "运送"
+        },
+        {
+          "surface": "festive",
+          "lemma": "festive",
+          "zh": "节日的"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "She visited Sandy Lane Farm in Oxfordshire, helped dig up parsnips and learned how the farm protects nature while producing food.",
+      "zh": "她到访牛津郡的 Sandy Lane 农场，参与挖防风草（一种根菜），并了解农场如何在生产食物的同时保护自然。",
+      "glosses": [
+        {
+          "surface": "parsnips",
+          "lemma": "parsnip",
+          "zh": "欧洲防风草根（一种根菜）"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "In 2025, British farmers grew 912,000 tonnes of carrots and 72,000 tonnes of parsnips.",
+      "zh": "2025 年，英国农民生产了 91.2 万吨胡萝卜和 7.2 万吨防风草根。",
+      "glosses": [
+        {
+          "surface": "tonnes",
+          "lemma": "tonne",
+          "zh": "公吨"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "Many people do different jobs to bring a Christmas meal to our tables.",
+      "zh": "为了让圣诞大餐端上餐桌，许多人从事着不同的工作。",
+      "glosses": []
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "appear",
+        "lemma": "appear",
+        "zh": "出现",
+        "sentenceId": "s1"
+      },
+      {
+        "text": "industry",
+        "lemma": "industry",
+        "zh": "行业",
+        "sentenceId": "s2"
+      },
+      {
+        "text": "workers",
+        "lemma": "worker",
+        "zh": "劳动者",
+        "sentenceId": "s3"
+      },
+      {
+        "text": "dry",
+        "lemma": "dry",
+        "zh": "干燥的；干旱的",
+        "sentenceId": "s4"
+      },
+      {
+        "text": "drought",
+        "lemma": "drought",
+        "zh": "干旱",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "stored",
+        "lemma": "store",
+        "zh": "储存",
+        "sentenceId": "s6"
+      },
+      {
+        "text": "deliver",
+        "lemma": "deliver",
+        "zh": "运送",
+        "sentenceId": "s7"
+      },
+      {
+        "text": "parsnips",
+        "lemma": "parsnip",
+        "zh": "欧洲防风草根（一种根菜）",
+        "sentenceId": "s8"
+      },
+      {
+        "text": "tonnes",
+        "lemma": "tonne",
+        "zh": "公吨",
+        "sentenceId": "s9"
+      },
+      {
+        "text": "festive",
+        "lemma": "festive",
+        "zh": "节日的",
+        "sentenceId": "s7"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "getting ready for",
+        "zh": "正在为……做准备",
+        "sentenceId": "s1"
+      },
+      {
+        "text": "for later use",
+        "zh": "供日后使用",
+        "sentenceId": "s6"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s8",
+        "note": "while + -ing 表示同时进行的动作；protect nature 和 produce food 主语相同。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "Who helps bring food to your table on a festival day?",
+        "zh": "过节时，哪些人帮忙把食物送上你的餐桌？"
+      }
+    ]
+  }
+}

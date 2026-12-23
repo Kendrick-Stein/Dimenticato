@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-23-en-christmas-food-workers",
+  "lang": "en",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s2",
+      "start": 47,
+      "answer": "industry",
+      "options": [
+        "weather",
+        "journey",
+        "industry",
+        "holiday"
+      ],
+      "explanation": "food industry 是食品行业；此处为单数。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s4",
+      "start": 41,
+      "answer": "dry",
+      "options": [
+        "dry",
+        "noisy",
+        "cheap",
+        "busy"
+      ],
+      "explanation": "dry weather 是干燥、少雨的天气。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s5",
+      "start": 72,
+      "answer": "drought",
+      "options": [
+        "harvest",
+        "dinner",
+        "holiday",
+        "drought"
+      ],
+      "explanation": "drought 指持续干旱，文中承接酷热少雨。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s6",
+      "start": 67,
+      "answer": "stored",
+      "options": [
+        "sold",
+        "stored",
+        "bought",
+        "counted"
+      ],
+      "explanation": "store water 表示储水；can be stored 是情态动词的被动语态。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s9",
+      "start": 38,
+      "answer": "tonnes",
+      "options": [
+        "litres",
+        "weeks",
+        "tonnes",
+        "metres"
+      ],
+      "explanation": "tonnes 是公吨，数字后为复数。"
+    }
+  ]
+}

@@ -2,6 +2,23 @@
   "schema": 1,
   "articles": [
     {
+      "id": "2026-12-23-en-christmas-food-workers",
+      "lang": "en",
+      "date": "2026-12-23",
+      "title": "The people behind Christmas dinner",
+      "titleZh": "圣诞餐桌背后的劳动者",
+      "summaryZh": "节日大餐背后有哪些工作？英国政府介绍食品从业者与农场生产。",
+      "level": "A2",
+      "category": "work-economy",
+      "topics": [
+        "圣诞饮食",
+        "食品供应链"
+      ],
+      "sourceLang": "en",
+      "sourcePublishedAt": "2026-12-21",
+      "contentType": "native-adaptation"
+    },
+    {
       "id": "2026-12-21-en-norfolk-coast-walk",
       "lang": "en",
       "date": "2026-12-21",

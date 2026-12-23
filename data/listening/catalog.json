@@ -1,7 +1,197 @@
 {
-  "verifiedAt": "2026-12-22",
+  "verifiedAt": "2026-12-23",
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
+    {
+      "id": "it-rai-cercare-casa-a2",
+      "lang": "it",
+      "title": "Per usare l’italiano: Zou aiuta Giuseppe a cercare una casa",
+      "titleZh": "租房：房源广告怎么看",
+      "provider": "Rai Scuola",
+      "url": "https://www.raiscuola.rai.it/italianoperstranieri/articoli/2021/06/Per-usare-litaliano-Zou-aiuta-Giuseppe-a-cercare-una-casa-7edfc77c-7b45-443e-88d2-a835fe45d6f1.html",
+      "level": "A2",
+      "levelBasis": "provider",
+      "levelLabel": "A2 · 官方分级",
+      "kind": "lesson",
+      "addedAt": "2026-12-23",
+      "summaryZh": "租房广告里的房型、楼层和供暖方式。",
+      "guideZh": "第一遍留意人物要找什么样的房子；第二遍听楼层、取暖方式和房间数量。",
+      "verificationZh": "Rai Scuola A2 第 7 单元；已核对官方对应对话文本，未实测视频播放或音质。常青课程，不是今日新闻。",
+      "vocabulary": [
+        {
+          "text": "affittasi",
+          "zh": "出租"
+        },
+        {
+          "text": "bilocale",
+          "zh": "两居室（两间主要房间）"
+        },
+        {
+          "text": "termoautonomo",
+          "zh": "独立供暖的"
+        },
+        {
+          "text": "ascensore",
+          "zh": "电梯"
+        }
+      ],
+      "questions": [
+        {
+          "id": "casa-1",
+          "prompt": "Che cosa cerca Giuseppe?",
+          "options": [
+            "Una villa con giardino.",
+            "Un piccolo appartamento comodo in centro.",
+            "Un locale commerciale.",
+            "Una grande casa fuori città."
+          ],
+          "answerIndex": 1,
+          "evidenceRef": "dialogue-giuseppe-in-centro",
+          "explanationZh": "Giuseppe 想找市中心小而舒适的公寓。"
+        },
+        {
+          "id": "casa-2",
+          "prompt": "Perché Pauline preferisce il riscaldamento indipendente?",
+          "options": [
+            "Vuole usarlo quando sente freddo.",
+            "Vuole vivere al piano terra.",
+            "Non vuole una casa in affitto.",
+            "Vuole dividere una stanza con altre persone."
+          ],
+          "answerIndex": 0,
+          "evidenceRef": "dialogue-pauline-riscaldamento",
+          "explanationZh": "Pauline 希望觉得冷时自己开暖气。"
+        },
+        {
+          "id": "casa-3",
+          "prompt": "Quale problema ha l’appartamento che Angel descrive alla fine?",
+          "options": [
+            "Non ha un bagno.",
+            "È lontano dal centro.",
+            "È troppo grande.",
+            "È all’ultimo piano senza ascensore."
+          ],
+          "answerIndex": 3,
+          "evidenceRef": "dialogue-angel-ultimo-piano",
+          "explanationZh": "Angel 最后说明公寓在顶层但没有电梯。"
+        }
+      ],
+      "evidenceStatus": "official_transcript"
+    },
+    {
+      "id": "en-bc-christmas-scene-1",
+      "lang": "en",
+      "title": "Christmas Scene 1",
+      "titleZh": "圣诞前夜：滑冰与装饰圣诞树",
+      "provider": "British Council LearnEnglish",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/general/video-series/wots/christmas/christmas-scene-1",
+      "level": "B1",
+      "levelBasis": "provider",
+      "levelLabel": "B1 · 官方分级",
+      "kind": "lesson",
+      "addedAt": "2026-12-23",
+      "summaryZh": "两兄妹准备圣诞节，装饰圣诞树时有不同想法。",
+      "guideZh": "先听他们为什么准备家庭聚餐；再听两人怎样讨论树的装饰，最后听为圣诞老人和驯鹿准备了什么。",
+      "verificationZh": "官方标注 B1/B2；本条按 B1 收录，依据官方对应对话文本编写原创理解题；未测试音视频播放。",
+      "vocabulary": [
+        {
+          "text": "last-minute",
+          "zh": "最后一刻的"
+        },
+        {
+          "text": "keep your balance",
+          "zh": "保持平衡"
+        },
+        {
+          "text": "tasteful",
+          "zh": "有品位的"
+        },
+        {
+          "text": "bauble",
+          "zh": "圣诞树挂球"
+        },
+        {
+          "text": "stocking",
+          "zh": "圣诞袜"
+        }
+      ],
+      "questions": [
+        {
+          "id": "christmas-1",
+          "prompt": "Why are they preparing the family dinner this year?",
+          "options": [
+            "They want to give their mother a rest.",
+            "They have invited their neighbours instead.",
+            "They need to practise cooking for school.",
+            "They want to eat at a restaurant."
+          ],
+          "answerIndex": 0,
+          "evidenceRef": "official-transcript-family-dinner",
+          "explanationZh": "他们要替母亲准备这次家庭聚餐，让母亲歇一歇。"
+        },
+        {
+          "id": "christmas-2",
+          "prompt": "How do Ashlie and Stephen disagree about the tree?",
+          "options": [
+            "She wants a taller tree, but he wants a shorter one.",
+            "She wants an outdoor tree, but he wants it indoors.",
+            "She likes fewer decorations, while he likes plenty of colour.",
+            "She prefers real candles, while he wants electric lights."
+          ],
+          "answerIndex": 2,
+          "evidenceRef": "official-transcript-decorations",
+          "explanationZh": "Ashlie 喜欢少量雅致的装饰；Stephen 想要更多颜色。"
+        },
+        {
+          "id": "christmas-3",
+          "prompt": "What has Stephen left for the reindeer?",
+          "options": [
+            "Biscuits.",
+            "Carrots.",
+            "Apples.",
+            "Chocolate."
+          ],
+          "answerIndex": 1,
+          "evidenceRef": "official-transcript-reindeer",
+          "explanationZh": "Stephen 给驯鹿准备的是胡萝卜。"
+        }
+      ],
+      "evidenceStatus": "official_transcript"
+    },
+    {
+      "id": "de-logo-2026-12-19-geschenke-obdachlose",
+      "lang": "de",
+      "title": "Weihnachtsgeschenke für Obdachlose",
+      "titleZh": "为无家可归的人准备圣诞礼物",
+      "provider": "ZDF logo!",
+      "url": "https://www.logo.de/geschenke-fuer-obdachlose-100.html",
+      "level": "B1",
+      "levelBasis": "editorial",
+      "levelLabel": "B1 · 编辑估计",
+      "kind": "news",
+      "addedAt": "2026-12-23",
+      "summaryZh": "Felix 和 Levi 为无家可归的人收集圣诞礼物。",
+      "guideZh": "留意报道中的两个人在做什么，以及为什么想帮忙。听完用德语复述他们的行动。",
+      "verificationZh": "已核对 12 月 19 日官方简介及节目索引的 1:58 片长；未核对逐字稿或播放，不设判分题。",
+      "vocabulary": [
+        {
+          "text": "obdachlos",
+          "zh": "无家可归的"
+        },
+        {
+          "text": "Geschenke sammeln",
+          "zh": "收集礼物"
+        },
+        {
+          "text": "selbstverständlich",
+          "zh": "理所当然的"
+        }
+      ],
+      "questions": [],
+      "sourcePublishedAt": "2026-12-19",
+      "duration": "1:58",
+      "evidenceStatus": "metadata_only"
+    },
     {
       "id": "de-logo-2026-12-21-weihnachtstraditionen-schule",
       "lang": "de",

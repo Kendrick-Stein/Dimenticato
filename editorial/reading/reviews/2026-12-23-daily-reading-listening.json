@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-23",
+  "baseline": "0d848d9eb788babc9f11c25b10136bc5ce8905c3",
+  "status": "passed-editorial-technical-and-private-browser-prepublication-gates",
+  "reading": [
+    {
+      "id": "2026-12-23-en-christmas-food-workers",
+      "storyId": "defra-christmas-food-workers-2026-12-21",
+      "sourceRegistryId": "govuk-defra-english-news",
+      "source": "https://www.gov.uk/government/news/environment-secretary-hails-british-farmers-and-food-producers-at-the-heart-of-christmas",
+      "originalDate": "2026-12-21",
+      "rights": "GOV.UK From metadata names Defra; footer OGL v3.0, terms and National Archives licence reviewed. Institutional text only, no third-party quotations/photos.",
+      "level": "A2 upper editorial estimate",
+      "bodyWords": 166,
+      "independentReview": {
+        "practiceAnswerIndices": [
+          2,
+          0,
+          3,
+          1,
+          2
+        ],
+        "comprehensionAnswerIndices": [
+          1,
+          3,
+          0
+        ],
+        "notes": "Final answer-free review after language edits; source date, tonnages, job count, dry weather, support, farm activities and rights checked."
+      }
+    }
+  ],
+  "missingReading": {
+    "it": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "fr": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "de": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "en": [
+      "B1",
+      "B2/C1"
+    ]
+  },
+  "listening": [
+    {
+      "id": "it-rai-cercare-casa-a2",
+      "source": "https://www.raiscuola.rai.it/italianoperstranieri/articoli/2021/06/Per-usare-litaliano-Zou-aiuta-Giuseppe-a-cercare-una-casa-7edfc77c-7b45-443e-88d2-a835fe45d6f1.html",
+      "sourceDate": null,
+      "level": "A2",
+      "evidence": "Rai Scuola A2 第 7 单元；已核对官方对应对话文本，未实测视频播放或音质。常青课程，不是今日新闻。",
+      "independentAnswerIndices": [
+        1,
+        0,
+        3
+      ]
+    },
+    {
+      "id": "en-bc-christmas-scene-1",
+      "source": "https://learnenglish.britishcouncil.org/free-resources/general/video-series/wots/christmas/christmas-scene-1",
+      "sourceDate": null,
+      "level": "B1",
+      "evidence": "官方标注 B1/B2；本条按 B1 收录，依据官方对应对话文本编写原创理解题；未测试音视频播放。",
+      "independentAnswerIndices": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "de-logo-2026-12-19-geschenke-obdachlose",
+      "source": "https://www.logo.de/geschenke-fuer-obdachlose-100.html",
+      "sourceDate": "2026-12-19",
+      "level": "B1",
+      "evidence": "已核对 12 月 19 日官方简介及节目索引的 1:58 片长；未核对逐字稿或播放，不设判分题。",
+      "independentAnswerIndices": []
+    }
+  ],
+  "missingListening": [
+    "fr"
+  ],
+  "tests": "47 harnesses, 491859 passed; all targeted validators and listening tests. Private browser first reading answers graded; Italian and English listening 3/3 each; German guide source link visible. 375px narrow iframes reading and Italian listening client/scroll 360/360.",
+  "dedup": "New 21 Dec article/source path absent from catalog/intake/reviews; three exact listening source URLs and identities absent; Italian source Unit 7 distinct from existing entries; no open PR observed. Other leads deferred; TV5MONDE direct page unavailable.",
+  "contentSha256": {
+    "data/reading/articles/2026-12-23-en-christmas-food-workers.json": "d98d965bb55680a9d481d29bd7b1487d614b70ab1cbb1c41bdfa37b5cefc9432",
+    "data/reading/practice/2026-12-23-en-christmas-food-workers.json": "fc1199905606dd49f7ff2a387d13895eaa1eb06e7ccc4f48e0297fe9fb671fe8",
+    "data/reading/comprehension/2026-12-23-en-christmas-food-workers.json": "ae9f12a37ce1c7364b82f465651804cbc1982e6641f6cbb28071d7a060c4dfcd",
+    "data/reading/index.json": "247f6ebb4f33c7a754b644e35cf297c0694662c27a31d251441d064bce5fa6b8",
+    "data/listening/catalog.json": "71b5a23b63192430d25151ab69c3fbae48c1f7aac67481ea162df2a64f549998"
+  }
+}

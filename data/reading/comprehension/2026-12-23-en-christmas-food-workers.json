@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-23-en-christmas-food-workers",
+  "lang": "en",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "detail",
+      "prompt": "What made 2026 a difficult year for farmers in the text?",
+      "options": [
+        "A very wet summer.",
+        "A hot, dry summer.",
+        "A cold spring.",
+        "A shortage of shop workers."
+      ],
+      "answerIndex": 1,
+      "evidence": [
+        "s4"
+      ],
+      "explanationZh": "第 4 句提到夏季炎热和干旱带来的困难。"
+    },
+    {
+      "id": "q2",
+      "kind": "detail",
+      "prompt": "What is part of the government support meant to help farms do?",
+      "options": [
+        "Buy more delivery vehicles.",
+        "Build shops for Christmas food.",
+        "Grow more vegetables indoors.",
+        "Save water for future use."
+      ],
+      "answerIndex": 3,
+      "evidence": [
+        "s5",
+        "s6"
+      ],
+      "explanationZh": "第 5、6 句说明部分资金用于建设储水设施，以后使用。"
+    },
+    {
+      "id": "q3",
+      "kind": "main-idea",
+      "prompt": "What does the whole article show about Christmas dinner?",
+      "options": [
+        "It depends on many people doing different jobs.",
+        "It is normally prepared only by farmers.",
+        "It has become less popular in Britain.",
+        "It needs more food from other countries."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s1",
+        "s2",
+        "s3",
+        "s10"
+      ],
+      "explanationZh": "全文从餐桌出发，介绍种植、运输、销售等多个环节，强调许多劳动者的共同付出。"
+    }
+  ]
+}
