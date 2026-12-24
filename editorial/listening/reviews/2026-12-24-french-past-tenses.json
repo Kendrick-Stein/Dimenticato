@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-24",
+  "baseline": "fa281b55c02f867e73d3b01ce5f37c23dffb2eb0",
+  "status": "passed-listening-editorial-and-private-preview-gates",
+  "reading": [],
+  "listening": [
+    {
+      "id": "fr-tv5-recit-passe-compose-imparfait-a2",
+      "source": "https://apprendre.tv5monde.com/fr/exercices/a2-elementaire/comprendre-la-difference-entre-passe-compose-et-imparfait",
+      "level": "A2 (provider)",
+      "sourcePublishedAt": "2026-01-29",
+      "kind": "evergreen lesson, source explicitly available through 2030-12-31",
+      "rights": "Official outbound link; new independent teaching text and questions only, no provider transcript, media or original exercise copied.",
+      "evidence": "Official first exercise transcript, Hachette Livre. Questions ask distinct content points from the official first exercise. Independent blind keys [1,3,0], revised Q3 to use tu rather than tutoyer and independently rechecked keys [1,3,0]. Source player advanced 0:00 to 0:03 with sound enabled; audio quality not checked.",
+      "catalogSha256": "7b3077a775ddf4a552cbd8215f78421ad67c97fac58b0464260efab55db45203"
+    }
+  ],
+  "tests": "Listening 1485 assertions; full 47 harnesses / 491880 assertions; reading, reserve, practice and comprehension validators passed; preview rejected empty submission, 3/3 with Chinese rationales, locked repeat submission, reset, catalog routing, matching original link, 375px iframe layout. Preview data SHA-256 identical to final local catalog.",
+  "dedup": "Exact source URL and exercise ID/subject not in current catalog, no open PRs; older evergreen source not counted as current news. No new reading or other listening eligible this batch."
+}

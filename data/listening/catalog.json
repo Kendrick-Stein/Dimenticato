@@ -1,7 +1,83 @@
 {
-  "verifiedAt": "2026-12-23",
+  "verifiedAt": "2026-12-24",
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
+    {
+      "id": "fr-tv5-recit-passe-compose-imparfait-a2",
+      "lang": "fr",
+      "title": "Comprendre la différence entre passé composé et imparfait",
+      "titleZh": "听故事：复合过去时与未完成过去时",
+      "provider": "TV5MONDE EDU · La grammaire en A2",
+      "url": "https://apprendre.tv5monde.com/fr/exercices/a2-elementaire/comprendre-la-difference-entre-passe-compose-et-imparfait",
+      "level": "A2",
+      "levelBasis": "provider",
+      "levelLabel": "原站练习标为 A2",
+      "kind": "lesson",
+      "addedAt": "2026-12-24",
+      "sourcePublishedAt": "2026-01-29",
+      "duration": "02:25",
+      "evidenceStatus": "official_transcript",
+      "summaryZh": "邻居喝着咖啡，聊起街上发生的一件新鲜事。一边听，一边体会法语叙述过去事件时的两种时态。",
+      "guideZh": "进原站打开第 1 项，先关字幕听完整段视频：注意人物交谈时哪些词表示当时的背景，哪些表示接下来发生的事。第二遍留意 -ait / -aient 的发音与复合过去时的助动词。听完返回做题，最后再打开原站文字稿核对。原站标注开放至 2030-12-31。",
+      "verificationZh": "原站 A2 课程，2026-01-29 发布；视频与逐字稿 © Hachette Livre。本站理解题根据官方文字稿独立编写；浏览器播放器已启动、计时推进且开启声音，未确认实际音质。不转载视听内容、文字稿或原站题目。",
+      "vocabularyLabel": "听前词汇",
+      "vocabulary": [
+        {
+          "text": "se promener",
+          "zh": "散步"
+        },
+        {
+          "text": "le bruit",
+          "zh": "声音；响声"
+        },
+        {
+          "text": "déranger",
+          "zh": "打扰"
+        },
+        {
+          "text": "étonnant",
+          "zh": "令人惊讶的"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Pendant le spectacle dans la rue, qu’est-ce qui s’est passé ?",
+          "options": [
+            "Le vent s’est levé.",
+            "La pluie a commencé.",
+            "Les gens sont partis.",
+            "La musique s’est arrêtée."
+          ],
+          "answerIndex": 1,
+          "explanationZh": "弗朗索瓦丝说，街头表演期间下起了雨。这里用复合过去时表示发生的事件。"
+        },
+        {
+          "id": "q2",
+          "prompt": "Comment Simon a-t-il réagi devant le spectacle ?",
+          "options": [
+            "Il a appelé un ami.",
+            "Il a pris une photo.",
+            "Il s’est caché dans un café.",
+            "Il s’est arrêté et s’est assis."
+          ],
+          "answerIndex": 3,
+          "explanationZh": "西蒙描述自己停下来并坐下的动作，两个动作都是叙述中已经发生的事件。"
+        },
+        {
+          "id": "q3",
+          "prompt": "À la fin, que propose Nathalie à Françoise ?",
+          "options": [
+            "D’utiliser « tu ».",
+            "De sortir en ville.",
+            "De téléphoner à Laurent.",
+            "De préparer un gâteau."
+          ],
+          "answerIndex": 0,
+          "explanationZh": "娜塔莉提议今后双方以 tu 相称，而不是较客气的 vous。"
+        }
+      ]
+    },
     {
       "id": "it-rai-cercare-casa-a2",
       "lang": "it",
