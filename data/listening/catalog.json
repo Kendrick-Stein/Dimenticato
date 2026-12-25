@@ -1,7 +1,118 @@
 {
-  "verifiedAt": "2026-12-24",
+  "verifiedAt": "2026-12-25",
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
+    {
+      "id": "it-rai-passato-prossimo-essere-a2",
+      "lang": "it",
+      "title": "Per usare l’italiano: un mese fa sono andato…",
+      "titleZh": "讲述过去：用 essere 构成复合过去时",
+      "provider": "Rai Scuola",
+      "url": "https://www.raiscuola.rai.it/italianoperstranieri/articoli/2021/06/Per-usare-litaliano-un-mese-fa-sono-andato-66419fbb-1be3-41ca-9fcd-0bb0a0640a78.html",
+      "level": "A2",
+      "levelBasis": "provider",
+      "levelLabel": "A2 · 官方分级",
+      "kind": "lesson",
+      "addedAt": "2026-12-25",
+      "duration": "04:07",
+      "evidenceStatus": "official_transcript",
+      "summaryZh": "听一组短对话，练习过去时间的表达，以及以 essere 为助动词的过去分词变化。",
+      "guideZh": "第一遍听人物提到的地点与时间，第二遍专听 arrivato、arrivata、arrivati、arrivate 的词尾。返回答题后再看原站文字。原站提醒本片来自历史档案。",
+      "verificationZh": "Rai Scuola A2 第 15 单元常青课程。对照官方同页对话文字编写原创理解题；正片播放器计时推进，声音处于开启状态，未核验实际音质。不转载音视频或完整文字。",
+      "vocabulary": [
+        {
+          "text": "un mese fa",
+          "zh": "一个月前"
+        },
+        {
+          "text": "la settimana scorsa",
+          "zh": "上周"
+        },
+        {
+          "text": "arrivare",
+          "zh": "到达"
+        },
+        {
+          "text": "la cugina",
+          "zh": "堂（表）姐妹"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Quale città nomina Julia?",
+          "options": [
+            "Madrid",
+            "Parigi",
+            "Lisbona",
+            "Berlino"
+          ],
+          "answerIndex": 1,
+          "explanationZh": "Julia 在对话中问到巴黎；其他三座城市由 Angel 提及。"
+        },
+        {
+          "id": "q2",
+          "prompt": "Quando è arrivata Pauline?",
+          "options": [
+            "Un’ora fa",
+            "Ieri sera",
+            "Una settimana fa",
+            "Un mese fa"
+          ],
+          "answerIndex": 0,
+          "explanationZh": "Pauline 说自己一小时前到达。注意单数阴性的 arrivata，以及表示多久以前的 fa。"
+        },
+        {
+          "id": "q3",
+          "prompt": "Secondo Khadija, quali persone sono arrivate?",
+          "options": [
+            "I suoi amici",
+            "Le sue sorelle",
+            "Le sue cugine",
+            "I suoi genitori"
+          ],
+          "answerIndex": 2,
+          "explanationZh": "Khadija 提到自己的堂（表）姐妹已经到了。注意以 -e 结尾的阴性复数过去分词。"
+        }
+      ]
+    },
+    {
+      "id": "de-logo-2026-12-23-weihnachtsausgabe",
+      "lang": "de",
+      "title": "logo! vom Mittwoch, 23. Dezember 2026",
+      "titleZh": "圣诞前的 logo! 新闻：图书馆与节日传统",
+      "provider": "ZDF · logo!",
+      "url": "https://www.zdf.de/video/magazine/logo-154/logo-vom-mittwoch-23-dezember-2026-102",
+      "level": "B1",
+      "levelBasis": "editorial",
+      "levelLabel": "B1 · 编辑估计",
+      "kind": "news",
+      "addedAt": "2026-12-25",
+      "sourcePublishedAt": "2026-12-23",
+      "duration": "11:00",
+      "summaryZh": "本期涉及图书馆、德国圣诞节习俗以及节日歌曲。",
+      "guideZh": "先不看字幕听一遍，辨认节目谈到的主题；第二遍任选一段，试着用德语概括两句，再对照原站字幕。",
+      "verificationZh": "原站日期、11 分钟时长、节目主题及字幕标记已核实，原站标注可观看至 2027-12-23。未核对具体逐字稿与实际播放，因此仅提供原创导听，不设判分题。",
+      "vocabulary": [
+        {
+          "text": "die Bibliothek",
+          "zh": "图书馆"
+        },
+        {
+          "text": "das Christkind",
+          "zh": "圣诞传统中的圣婴形象"
+        },
+        {
+          "text": "der Weihnachtsmann",
+          "zh": "圣诞老人"
+        },
+        {
+          "text": "die Abstimmung",
+          "zh": "投票"
+        }
+      ],
+      "questions": []
+    },
     {
       "id": "fr-tv5-recit-passe-compose-imparfait-a2",
       "lang": "fr",

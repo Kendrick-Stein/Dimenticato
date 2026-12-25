@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-25-it-torino-biblioteca-stelle",
+  "lang": "it",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s2",
+      "start": 44,
+      "answer": "chiuderà",
+      "options": [
+        "entrerà",
+        "chiuderà",
+        "arriverà",
+        "partirà"
+      ],
+      "explanation": "chiudere 的第三人称单数将来时，表示关门。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s3",
+      "start": 50,
+      "answer": "abitanti",
+      "options": [
+        "abitanti",
+        "ospiti",
+        "artisti",
+        "insegnanti"
+      ],
+      "explanation": "abitanti 指居住当地的人。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s5",
+      "start": 69,
+      "answer": "guidare",
+      "options": [
+        "disegnare",
+        "lavare",
+        "vendere",
+        "guidare"
+      ],
+      "explanation": "guidare 在此是操控机器人。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s6",
+      "start": 32,
+      "answer": "prenotare",
+      "options": [
+        "cambiare",
+        "perdere",
+        "prenotare",
+        "lasciare"
+      ],
+      "explanation": "prenotare un posto 表示预约名额。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s10",
+      "start": 12,
+      "answer": "durerà",
+      "options": [
+        "costerà",
+        "durerà",
+        "inizierà",
+        "arriverà"
+      ],
+      "explanation": "durare 表示持续，durerà circa quaranta minuti。"
+    }
+  ]
+}

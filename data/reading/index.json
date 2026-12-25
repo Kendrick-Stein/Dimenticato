@@ -2,6 +2,23 @@
   "schema": 1,
   "articles": [
     {
+      "id": "2026-12-25-it-torino-biblioteca-stelle",
+      "lang": "it",
+      "date": "2026-12-25",
+      "title": "Una domenica speciale in biblioteca",
+      "titleZh": "图书馆的特别星期日",
+      "summaryZh": "都灵新中央图书馆的节日活动：太空游戏、阅读交流与建筑导览。",
+      "level": "A2",
+      "category": "culture",
+      "topics": [
+        "城市文化",
+        "图书馆"
+      ],
+      "sourceLang": "it",
+      "sourcePublishedAt": "2026-12-22",
+      "contentType": "native-adaptation"
+    },
+    {
       "id": "2026-12-23-en-christmas-food-workers",
       "lang": "en",
       "date": "2026-12-23",

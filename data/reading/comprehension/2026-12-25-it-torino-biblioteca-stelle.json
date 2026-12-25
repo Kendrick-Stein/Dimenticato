@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-25-it-torino-biblioteca-stelle",
+  "lang": "it",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "detail",
+      "prompt": "Quale attività è pensata per i bambini dai cinque agli otto anni?",
+      "options": [
+        "Un gioco con le domande di scienza.",
+        "Un incontro con altri lettori.",
+        "Una visita con una guida.",
+        "Un laboratorio con un piccolo robot."
+      ],
+      "answerIndex": 3,
+      "evidence": [
+        "s5"
+      ],
+      "explanationZh": "第5句说明5–8岁孩子可以学着操控小机器人。"
+    },
+    {
+      "id": "q2",
+      "kind": "detail",
+      "prompt": "Che cosa bisogna fare prima delle due attività per bambini della mattina?",
+      "options": [
+        "Comprare un libro.",
+        "Prenotare un posto.",
+        "Visitare l’edificio.",
+        "Pagare una guida."
+      ],
+      "answerIndex": 1,
+      "evidence": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "explanationZh": "第4–6句介绍上午两项活动，并明确这两项须预约。"
+    },
+    {
+      "id": "q3",
+      "kind": "detail",
+      "prompt": "Qual è la differenza tra l’incontro tra lettori e la visita con una guida?",
+      "options": [
+        "Solo l’incontro tra lettori richiede una prenotazione.",
+        "Solo la visita con una guida richiede una prenotazione.",
+        "Per entrambe le attività bisogna pagare.",
+        "Entrambe le attività sono riservate ai bambini."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s9",
+        "s11"
+      ],
+      "explanationZh": "第9句说建筑导览免费且无需预约，第11句说读者交流免费但须预约。"
+    }
+  ]
+}

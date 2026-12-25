@@ -1,0 +1,266 @@
+{
+  "schema": 1,
+  "id": "2026-12-25-it-torino-biblioteca-stelle",
+  "storyId": "torino-biblioteca-centrale-stelle-2026-12-22",
+  "lang": "it",
+  "date": "2026-12-25",
+  "category": "culture",
+  "topics": [
+    "城市文化",
+    "图书馆"
+  ],
+  "title": "Una domenica speciale in biblioteca",
+  "titleZh": "图书馆的特别星期日",
+  "summaryZh": "都灵新中央图书馆的节日活动：太空游戏、阅读交流与建筑导览。",
+  "level": "A2",
+  "levelReason": "活动时间、年龄、报名与兴趣等日常主题；近将来叙述与少量词汇提示，A2 编辑估计。",
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "Città di Torino · Ufficio stampa Giunta comunale",
+    "title": "Domenica 27 dicembre alla nuova Biblioteca Centrale per “Leggere le stelle”",
+    "url": "https://www.comune.torino.it/novita/comunicati/domenica-27-dicembre-alla-nuova-biblioteca-centrale-per-leggere-stelle",
+    "publishedAt": "2026-12-22",
+    "lang": "it"
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": "Città di Torino - www.comune.torino.it. Comunicato n. 557, Ufficio stampa Giunta comunale, 22 dicembre 2026. CC BY 4.0.",
+  "adaptation": "Adattamento didattico in italiano semplice e traduzione cinese di Dimenticato. Solo informazioni del comunicato comunale, senza immagini, contenuti incorporati o materiale di terzi.",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "Domenica 27 dicembre, a Torino, ci sarà una giornata speciale per conoscere la nuova Biblioteca Centrale.",
+      "zh": "12月27日星期日，都灵将有一个特别活动日，让大家了解新中央图书馆。",
+      "glosses": [
+        {
+          "surface": "conoscere",
+          "lemma": "conoscere",
+          "zh": "了解；认识"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "text": "La biblioteca aprirà alle nove di mattina e chiuderà alle sette di sera.",
+      "zh": "图书馆早上九点开门，晚上七点关门。",
+      "glosses": [
+        {
+          "surface": "chiuderà",
+          "lemma": "chiudere",
+          "zh": "将关闭"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "Durante le feste, la città vuole invitare sia gli abitanti sia i turisti a scoprire questo luogo.",
+      "zh": "节日期间，市政府希望邀请居民和游客来了解这个地方。",
+      "glosses": [
+        {
+          "surface": "abitanti",
+          "lemma": "abitante",
+          "zh": "居民"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "La mattina, i bambini dagli otto ai dodici anni potranno fare un gioco a squadre sullo spazio.",
+      "zh": "上午，八至十二岁的孩子可以参加一个以太空为主题的团队游戏。",
+      "glosses": [
+        {
+          "surface": "squadre",
+          "lemma": "squadra",
+          "zh": "队伍"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "I più piccoli, dai cinque agli otto anni, potranno invece imparare a guidare un piccolo robot.",
+      "zh": "而五至八岁的小朋友可以学习操控小型机器人。",
+      "glosses": [
+        {
+          "surface": "guidare",
+          "lemma": "guidare",
+          "zh": "操控；驾驶"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "Per queste due attività bisogna prenotare un posto.",
+      "zh": "这两项活动需要预约名额。",
+      "glosses": [
+        {
+          "surface": "prenotare",
+          "lemma": "prenotare",
+          "zh": "预约"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "Nel pomeriggio ci sarà anche uno spazio aperto a tutte le famiglie, con giochi e domande di scienza.",
+      "zh": "下午还有一个对所有家庭开放的区域，设有游戏和科学问答。",
+      "glosses": [
+        {
+          "surface": "domande",
+          "lemma": "domanda",
+          "zh": "问题"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "Chi ama leggere può portare un libro e incontrare altri lettori in un appuntamento dedicato alla letteratura.",
+      "zh": "喜欢阅读的人可以带一本书，参加文学交流活动，认识其他读者。",
+      "glosses": [
+        {
+          "surface": "lettori",
+          "lemma": "lettore",
+          "zh": "读者"
+        },
+        {
+          "surface": "appuntamento",
+          "lemma": "appuntamento",
+          "zh": "约会；活动"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "Inoltre, dalle dieci alle diciotto, si potrà visitare l’edificio con una guida senza pagare né prenotare.",
+      "zh": "此外，从上午十点到下午六点，可以免费跟随导览员参观建筑，无需预约。",
+      "glosses": [
+        {
+          "surface": "edificio",
+          "lemma": "edificio",
+          "zh": "建筑物"
+        },
+        {
+          "surface": "guida",
+          "lemma": "guida",
+          "zh": "导览员"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "Ogni visita durerà circa quaranta minuti.",
+      "zh": "每次导览大约持续四十分钟。",
+      "glosses": [
+        {
+          "surface": "durerà",
+          "lemma": "durare",
+          "zh": "将持续"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "text": "Anche l’incontro tra lettori è gratuito, ma in questo caso è necessario riservare un posto prima di partecipare.",
+      "zh": "读者交流活动也免费，但参加之前必须预约名额。",
+      "glosses": [
+        {
+          "surface": "gratuito",
+          "lemma": "gratuito",
+          "zh": "免费的"
+        },
+        {
+          "surface": "riservare",
+          "lemma": "riservare",
+          "zh": "预留；预约"
+        }
+      ]
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "abitanti",
+        "zh": "居民",
+        "sentenceId": "s3",
+        "lemma": "abitante"
+      },
+      {
+        "text": "prenotare",
+        "zh": "预约",
+        "sentenceId": "s6"
+      },
+      {
+        "text": "edificio",
+        "zh": "建筑",
+        "sentenceId": "s9"
+      },
+      {
+        "text": "chiuderà",
+        "zh": "将关闭",
+        "sentenceId": "s2",
+        "lemma": "chiudere"
+      },
+      {
+        "text": "guidare",
+        "zh": "操控",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "durerà",
+        "zh": "将持续",
+        "sentenceId": "s10",
+        "lemma": "durare"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "a squadre",
+        "zh": "以团队形式",
+        "sentenceId": "s4"
+      },
+      {
+        "text": "Nel pomeriggio",
+        "zh": "下午",
+        "sentenceId": "s7"
+      },
+      {
+        "text": "senza pagare",
+        "zh": "无需付费",
+        "sentenceId": "s9"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s6",
+        "note": "bisogna + 动词原形：必须／需要做某事。"
+      },
+      {
+        "sentenceId": "s10",
+        "note": "durerà 是 durare 的简单将来时第三人称单数。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "Quale attività vorresti fare in questa biblioteca?",
+        "zh": "你想在这家图书馆参加哪项活动？"
+      },
+      {
+        "text": "Vai spesso in biblioteca? Perché?",
+        "zh": "你经常去图书馆吗？为什么？"
+      }
+    ],
+    "expressions": [
+      {
+        "text": "Vorrei visitare la biblioteca.",
+        "zh": "我想参观图书馆。"
+      },
+      {
+        "text": "Devo prenotare un posto?",
+        "zh": "我需要预约名额吗？"
+      }
+    ]
+  }
+}

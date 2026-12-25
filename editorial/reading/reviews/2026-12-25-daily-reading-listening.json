@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-25",
+  "baseline": "cecd20f1529ac28d1b85e90efad8a90e1bfac9b3",
+  "status": "passed-editorial-technical-and-private-browser-prepublication-gates",
+  "reading": [
+    {
+      "id": "2026-12-25-it-torino-biblioteca-stelle",
+      "storyId": "torino-biblioteca-centrale-stelle-2026-12-22",
+      "sourceRegistryId": "comune-torino-comunicato-557",
+      "source": "https://www.comune.torino.it/novita/comunicati/domenica-27-dicembre-alla-nuova-biblioteca-centrale-per-leggere-stelle",
+      "originalDate": "2026-12-22",
+      "rights": "Municipal press office, release 557. Legal notice https://www.comune.torino.it/note-legali §§Licenza dei contenuti, Utilizzo dei comunicati stampa grants CC BY 4.0; excludes embedded third-party materials, city credit explicitly retained. No photographs, embedded material or externally authored text used.",
+      "level": "A2 editorial estimate",
+      "bodyWords": 162,
+      "independentReview": {
+        "practiceAnswerIndices": [
+          1,
+          0,
+          3,
+          2,
+          1
+        ],
+        "comprehensionAnswerIndices": [
+          3,
+          1,
+          0
+        ],
+        "notes": "Fresh context-free blind review final question/options only, unique answers (s2/3/5/6/10; s5, s4–6, s9+11). Factual/source/translation check and first editorial review independently completed; revised parallel options and cloze distractors before final blind review."
+      }
+    }
+  ],
+  "missingReading": {
+    "it": [
+      "B1",
+      "B2/C1"
+    ],
+    "fr": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "de": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ],
+    "en": [
+      "A2",
+      "B1",
+      "B2/C1"
+    ]
+  },
+  "listening": [
+    {
+      "id": "it-rai-passato-prossimo-essere-a2",
+      "source": "https://www.raiscuola.rai.it/italianoperstranieri/articoli/2021/06/Per-usare-litaliano-un-mese-fa-sono-andato-66419fbb-1be3-41ca-9fcd-0bb0a0640a78.html",
+      "level": "A2 provider",
+      "evidence": "Rai Scuola official A2 Unit 15 and same-page transcript; 247.246s main video advanced to 1.92 seconds with muted=false after 3s archive slate; audio quality unverified. Final context-free blind indices [1,0,2]; original outbound link, no copied media or transcript."
+    },
+    {
+      "id": "de-logo-2026-12-23-weihnachtsausgabe",
+      "source": "https://www.zdf.de/video/magazine/logo-154/logo-vom-mittwoch-23-dezember-2026-102",
+      "sourceDate": "2026-12-23",
+      "level": "B1 editorial estimate",
+      "evidence": "ZDF official date, 11 min duration, themes, subtitle/availability metadata until 2027-12-23; link guide only, no transcript verified, no score questions, playback not tested."
+    }
+  ],
+  "missingListening": [
+    "fr",
+    "en"
+  ],
+  "tests": "Final targeted article/intake/practice/comprehension validators; 1517 listening assertions. Full 47 harnesses pass. Private preview: 11 bilingual regions, translation toggle, 3/3 comprehension and 5/5 cloze, independent resets; RAI listening 3/3, reset, original link; ZDF guide link. Three 375px frames with 360px client and scroll width; actual screenshots. Preview files byte-identical to final content.",
+  "dedup": "Fresh main and empty open PR result; exact titles, paths, IDs checked against current indexes and reserve. Torino published after known gap and distinct event, December 23 ZDF episode distinct. No historical article or questions overwritten. RAI evergreen lesson not counted as current news.",
+  "contentSha256": {
+    "data/reading/articles/2026-12-25-it-torino-biblioteca-stelle.json": "89ba04ffd1129bcbe0b377e0abb9c685ca6c4905bf730b822e8de306a3255b03",
+    "data/reading/practice/2026-12-25-it-torino-biblioteca-stelle.json": "c633a825e48efcd40bcfcc7223c5b2a87d031931712a9325e5fe1e7e5c395c47",
+    "data/reading/comprehension/2026-12-25-it-torino-biblioteca-stelle.json": "8994672773f57f7124b6fcb30fd9695435b26d890a56cf1e2e7386de8d11d0c5",
+    "data/reading/index.json": "c591a4246b6f2744159e87ba7813471ac03ddefdedf9ca996507012344af27c2",
+    "data/reading/sources.json": "05783af2629b943d2a25a859602349b378254c7715e17b46d5acb6c8e9a03833",
+    "data/listening/catalog.json": "d92fe1b59ae4d57147efe1f0580f99329268eb70d81d3e99cf983da2fda22c92"
+  }
+}
