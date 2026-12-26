@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-26-it-torino-cucinare-al-mercato",
+  "lang": "it",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "main-idea",
+      "prompt": "Quale novità vuole introdurre il Comune a Porta Palazzo?",
+      "options": [
+        "Un nuovo edificio solo per vendere pane.",
+        "Una scuola di cucina per i clienti del mercato.",
+        "La possibilità di fare acquisti e mangiare nello stesso mercato.",
+        "Una rete di ristoranti fuori dal centro della città."
+      ],
+      "answerIndex": 2,
+      "evidence": [
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s11"
+      ],
+      "explanationZh": "第3–4句说明摊贩可现场烹饪，顾客可以在同一建筑内购物和吃饭；第5–6、11句说明相关项目和目的。"
+    },
+    {
+      "id": "q2",
+      "kind": "detail",
+      "prompt": "A che cosa serviranno i due nuovi sistemi?",
+      "options": [
+        "A togliere i fumi prodotti quando si cucina.",
+        "A tenere freddi gli alimenti da vendere.",
+        "A riscaldare il mercato durante l’inverno.",
+        "A portare acqua ai banchi del mercato."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s5",
+        "s6"
+      ],
+      "explanationZh": "第5–6句明确两套系统用于排出烹饪产生的油烟。"
+    },
+    {
+      "id": "q3",
+      "kind": "detail",
+      "prompt": "Con chi la città organizzerà i lavori del mercato?",
+      "options": [
+        "Con i clienti che fanno la spesa.",
+        "Con la scuola vicino al mercato.",
+        "Con i proprietari dei ristoranti fuori dal mercato.",
+        "Con la cooperativa responsabile del mercato."
+      ],
+      "answerIndex": 3,
+      "evidence": [
+        "s9"
+      ],
+      "explanationZh": "第9句说明为安排施工，市政府将和管理市场的合作社协调。"
+    }
+  ]
+}

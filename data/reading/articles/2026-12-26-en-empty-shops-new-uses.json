@@ -1,0 +1,302 @@
+{
+  "schema": 1,
+  "id": "2026-12-26-en-empty-shops-new-uses",
+  "storyId": "mhclg-derelict-buildings-fund-2026-12-23",
+  "lang": "en",
+  "date": "2026-12-26",
+  "title": "New uses for empty shops and cinemas",
+  "titleZh": "空置商店和电影院的新用途",
+  "summaryZh": "英格兰计划让闲置商店和电影院重新发挥作用。通过这篇短文学习建筑、维修和社区参与的常用表达。",
+  "category": "society",
+  "topics": [
+    "社区",
+    "城市街道",
+    "闲置建筑"
+  ],
+  "level": "A2",
+  "levelReason": "短句及实际建筑例子为主；could、might 及被动态由中文辅助解释，少量公共政策词有语境注释。",
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "Ministry of Housing, Communities and Local Government / GOV.UK; Angela Rayner MP and Jim McMahon OBE MP",
+    "title": "Scourge of boarded-up shops to be tackled under £125 million fund",
+    "url": "https://www.gov.uk/government/news/scourge-of-boarded-up-shops-to-be-tackled-under-125-million-fund",
+    "publishedAt": "2026-12-23",
+    "lang": "en"
+  },
+  "license": {
+    "name": "Open Government Licence v3.0",
+    "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "attribution": "Contains public sector information from the Ministry of Housing, Communities and Local Government (GOV.UK, 23 December 2026), licensed under the Open Government Licence v3.0. Simplified in English and translated into Chinese by Dimenticato. No official endorsement implied.",
+  "adaptation": "依据英国政府原语机构新闻同语分级改写；区分基金计划与建成事实，不使用引语、图片或其他媒体。",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "What happens when a cinema closes and nobody uses the building for years?",
+      "zh": "如果一家电影院关闭后多年无人使用这栋建筑，会发生什么？",
+      "glosses": []
+    },
+    {
+      "id": "s2",
+      "text": "In England, the government has announced a plan to give empty buildings a new purpose.",
+      "zh": "在英格兰，政府宣布了一项计划，为闲置建筑赋予新的用途。",
+      "glosses": [
+        {
+          "surface": "announced",
+          "lemma": "announce",
+          "zh": "宣布"
+        },
+        {
+          "surface": "purpose",
+          "lemma": "purpose",
+          "zh": "用途"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "A fund of £125 million is intended to help 60 local councils.",
+      "zh": "一项 1.25 亿英镑的基金旨在帮助 60 个地方议会。",
+      "glosses": [
+        {
+          "surface": "fund",
+          "lemma": "fund",
+          "zh": "基金"
+        },
+        {
+          "surface": "councils",
+          "lemma": "council",
+          "zh": "地方议会"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "For example, a cinema could become a place for concerts.",
+      "zh": "例如，一家电影院可以变成举办音乐会的场所。",
+      "glosses": [
+        {
+          "surface": "concerts",
+          "lemma": "concert",
+          "zh": "音乐会"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "A large former shop might become a health centre.",
+      "zh": "原先的一家大型商店可能变成医疗中心。",
+      "glosses": [
+        {
+          "surface": "former",
+          "lemma": "former",
+          "zh": "以前的"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "Other buildings could provide homes or places for local businesses to work.",
+      "zh": "其他建筑可以提供住房，或供当地企业经营的场所。",
+      "glosses": [
+        {
+          "surface": "provide",
+          "lemma": "provide",
+          "zh": "提供"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "It is not always easy to open these buildings again.",
+      "zh": "让这些建筑重新开放并不总是容易的。",
+      "glosses": []
+    },
+    {
+      "id": "s8",
+      "text": "Some need expensive repairs, and it can be difficult to find money for the work.",
+      "zh": "有些建筑需要昂贵的维修，而找到用于这些工程的资金可能很困难。",
+      "glosses": [
+        {
+          "surface": "repairs",
+          "lemma": "repair",
+          "zh": "维修"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "The councils can work with the people who own the buildings or help community groups take ownership.",
+      "zh": "地方议会可以与建筑的所有者合作，也可以帮助社区团体取得所有权。",
+      "glosses": [
+        {
+          "surface": "ownership",
+          "lemma": "ownership",
+          "zh": "所有权"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "The first payments are expected in early 2027 after agreements have been signed.",
+      "zh": "预计首批款项将在协议签署后，于 2027 年初支付。",
+      "glosses": [
+        {
+          "surface": "payments",
+          "lemma": "payment",
+          "zh": "款项"
+        },
+        {
+          "surface": "agreements",
+          "lemma": "agreement",
+          "zh": "协议"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "text": "In April 2027, the councils will need to explain how local people have been involved in the plans.",
+      "zh": "到了 2027 年 4 月，地方议会需要说明当地居民是怎样参与这些计划的。",
+      "glosses": [
+        {
+          "surface": "involved",
+          "lemma": "involve",
+          "zh": "参与"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "text": "The fund will run until March 2030, so the work is planned over several years.",
+      "zh": "该基金将持续到 2030 年 3 月，因此这项工作计划历时数年。",
+      "glosses": []
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "announced",
+        "lemma": "announce",
+        "zh": "宣布",
+        "sentenceId": "s2"
+      },
+      {
+        "text": "purpose",
+        "lemma": "purpose",
+        "zh": "用途",
+        "sentenceId": "s2"
+      },
+      {
+        "text": "fund",
+        "lemma": "fund",
+        "zh": "基金",
+        "sentenceId": "s3"
+      },
+      {
+        "text": "councils",
+        "lemma": "council",
+        "zh": "地方议会",
+        "sentenceId": "s3"
+      },
+      {
+        "text": "concerts",
+        "lemma": "concert",
+        "zh": "音乐会",
+        "sentenceId": "s4"
+      },
+      {
+        "text": "former",
+        "lemma": "former",
+        "zh": "以前的",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "provide",
+        "lemma": "provide",
+        "zh": "提供",
+        "sentenceId": "s6"
+      },
+      {
+        "text": "repairs",
+        "lemma": "repair",
+        "zh": "维修",
+        "sentenceId": "s8"
+      },
+      {
+        "text": "ownership",
+        "lemma": "ownership",
+        "zh": "所有权",
+        "sentenceId": "s9"
+      },
+      {
+        "text": "payments",
+        "lemma": "payment",
+        "zh": "款项",
+        "sentenceId": "s10"
+      },
+      {
+        "text": "agreements",
+        "lemma": "agreement",
+        "zh": "协议",
+        "sentenceId": "s10"
+      },
+      {
+        "text": "involved",
+        "lemma": "involve",
+        "zh": "参与",
+        "sentenceId": "s11"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "a new purpose",
+        "zh": "新的用途",
+        "sentenceId": "s2"
+      },
+      {
+        "text": "become a place for concerts",
+        "zh": "变成举办音乐会的场所",
+        "sentenceId": "s4"
+      },
+      {
+        "text": "work with",
+        "zh": "与……合作",
+        "sentenceId": "s9"
+      },
+      {
+        "text": "over several years",
+        "zh": "历时数年",
+        "sentenceId": "s12"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s4",
+        "note": "could + 动词原形描述一种可能的用途，而不是已发生的结果。"
+      },
+      {
+        "sentenceId": "s10",
+        "note": "are expected 表示预期；after 从句使用现在完成时的被动语态。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "What would you do with an empty building in your town?",
+        "zh": "你会怎样利用你所在城市的一栋闲置建筑？"
+      },
+      {
+        "text": "Would you prefer a music venue or a health centre? Why?",
+        "zh": "你更喜欢音乐场所还是医疗中心？为什么？"
+      }
+    ],
+    "expressions": [
+      {
+        "text": "It is not always easy to…",
+        "zh": "做……并不总是容易的。",
+        "note": "提出现实困难。"
+      }
+    ]
+  }
+}

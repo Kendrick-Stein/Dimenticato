@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-26-fr-carte-forets-anciennes",
+  "lang": "fr",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s4",
+      "start": 8,
+      "answer": "comparé",
+      "options": [
+        "oublié",
+        "comparé",
+        "rangé",
+        "dessiné"
+      ],
+      "explanation": "ont comparé 为 comparer 的复合过去时，意思是把过去的信息与现在的地图进行比较。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s6",
+      "start": 19,
+      "answer": "surface",
+      "options": [
+        "surface",
+        "vitesse",
+        "distance",
+        "température"
+      ],
+      "explanation": "surface 表示面积；公顷是面积单位。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s7",
+      "start": 48,
+      "answer": "disparu",
+      "options": [
+        "grandi",
+        "changé",
+        "diminué",
+        "disparu"
+      ],
+      "explanation": "ont disparu 指这些森林本身已不再存在，并非仅面积变小或发生变化。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s9",
+      "start": 50,
+      "answer": "lentement",
+      "options": [
+        "régulièrement",
+        "directement",
+        "lentement",
+        "rapidement"
+      ],
+      "explanation": "句中铃兰等植物扩散速度慢，lentement 为副词，修饰 avancent。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s10",
+      "start": 97,
+      "answer": "ailleurs",
+      "options": [
+        "ici",
+        "ailleurs",
+        "plus tard",
+        "tout près"
+      ],
+      "explanation": "ailleurs 表示在别处；这里说的是空间位置而非时间。"
+    }
+  ]
+}

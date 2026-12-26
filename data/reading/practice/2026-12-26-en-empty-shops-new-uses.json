@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-26-en-empty-shops-new-uses",
+  "lang": "en",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s2",
+      "start": 78,
+      "answer": "purpose",
+      "options": [
+        "purpose",
+        "price",
+        "address",
+        "owner"
+      ],
+      "explanation": "purpose 指建筑的新用途；不是价格、地址或所有者。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s4",
+      "start": 47,
+      "answer": "concerts",
+      "options": [
+        "meetings",
+        "lessons",
+        "concerts",
+        "exams"
+      ],
+      "explanation": "电影院可能变成音乐会场所，concerts 为复数。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s6",
+      "start": 22,
+      "answer": "provide",
+      "options": [
+        "repair",
+        "provide",
+        "close",
+        "build"
+      ],
+      "explanation": "provide homes 指提供住房，could 后用动词原形。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s8",
+      "start": 20,
+      "answer": "repairs",
+      "options": [
+        "payments",
+        "tickets",
+        "visits",
+        "repairs"
+      ],
+      "explanation": "repair 作可数名词表示维修，复数 repairs。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s10",
+      "start": 52,
+      "answer": "agreements",
+      "options": [
+        "agreements",
+        "tickets",
+        "reports",
+        "invoices"
+      ],
+      "explanation": "have been signed 为被动结构；基金款项预计在协议签订后支付。"
+    }
+  ]
+}

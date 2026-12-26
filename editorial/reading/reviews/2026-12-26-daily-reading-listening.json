@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-26",
+  "baseline": "a9cba8c5eed73ea9b79dd0f6a44e2143f2bc8746",
+  "status": "passed-editorial-technical-and-private-browser-prepublication-gates",
+  "reading": [
+    {
+      "id": "2026-12-26-it-torino-cucinare-al-mercato",
+      "storyId": "torino-porta-palazzo-cucina-comunicato-559-2026-12-22",
+      "sourceRegistryId": "comune-torino-comunicato-559",
+      "source": "https://www.comune.torino.it/novita/comunicati/porta-palazzo-nuovi-sapori-banchi-mercato-coperto-si-apre-alla-cucina-dalla",
+      "originalDate": "2026-12-22",
+      "rights": "Municipal press office release 559; 22 Dec 2026. https://www.comune.torino.it/note-legali §§Licenza dei contenuti and Utilizzo dei comunicati stampa allow CC BY 4.0 adaptation, public reuse and require city credit. Separate maintenance topic, logos and third-party material excluded.",
+      "level": "A2 editorial estimate",
+      "bodyWords": 179,
+      "independentReview": {
+        "practiceAnswerIndices": [
+          1,
+          2,
+          0,
+          3,
+          2
+        ],
+        "comprehensionAnswerIndices": [
+          2,
+          0,
+          3
+        ],
+        "notes": "Independent context-free blind pass after revisions; unique text-supported answers. Source factual checks, attribution and Chinese translations reviewed; exact files hashed below."
+      }
+    },
+    {
+      "id": "2026-12-26-fr-carte-forets-anciennes",
+      "storyId": "inrae-ign-carte-des-forets-anciennes-2026-12-17",
+      "sourceRegistryId": "inrae-french-news",
+      "source": "https://www.inrae.fr/actualites/forets-anciennes-carte-mieux-proteger-lecosysteme-forestier-francais",
+      "originalDate": "2026-12-17",
+      "rights": "INRAE and IGN joint institutional release 17 Dec 2026; https://www.inrae.fr/conditions-generales-dutilisation section Propriété intellectuelle public texts are Etalab Licence Ouverte 2.0, unless otherwise stated; matching IGN official press release establishes joint provenance. No maps, photos, partner logos, paper prose or external resources used.",
+      "level": "A2 editorial estimate",
+      "bodyWords": 157,
+      "independentReview": {
+        "practiceAnswerIndices": [
+          1,
+          0,
+          3,
+          2,
+          1
+        ],
+        "comprehensionAnswerIndices": [
+          3,
+          0,
+          1
+        ],
+        "notes": "Independent context-free blind pass after revisions; unique text-supported answers. Source factual checks, attribution and Chinese translations reviewed; exact files hashed below."
+      }
+    },
+    {
+      "id": "2026-12-26-de-ki-im-deutschkurs",
+      "storyId": "erwachsenenbildung-at-babiki-leitfaden-2026-12-21",
+      "sourceRegistryId": "erwachsenenbildung-at-news",
+      "source": "https://erwachsenenbildung.at/aktuell/nachrichten/21039-ki-in-der-basisbildung-neuer-leitfaden-fuer-die-praxis.php",
+      "originalDate": "2026-12-21",
+      "rights": "21 Dec 2026, Lucia Paar CONEDU, Sarah-Lisa Winter bifeb. Explicit article text-specific CC BY 4.0 statement; Getty Images/Canva illustration marked reserved and excluded. The newly released guide is distinct from the rejected Aug BABIKI article.",
+      "level": "A2 editorial estimate",
+      "bodyWords": 165,
+      "independentReview": {
+        "practiceAnswerIndices": [
+          1,
+          3,
+          2,
+          0,
+          3
+        ],
+        "comprehensionAnswerIndices": [
+          1,
+          0,
+          2
+        ],
+        "notes": "Independent context-free blind pass after revisions; unique text-supported answers. Source factual checks, attribution and Chinese translations reviewed; exact files hashed below."
+      }
+    },
+    {
+      "id": "2026-12-26-en-empty-shops-new-uses",
+      "storyId": "mhclg-derelict-buildings-fund-2026-12-23",
+      "sourceRegistryId": "govuk-mhclg-english-community",
+      "source": "https://www.gov.uk/government/news/scourge-of-boarded-up-shops-to-be-tackled-under-125-million-fund",
+      "originalDate": "2026-12-23",
+      "rights": "23 Dec 2026 article named MHCLG publisher; OGL v3.0 footer and https://www.gov.uk/help/terms-conditions explicit reproduction conditions. No direct quotes, images, logos or other media. Expected payments and possible future building uses kept conditional.",
+      "level": "A2 editorial estimate",
+      "bodyWords": 159,
+      "independentReview": {
+        "practiceAnswerIndices": [
+          0,
+          2,
+          1,
+          3,
+          0
+        ],
+        "comprehensionAnswerIndices": [
+          1,
+          0,
+          3
+        ],
+        "notes": "Independent context-free blind pass after revisions; unique text-supported answers. Source factual checks, attribution and Chinese translations reviewed; exact files hashed below."
+      }
+    }
+  ],
+  "missingReading": {
+    "it": [
+      "B1",
+      "B2/C1"
+    ],
+    "fr": [
+      "B1",
+      "B2/C1"
+    ],
+    "de": [
+      "B1",
+      "B2/C1"
+    ],
+    "en": [
+      "B1",
+      "B2/C1"
+    ]
+  },
+  "listening": [
+    {
+      "id": "fr-tv5-je-lis-nous-lisons-a2",
+      "source": "https://apprendre.tv5monde.com/fr/exercices/a2-elementaire/je-lis-nous-lisons-et-vous",
+      "sourceDate": "2024-08-20",
+      "level": "A2 provider",
+      "evidence": "Course author Tatiana Bésory, TV5MONDE, video credited Centre national du livre. Official transcript visible in first video exercise; audio 30.106s elapsed 0.02→1.30s and main video 30.04s elapsed 0.16→2.80s, unmuted. Actual audio quality not assessed. Original outbound link and independent original comprehension items; no original transcript/media reproduced. Final blind indices [1,2,0]."
+    }
+  ],
+  "missingListening": [
+    "it",
+    "de",
+    "en"
+  ],
+  "tests": "All targeted article/candidate/practice/comprehension validators; 106 reading DOM, 7434 cloze, 8340 comprehension, 9 loading, 1538 listening assertions. Full TZ=UTC npm test 47 harnesses / 492278 passed, zero failures. Desktop private preview: four separate reading routes 11/11/13/12 bilingual sentences, toggle, 3/3 comprehension, 5/5 cloze and independent comprehension reset; listening 3/3 and reset, original link verified. Five 375px iframe views client and scroll widths 360px; Italian mobile screenshot inspected. Corrected Italian summary transliteration before final preview; same final file hashes as tested.",
+  "dedup": "Current HEAD, empty open PR result; unique Dec17/21/22/23 new original releases after known gaps, no exact story ID or URL overlap in existing index/candidates/reviews. Graines d’Avenir excluded as Dec20 duplicate; Dec21 new German guide distinct from rejected August project report. No historical article or exercise or old listening entry changed; no higher tier or other listening promoted without full quality review. RSI on evaluation pause; latest verified ZDF December23 already covered.",
+  "contentSha256": {
+    "data/reading/index.json": "86e14c8e1a75af15e6404d1e3243f694453d8786a3850b70eb32ad890c81ee75",
+    "data/reading/sources.json": "ac0e2ece8e8689d81a849945cfcd9281a6f6332d039ab3c59b5301d93443dc59",
+    "data/listening/catalog.json": "714773f313558983cbcfa10b16e69b033cee547bd6af4eff52eee9874c82bb02",
+    "data/reading/articles/2026-12-26-it-torino-cucinare-al-mercato.json": "36cd82a7085dae66ed3f24c509058958eadcdbfb89619bbfe13901d2c2aa2c8d",
+    "data/reading/practice/2026-12-26-it-torino-cucinare-al-mercato.json": "66f7b4e2c590375cc34fbdb7cda4b6c894b43fb5f1a201917a19f1cd1710868c",
+    "data/reading/comprehension/2026-12-26-it-torino-cucinare-al-mercato.json": "f7c2f555369aa1c74d11879afced56d19049d13581509cd5076fa59e48772b74",
+    "data/reading/articles/2026-12-26-fr-carte-forets-anciennes.json": "6569d88b966a818c988da95bb5bb10737c9bb4f92323c769ffa13782f710ecdf",
+    "data/reading/practice/2026-12-26-fr-carte-forets-anciennes.json": "3d772cc71d0baa4b5a4a2ede91544256cabb9e4617f65f472840f66a4c003bac",
+    "data/reading/comprehension/2026-12-26-fr-carte-forets-anciennes.json": "4b23a1d4d4174e2a82a0d0c1be9f298294d178b6a14afcd5d4bee015aeee5bd6",
+    "data/reading/articles/2026-12-26-de-ki-im-deutschkurs.json": "71a340fb0d54d8701ae5db847d4be6f79dcaf9410107a4a21805761566efc7f5",
+    "data/reading/practice/2026-12-26-de-ki-im-deutschkurs.json": "a3d477dc182d26d1079c20cf3a5987e28895907b3f41dd0ebc09ded6b57e2e5e",
+    "data/reading/comprehension/2026-12-26-de-ki-im-deutschkurs.json": "ecc6cc49fed66685e39a23700db85f1308e2013fe6b9c38396e3235dab4af4da",
+    "data/reading/articles/2026-12-26-en-empty-shops-new-uses.json": "ba14f4802adc644a5056c87e80d1a1654c18aeb26ce3195ea4a87d3c0633ab2d",
+    "data/reading/practice/2026-12-26-en-empty-shops-new-uses.json": "ba39ad0ff567a92981abfdaa89db4c15c4566bb0c59ff8a0ddbe0babdde5e837",
+    "data/reading/comprehension/2026-12-26-en-empty-shops-new-uses.json": "38597f71119c673473de5ecf5a041e9fe8b1241a08bc7c8409442fb85fad25ec"
+  }
+}

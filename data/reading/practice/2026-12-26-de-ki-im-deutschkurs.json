@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-26-de-ki-im-deutschkurs",
+  "lang": "de",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s3",
+      "start": 51,
+      "answer": "Daten",
+      "options": [
+        "Bücher",
+        "Daten",
+        "Pläne",
+        "Hefte"
+      ],
+      "explanation": "Daten 表示数据；persönliche Daten 是个人数据，其他选项与中文和数字工具的语境不符。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s6",
+      "start": 61,
+      "answer": "ausprobiert",
+      "options": [
+        "gekauft",
+        "gelöscht",
+        "verboten",
+        "ausprobiert"
+      ],
+      "explanation": "hat … ausprobiert 是 ausprobieren 的完成时，意为“试用过”；并非购买、删除或禁止。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s7",
+      "start": 62,
+      "answer": "Aussprache",
+      "options": [
+        "Anmeldung",
+        "Abmeldung",
+        "Aussprache",
+        "Ausstellung"
+      ],
+      "explanation": "Aussprache 是发音，和阅读一起属于语言学习领域；其余分别是报名、注销、展览。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s10",
+      "start": 33,
+      "answer": "Einrichtung",
+      "options": [
+        "Einrichtung",
+        "Bezahlung",
+        "Reparatur",
+        "Abholung"
+      ],
+      "explanation": "bei der Einrichtung 指在设置程序时；不是支付、维修或领取。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s12",
+      "start": 59,
+      "answer": "überprüfen",
+      "options": [
+        "übersetzen",
+        "speichern",
+        "sortieren",
+        "überprüfen"
+      ],
+      "explanation": "überprüfen 是核查回答是否可靠；其他选项为翻译、保存、分类。"
+    }
+  ]
+}

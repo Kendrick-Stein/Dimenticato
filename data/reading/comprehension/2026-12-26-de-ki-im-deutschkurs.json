@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-26-de-ki-im-deutschkurs",
+  "lang": "de",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "main-idea",
+      "prompt": "Worum geht es vor allem in diesem Text?",
+      "options": [
+        "Wie man ein neues KI-Programm entwickelt.",
+        "Wie Erwachsene im Kurs sinnvoll mit KI lernen können.",
+        "Wie man einen Kurs in Österreich auswählt.",
+        "Wie Lehrkräfte Arbeitsblätter für ihre Kurse erstellen."
+      ],
+      "answerIndex": 1,
+      "evidence": [
+        "s4",
+        "s7",
+        "s8",
+        "s9",
+        "s11",
+        "s12"
+      ],
+      "explanationZh": "全文介绍成人基础教育的人工智能指南及教师怎样引导学员合理使用。"
+    },
+    {
+      "id": "q2",
+      "kind": "detail",
+      "prompt": "Was empfiehlt der Leitfaden am Anfang des Kurses?",
+      "options": [
+        "Einige wenige Programme mit vorhandenen Lernmaterialien verbinden.",
+        "Ein neues Programm für jede Unterrichtsstunde kaufen.",
+        "Die Lernmaterialien durch eine einzige App ersetzen.",
+        "Die Programme erst am Ende des Kurses zeigen."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s9",
+        "s11"
+      ],
+      "explanationZh": "第11句明确建议只选择少量工具，与练习纸或单词本结合。"
+    },
+    {
+      "id": "q3",
+      "kind": "detail",
+      "prompt": "Was soll eine Lehrkraft tun, wenn sie ein neues Programm nutzen möchte?",
+      "options": [
+        "Das Programm nur den Lernenden schicken und zu Hause testen lassen.",
+        "Das Programm selbst testen, ohne es im Unterricht zu zeigen.",
+        "Den Lernenden zuerst zeigen, wie es funktioniert, und es mit ihnen testen.",
+        "Das Programm erklären und es nur als Hausaufgabe testen lassen."
+      ],
+      "answerIndex": 2,
+      "evidence": [
+        "s9",
+        "s10"
+      ],
+      "explanationZh": "第9句明确了先演示、后共同测试的顺序，第10句补充有需要时再协助配置。"
+    }
+  ]
+}

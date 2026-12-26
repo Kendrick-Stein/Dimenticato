@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-25",
+  "checkedAt": "2026-12-26",
   "policy": "Candidate list only, not blanket republication permission. Independently select a different original-language institutional source/article for IT, FR, DE and EN. Confirm article ownership, adaptation/translation/publication rights, exclusions, attribution, source language provenance and date for every edition. Never fill language slots by translating a common article. If evidence or rights are insufficient, skip that language/day. Text only; no images/logos/third-party quotations without separate clearance; never bypass access restrictions.",
   "sources": [
     {
@@ -737,6 +737,23 @@
       "rightsPolicyUrl": "https://www.comune.torino.it/note-legali",
       "articleReviewRequired": true,
       "conditions": "Only the exact original Italian press release no. 557 attributed to the municipal press office under CC BY 4.0. Exclude embedded third-party materials, trademarks, photographs, third-party quotes, annexes and external links; retain attribution Città di Torino - www.comune.torino.it, source and licence, and mark adaptation.",
+      "requiredPublisherNames": [
+        "Città di Torino"
+      ]
+    },
+    {
+      "id": "comune-torino-comunicato-559",
+      "name": "Città di Torino",
+      "url": "https://www.comune.torino.it/",
+      "languages": [
+        "it"
+      ],
+      "allowedUrlPrefixes": [
+        "https://www.comune.torino.it/novita/comunicati/porta-palazzo-nuovi-sapori-banchi-mercato-coperto-si-apre-alla-cucina-dalla"
+      ],
+      "rightsPolicyUrl": "https://www.comune.torino.it/note-legali",
+      "articleReviewRequired": true,
+      "conditions": "Only the exact original Italian press release no. 559 attributed to the municipal press office under CC BY 4.0. Exclude embedded third-party materials, trademarks, photographs, third-party quotes, annexes and external links; retain attribution Città di Torino - www.comune.torino.it, source and licence, and mark adaptation.",
       "requiredPublisherNames": [
         "Città di Torino"
       ]

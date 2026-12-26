@@ -1,0 +1,304 @@
+{
+  "schema": 1,
+  "id": "2026-12-26-it-torino-cucinare-al-mercato",
+  "storyId": "torino-porta-palazzo-cucina-comunicato-559-2026-12-22",
+  "lang": "it",
+  "date": "2026-12-26",
+  "category": "culture",
+  "topics": [
+    "美食",
+    "城市市场"
+  ],
+  "title": "Fare la spesa e mangiare al mercato",
+  "titleZh": "在市场买菜，也能吃到现做美食",
+  "summaryZh": "都灵计划为波尔塔帕拉佐（Porta Palazzo）室内市场安装排烟设备，让商家可以现场烹饪，并在保护建筑风貌的同时吸引新的顾客。",
+  "level": "A2",
+  "levelReason": "以买菜、用餐、城市市场为生活场景，练习简单将来时、potere + 动词原形。技术与公共工程常用词配释义；A2编辑估计。",
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "Città di Torino · Ufficio stampa Giunta comunale",
+    "title": "Porta Palazzo, nuovi sapori tra i banchi: il mercato coperto si apre alla cucina. Dalla Giunta anche 300 mila euro per la manutenzione degli impianti negli edifici comunali",
+    "url": "https://www.comune.torino.it/novita/comunicati/porta-palazzo-nuovi-sapori-banchi-mercato-coperto-si-apre-alla-cucina-dalla",
+    "publishedAt": "2026-12-22",
+    "lang": "it"
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": "Città di Torino - www.comune.torino.it. Comunicato n. 559, Ufficio stampa Giunta comunale, 22 dicembre 2026. CC BY 4.0.",
+  "adaptation": "Adattamento didattico in italiano semplice e traduzione cinese di Dimenticato. Solo informazioni del comunicato comunale sul progetto per il mercato Porta Palazzo, senza immagini, contenuti incorporati o materiale di terzi. Il progetto è approvato, non ancora completato.",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "A Torino, in piazza della Repubblica, c’è un mercato coperto dove si possono comprare alimenti come carne, pesce e pane.",
+      "zh": "在都灵的共和国广场，有一座室内市场，可以在那里购买肉、鱼和面包等食品。",
+      "glosses": [
+        {
+          "surface": "mercato coperto",
+          "lemma": "mercato coperto",
+          "zh": "室内市场"
+        },
+        {
+          "surface": "alimenti",
+          "lemma": "alimento",
+          "zh": "食品"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "text": "Il 22 dicembre 2026 la Giunta comunale ha approvato un progetto da circa 183 mila euro per il mercato coperto V Alimentare di Porta Palazzo.",
+      "zh": "2026年12月22日，都灵市政府行政委员会批准了波尔塔帕拉佐（Porta Palazzo）V Alimentare 室内市场的一项工程，价值约18.3万欧元。",
+      "glosses": [
+        {
+          "surface": "progetto",
+          "lemma": "progetto",
+          "zh": "项目；计划"
+        },
+        {
+          "surface": "circa",
+          "lemma": "circa",
+          "zh": "大约"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "Con questa novità i venditori potranno anche preparare piatti sul posto.",
+      "zh": "有了这项新变化，摊贩还可以现场烹制菜肴。",
+      "glosses": [
+        {
+          "surface": "venditori",
+          "lemma": "venditore",
+          "zh": "摊贩；卖家"
+        },
+        {
+          "surface": "sul posto",
+          "lemma": "sul posto",
+          "zh": "在现场"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "I clienti potranno quindi fare la spesa e mangiare qualcosa nello stesso edificio.",
+      "zh": "因此，顾客可以在同一栋建筑内购物并吃点东西。",
+      "glosses": [
+        {
+          "surface": "clienti",
+          "lemma": "cliente",
+          "zh": "顾客"
+        },
+        {
+          "surface": "fare la spesa",
+          "lemma": "fare la spesa",
+          "zh": "购买生活用品；买菜"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "Per cucinare ai banchi del mercato bisogna eliminare i fumi che si formano durante la cottura.",
+      "zh": "要在市场摊位上烹饪，就要排走烹饪过程中产生的油烟。",
+      "glosses": [
+        {
+          "surface": "fumi",
+          "lemma": "fumo",
+          "zh": "烟气；油烟"
+        },
+        {
+          "surface": "cottura",
+          "lemma": "cottura",
+          "zh": "烹煮"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "Saranno installati due sistemi per aspirare questi fumi.",
+      "zh": "将安装两套系统来抽走这些油烟。",
+      "glosses": [
+        {
+          "surface": "aspirare",
+          "lemma": "aspirare",
+          "zh": "抽吸；吸走"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "I venditori potranno collegare le proprie cappe ai sistemi e usare apparecchi elettrici per cucinare.",
+      "zh": "摊贩可以把自己的抽油烟机接入系统，并使用电器烹饪。",
+      "glosses": [
+        {
+          "surface": "cappe",
+          "lemma": "cappa",
+          "zh": "抽油烟机；排烟罩"
+        },
+        {
+          "surface": "elettrici",
+          "lemma": "elettrico",
+          "zh": "电动的；用电的"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "Anche l’aspetto storico dell’edificio è importante: il progetto lo rispetta e ha già ottenuto l’autorizzazione dell’ente che tutela gli edifici storici.",
+      "zh": "建筑的历史风貌也很重要：该项目尊重这一风貌，并已经获得历史建筑保护主管部门的许可。",
+      "glosses": [
+        {
+          "surface": "aspetto",
+          "lemma": "aspetto",
+          "zh": "外观；风貌"
+        },
+        {
+          "surface": "autorizzazione",
+          "lemma": "autorizzazione",
+          "zh": "许可；批准"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "Per organizzare i lavori, la città si metterà d’accordo con la cooperativa che gestisce il mercato.",
+      "zh": "为了安排施工，市政府将和管理市场的合作社协商。",
+      "glosses": [
+        {
+          "surface": "cooperativa",
+          "lemma": "cooperativa",
+          "zh": "合作社"
+        },
+        {
+          "surface": "gestisce",
+          "lemma": "gestire",
+          "zh": "管理"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "I soldi per il progetto vengono da fondi Finpiemonte, quindi non ci saranno spese in più per il Comune.",
+      "zh": "该项目使用Finpiemonte专项资金，因此不会给市政府增加额外开支。",
+      "glosses": [
+        {
+          "surface": "spese",
+          "lemma": "spesa",
+          "zh": "开支"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "text": "Con questi cambiamenti la città spera di attirare nuovi clienti e nuove attività al mercato.",
+      "zh": "市政府希望通过这些变化为市场吸引新的顾客和商家。",
+      "glosses": [
+        {
+          "surface": "attirare",
+          "lemma": "attirare",
+          "zh": "吸引"
+        }
+      ]
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "venditori",
+        "zh": "摊贩",
+        "sentenceId": "s3",
+        "lemma": "venditore"
+      },
+      {
+        "text": "clienti",
+        "zh": "顾客",
+        "sentenceId": "s4",
+        "lemma": "cliente"
+      },
+      {
+        "text": "fumi",
+        "zh": "油烟",
+        "sentenceId": "s5",
+        "lemma": "fumo"
+      },
+      {
+        "text": "elettrici",
+        "zh": "用电的",
+        "sentenceId": "s7",
+        "lemma": "elettrico"
+      },
+      {
+        "text": "autorizzazione",
+        "zh": "许可",
+        "sentenceId": "s8",
+        "lemma": "autorizzazione"
+      },
+      {
+        "text": "gestisce",
+        "zh": "管理",
+        "sentenceId": "s9",
+        "lemma": "gestire"
+      },
+      {
+        "text": "attirare",
+        "zh": "吸引",
+        "sentenceId": "s11",
+        "lemma": "attirare"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "sul posto",
+        "zh": "在现场",
+        "sentenceId": "s3"
+      },
+      {
+        "text": "fare la spesa",
+        "zh": "购买日用品；买菜",
+        "sentenceId": "s4"
+      },
+      {
+        "text": "si metterà d’accordo",
+        "zh": "将协商达成一致",
+        "sentenceId": "s9"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s3",
+        "note": "potranno 是 potere 的第三人称复数简单将来时；后接动词原形。"
+      },
+      {
+        "sentenceId": "s5",
+        "note": "bisogna + 动词原形，表示“必须／需要做某事”。"
+      },
+      {
+        "sentenceId": "s6",
+        "note": "saranno installati 是将来时的被动语态，强调系统将被安装。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "Preferisci mangiare al mercato o al ristorante? Perché?",
+        "zh": "你更喜欢在市场吃饭还是去餐馆吃饭？为什么？"
+      },
+      {
+        "text": "Che cosa compri di solito al mercato?",
+        "zh": "你通常在市场买什么？"
+      }
+    ],
+    "expressions": [
+      {
+        "text": "Vorrei assaggiare un piatto tipico.",
+        "zh": "我想尝尝一道当地特色菜。"
+      },
+      {
+        "text": "Si può mangiare qui?",
+        "zh": "可以在这里吃吗？"
+      }
+    ]
+  }
+}

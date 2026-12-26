@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-26-it-torino-cucinare-al-mercato",
+  "lang": "it",
+  "questions": [
+    {
+      "id": "p1",
+      "sentenceId": "s3",
+      "start": 20,
+      "answer": "venditori",
+      "options": [
+        "visitatori",
+        "venditori",
+        "cuochi",
+        "turisti"
+      ],
+      "explanation": "venditori 指摊贩，与中文提示一致；这里指市场经营者。"
+    },
+    {
+      "id": "p2",
+      "sentenceId": "s5",
+      "start": 55,
+      "answer": "fumi",
+      "options": [
+        "prezzi",
+        "piatti",
+        "fumi",
+        "prodotti"
+      ],
+      "explanation": "fumi 是 fumo 的阳性复数，这里指烹饪产生的油烟。"
+    },
+    {
+      "id": "p3",
+      "sentenceId": "s7",
+      "start": 78,
+      "answer": "elettrici",
+      "options": [
+        "elettrici",
+        "manuali",
+        "termici",
+        "digitali"
+      ],
+      "explanation": "apparecchi elettrici 指用电烹饪的设备；形容词用阳性复数。"
+    },
+    {
+      "id": "p4",
+      "sentenceId": "s8",
+      "start": 96,
+      "answer": "autorizzazione",
+      "options": [
+        "iscrizione",
+        "informazione",
+        "traduzione",
+        "autorizzazione"
+      ],
+      "explanation": "autorizzazione 指历史建筑保护主管部门对工程的许可，不是报名、信息或翻译。"
+    },
+    {
+      "id": "p5",
+      "sentenceId": "s11",
+      "start": 41,
+      "answer": "attirare",
+      "options": [
+        "evitare",
+        "contare",
+        "attirare",
+        "sostituire"
+      ],
+      "explanation": "attirare nuovi clienti 指吸引新顾客；di 后用动词原形。"
+    }
+  ]
+}

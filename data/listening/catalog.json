@@ -1,7 +1,82 @@
 {
-  "verifiedAt": "2026-12-25",
+  "verifiedAt": "2026-12-26",
   "policy": "Outbound official playback links only. No copied media, thumbnails or full transcripts. Original Chinese guides and questions. Playback itself has not been tested; verified means official page and content evidence were retrieved.",
   "entries": [
+    {
+      "id": "fr-tv5-je-lis-nous-lisons-a2",
+      "lang": "fr",
+      "title": "Je lis, nous lisons… Et vous ?",
+      "titleZh": "阅读给我们带来什么？",
+      "provider": "TV5MONDE / Centre national du livre",
+      "url": "https://apprendre.tv5monde.com/fr/exercices/a2-elementaire/je-lis-nous-lisons-et-vous",
+      "level": "A2",
+      "levelBasis": "provider",
+      "levelLabel": "A2 · 官方分级",
+      "kind": "lesson",
+      "addedAt": "2026-12-26",
+      "sourcePublishedAt": "2024-08-20",
+      "duration": "00:30",
+      "evidenceStatus": "official_transcript",
+      "summaryZh": "30 秒街头采访，听不同的人如何描述读书的乐趣和意义。",
+      "guideZh": "先在原站打开第一个视频，不看字幕听一遍。第二遍注意大家如何用名词或动词不定式回答关于阅读的开放问题。再回来做下面三题。",
+      "verificationZh": "TV5MONDE A2 常青课程，原站标注 2024 年 8 月 20 日发布。核对原站第一个视频的官方 transcription；视频播放器在声音开启状态下正常计时推进，未核验实际音质。原创题与原站练习不同，不复制媒体或完整文字。",
+      "vocabulary": [
+        {
+          "text": "l’évasion",
+          "zh": "暂时逃离现实；心灵放松"
+        },
+        {
+          "text": "la détente",
+          "zh": "放松"
+        },
+        {
+          "text": "rêver",
+          "zh": "梦想；做梦"
+        },
+        {
+          "text": "un polar",
+          "zh": "侦探小说（口语）"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "D’après les deux hommes, à quoi les livres peuvent-ils servir ?",
+          "options": [
+            "À apprendre et à réussir ses études.",
+            "À changer d’univers et à rêver.",
+            "À se détendre et à partager des savoirs.",
+            "À découvrir des villes dans les polars."
+          ],
+          "answerIndex": 1,
+          "explanationZh": "第一个男士谈到转换思绪、进入别的故事，第二个谈到旅行、想象和梦想。"
+        },
+        {
+          "id": "q2",
+          "prompt": "Une femme parle des livres qui permettent de découvrir des lieux. De quel genre parle-t-elle ?",
+          "options": [
+            "Des livres de cuisine.",
+            "Des guides de voyage.",
+            "Des romans policiers.",
+            "Des livres d’histoire."
+          ],
+          "answerIndex": 2,
+          "explanationZh": "最后一位女士提到 polar（侦探小说），她通过这种书认识城市和国家。"
+        },
+        {
+          "id": "q3",
+          "prompt": "Quelles raisons les personnes donnent-elles pour lire ?",
+          "options": [
+            "Le plaisir, l’imagination et le partage de connaissances.",
+            "Le prix, la taille et la disponibilité des livres.",
+            "Les devoirs, les examens et la vie scolaire.",
+            "Les auteurs, les éditeurs et les librairies."
+          ],
+          "answerIndex": 0,
+          "explanationZh": "采访者从放松、想象、故事与知识等多个角度谈阅读，不是介绍一本相同的书。"
+        }
+      ]
+    },
     {
       "id": "it-rai-passato-prossimo-essere-a2",
       "lang": "it",

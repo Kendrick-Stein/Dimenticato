@@ -1,0 +1,307 @@
+{
+  "schema": 1,
+  "id": "2026-12-26-de-ki-im-deutschkurs",
+  "storyId": "erwachsenenbildung-at-babiki-leitfaden-2026-12-21",
+  "lang": "de",
+  "date": "2026-12-26",
+  "title": "Mit KI im Kurs lernen",
+  "titleZh": "怎样在课堂上使用人工智能学习？",
+  "summaryZh": "奥地利一份新指南介绍成人基础教育中的人工智能工具，以及老师怎样帮助学员更好地使用它们。",
+  "level": "A2",
+  "levelReason": "编辑估计；常见现在时、情态动词和可分动词组织成人语言学习的熟悉场景，少量教育与数字工具词汇提供中文注释。",
+  "category": "education",
+  "topics": [
+    "成人教育",
+    "人工智能",
+    "语言学习"
+  ],
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "Lucia Paar (CONEDU), Redaktion Sarah-Lisa Winter (bifeb) / erwachsenenbildung.at",
+    "title": "Neuer Leitfaden: KI als Werkzeug in der Basisbildung",
+    "url": "https://erwachsenenbildung.at/aktuell/nachrichten/21039-ki-in-der-basisbildung-neuer-leitfaden-fuer-die-praxis.php",
+    "publishedAt": "2026-12-21",
+    "lang": "de"
+  },
+  "license": {
+    "name": "CC BY 4.0 International",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": "Lucia Paar (CONEDU), Redaktion Sarah-Lisa Winter (bifeb), erwachsenenbildung.at, 21.12.2026, CC BY 4.0. Vereinfacht auf Deutsch, mit chinesischer Übersetzung und eigenen Übungen von Dimenticato; keine Billigung durch die Urheberinnen.",
+  "adaptation": "根据来源报道分级改写，保留真实信息与原有建议，不转载 Getty Images 图片、图表或外链文件；新练习为原创。",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "Viele Erwachsene lernen in Kursen besser lesen, schreiben und rechnen.",
+      "zh": "许多成年人在课程中学习更好地阅读、书写和计算。",
+      "glosses": []
+    },
+    {
+      "id": "s2",
+      "text": "Einige von ihnen benutzen dabei schon künstliche Intelligenz, kurz KI.",
+      "zh": "其中有些人已经在这个过程中使用人工智能（简称 KI）。",
+      "glosses": [
+        {
+          "surface": "künstliche Intelligenz",
+          "lemma": "die künstliche Intelligenz",
+          "zh": "人工智能"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "Aber nicht alle wissen, was mit ihren persönlichen Daten passiert.",
+      "zh": "但并不是所有人都知道自己的个人数据会被怎样处理。",
+      "glosses": [
+        {
+          "surface": "Daten",
+          "lemma": "die Daten (Plural)",
+          "zh": "数据"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "text": "Das österreichische Institut CONEDU hat deshalb einen neuen Leitfaden für diese Kurse veröffentlicht.",
+      "zh": "为此，奥地利的 CONEDU 研究机构为这类课程发布了一份新指南。",
+      "glosses": [
+        {
+          "surface": "Leitfaden",
+          "lemma": "der Leitfaden",
+          "zh": "指南"
+        },
+        {
+          "surface": "veröffentlicht",
+          "lemma": "veröffentlichen",
+          "zh": "发布"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "Fast ein Jahr lang hat eine Gruppe mit erfahrenen Lehrkräften an dem Projekt gearbeitet.",
+      "zh": "一个由经验丰富的教师参与的团队为该项目工作了将近一年。",
+      "glosses": [
+        {
+          "surface": "Lehrkräften",
+          "lemma": "die Lehrkraft",
+          "zh": "教师"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "In den Kursen hat die Gruppe verschiedene digitale Werkzeuge ausprobiert.",
+      "zh": "这个团队在课程中试用了不同的数字工具。",
+      "glosses": [
+        {
+          "surface": "Werkzeuge",
+          "lemma": "das Werkzeug",
+          "zh": "工具"
+        },
+        {
+          "surface": "ausprobiert",
+          "lemma": "ausprobieren",
+          "zh": "尝试；试用"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "Der Leitfaden stellt sieben Bereiche vor, zum Beispiel Lesen, Aussprache und Hilfe beim Ausfüllen von Formularen.",
+      "zh": "指南介绍了七个应用领域，例如阅读、发音，以及填写表格时的帮助。",
+      "glosses": [
+        {
+          "surface": "Aussprache",
+          "lemma": "die Aussprache",
+          "zh": "发音"
+        },
+        {
+          "surface": "Formularen",
+          "lemma": "das Formular",
+          "zh": "表格"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "Es gibt allerdings nicht ein einziges Programm, das für alle Aufgaben am besten ist.",
+      "zh": "然而，并不存在一个适合所有任务的最佳程序。",
+      "glosses": [
+        {
+          "surface": "allerdings",
+          "lemma": "allerdings",
+          "zh": "不过；然而"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "Die Lehrkraft soll ein neues Programm zuerst vorführen und es dann gemeinsam mit den Lernenden testen.",
+      "zh": "老师应该先演示一个新程序，然后与学员一起测试它。",
+      "glosses": [
+        {
+          "surface": "vorführen",
+          "lemma": "vorführen",
+          "zh": "演示"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "Bei Bedarf kann sie auch bei der Einrichtung auf dem eigenen Smartphone der Lernenden helfen.",
+      "zh": "如果有需要，老师也可以帮助学员在他们自己的智能手机上设置程序。",
+      "glosses": [
+        {
+          "surface": "Einrichtung",
+          "lemma": "die Einrichtung",
+          "zh": "设置；安装配置"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "text": "Die Gruppe rät dazu, am Anfang nur wenige Programme zu verwenden und sie mit Arbeitsblättern oder Vokabelheften zu verbinden.",
+      "zh": "团队建议一开始只使用少量程序，并将它们与练习纸或单词本结合起来。",
+      "glosses": [
+        {
+          "surface": "Arbeitsblättern",
+          "lemma": "das Arbeitsblatt",
+          "zh": "练习纸"
+        },
+        {
+          "surface": "Vokabelheften",
+          "lemma": "das Vokabelheft",
+          "zh": "单词本"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "text": "Außerdem sollen alle im Kurs lernen, Antworten einer KI zu überprüfen.",
+      "zh": "此外，课堂里的每个人都应该学习如何核查人工智能的回答。",
+      "glosses": [
+        {
+          "surface": "überprüfen",
+          "lemma": "überprüfen",
+          "zh": "核查"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "text": "Der Leitfaden ist kostenlos im Internet verfügbar.",
+      "zh": "这份指南可以在网上免费获取。",
+      "glosses": [
+        {
+          "surface": "kostenlos",
+          "lemma": "kostenlos",
+          "zh": "免费的"
+        }
+      ]
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "Daten",
+        "lemma": "die Daten",
+        "zh": "数据",
+        "sentenceId": "s3"
+      },
+      {
+        "text": "Leitfaden",
+        "lemma": "der Leitfaden",
+        "zh": "指南",
+        "sentenceId": "s4"
+      },
+      {
+        "text": "ausprobiert",
+        "lemma": "ausprobieren",
+        "zh": "试用了",
+        "sentenceId": "s6"
+      },
+      {
+        "text": "Aussprache",
+        "lemma": "die Aussprache",
+        "zh": "发音",
+        "sentenceId": "s7"
+      },
+      {
+        "text": "Einrichtung",
+        "lemma": "die Einrichtung",
+        "zh": "设置、配置",
+        "sentenceId": "s10"
+      },
+      {
+        "text": "Vokabelheften",
+        "lemma": "das Vokabelheft",
+        "zh": "单词本（复数第三格）",
+        "sentenceId": "s11"
+      },
+      {
+        "text": "überprüfen",
+        "lemma": "überprüfen",
+        "zh": "核查",
+        "sentenceId": "s12"
+      },
+      {
+        "text": "kostenlos",
+        "lemma": "kostenlos",
+        "zh": "免费的",
+        "sentenceId": "s13"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "Fast ein Jahr lang",
+        "zh": "将近一年时间",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "gemeinsam mit den Lernenden",
+        "zh": "与学员一起",
+        "sentenceId": "s9"
+      },
+      {
+        "text": "Bei Bedarf",
+        "zh": "如有需要",
+        "sentenceId": "s10"
+      },
+      {
+        "text": "am Anfang",
+        "zh": "一开始",
+        "sentenceId": "s11"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s9",
+        "note": "soll + 动词原形表示建议或要求，两个不定式 vorführen、testen 置于各自分句末尾。"
+      },
+      {
+        "sentenceId": "s12",
+        "note": "lernen, etwas zu tun 表示学习做某事；einer KI 是第二格，修饰 Antworten。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "Benutzt du KI beim Sprachenlernen? Was machst du damit?",
+        "zh": "你学习外语时使用人工智能吗？你用它做什么？"
+      },
+      {
+        "text": "Wie kannst du die Antworten eines KI-Programms überprüfen?",
+        "zh": "你怎样核查人工智能程序给出的回答？"
+      }
+    ],
+    "expressions": [
+      {
+        "text": "Ich benutze KI, um meine Aussprache zu verbessern.",
+        "zh": "我使用人工智能改善自己的发音。",
+        "note": "um … zu + 不定式：为了……"
+      }
+    ]
+  }
+}

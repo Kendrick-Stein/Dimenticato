@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-26-fr-carte-forets-anciennes",
+  "lang": "fr",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "main-idea",
+      "prompt": "Pourquoi les scientifiques ont-ils fait une nouvelle carte ?",
+      "options": [
+        "Pour choisir où planter des arbres pour la vente.",
+        "Pour montrer comment construire des routes en forêt.",
+        "Pour compter les visiteurs dans les forêts.",
+        "Pour déterminer quelles forêts méritent une protection particulière."
+      ],
+      "answerIndex": 3,
+      "evidence": [
+        "s2",
+        "s4",
+        "s11"
+      ],
+      "explanationZh": "地图通过比较历史与现在的森林区域，为确定优先保护地区提供帮助。"
+    },
+    {
+      "id": "q2",
+      "kind": "detail",
+      "prompt": "Qu’apprend-on en comparant la forêt vers 1850 et la forêt actuelle ?",
+      "options": [
+        "La surface totale a augmenté, mais certaines forêts de 1850 n’existent plus.",
+        "La surface totale a diminué, mais toutes les forêts de 1850 existent encore.",
+        "La surface totale est la même, et certaines forêts de 1850 ont grandi.",
+        "La surface totale a augmenté, et toutes les forêts de 1850 existent encore."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "explanationZh": "森林面积从990万公顷增至1770万公顷，但1850年已有森林中约五分之一消失。"
+    },
+    {
+      "id": "q3",
+      "kind": "detail",
+      "prompt": "Dans quel cas peut-on parler d’une forêt ancienne d’après le texte ?",
+      "options": [
+        "Le terrain était un champ en 1850 et porte aujourd’hui de très grands arbres.",
+        "Le terrain est resté une forêt depuis 1850, même si ses arbres sont jeunes.",
+        "Le terrain est devenu une forêt il y a peu de temps et ses arbres sont grands.",
+        "Le terrain n’a jamais porté d’arbres avant les plantations récentes."
+      ],
+      "answerIndex": 1,
+      "evidence": [
+        "s8"
+      ],
+      "explanationZh": "古老森林指土地长期保持森林用途，与现存树木的树龄不同。"
+    }
+  ]
+}

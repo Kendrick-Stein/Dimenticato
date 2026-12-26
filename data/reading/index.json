@@ -2,6 +2,41 @@
   "schema": 1,
   "articles": [
     {
+      "id": "2026-12-26-en-empty-shops-new-uses",
+      "lang": "en",
+      "date": "2026-12-26",
+      "title": "New uses for empty shops and cinemas",
+      "titleZh": "空置商店和电影院的新用途",
+      "summaryZh": "英格兰计划让闲置商店和电影院重新发挥作用。通过这篇短文学习建筑、维修和社区参与的常用表达。",
+      "level": "A2",
+      "category": "society",
+      "topics": [
+        "社区",
+        "城市街道",
+        "闲置建筑"
+      ],
+      "sourceLang": "en",
+      "sourcePublishedAt": "2026-12-23",
+      "contentType": "native-adaptation"
+    },
+    {
+      "id": "2026-12-26-it-torino-cucinare-al-mercato",
+      "lang": "it",
+      "date": "2026-12-26",
+      "title": "Fare la spesa e mangiare al mercato",
+      "titleZh": "在市场买菜，也能吃到现做美食",
+      "summaryZh": "都灵计划为波尔塔帕拉佐（Porta Palazzo）室内市场安装排烟设备，让商家可以现场烹饪，并在保护建筑风貌的同时吸引新的顾客。",
+      "level": "A2",
+      "category": "culture",
+      "topics": [
+        "美食",
+        "城市市场"
+      ],
+      "sourceLang": "it",
+      "sourcePublishedAt": "2026-12-22",
+      "contentType": "native-adaptation"
+    },
+    {
       "id": "2026-12-25-it-torino-biblioteca-stelle",
       "lang": "it",
       "date": "2026-12-25",
@@ -19,6 +54,24 @@
       "contentType": "native-adaptation"
     },
     {
+      "id": "2026-12-26-de-ki-im-deutschkurs",
+      "lang": "de",
+      "date": "2026-12-26",
+      "title": "Mit KI im Kurs lernen",
+      "titleZh": "怎样在课堂上使用人工智能学习？",
+      "summaryZh": "奥地利一份新指南介绍成人基础教育中的人工智能工具，以及老师怎样帮助学员更好地使用它们。",
+      "level": "A2",
+      "category": "education",
+      "topics": [
+        "成人教育",
+        "人工智能",
+        "语言学习"
+      ],
+      "sourceLang": "de",
+      "sourcePublishedAt": "2026-12-21",
+      "contentType": "native-adaptation"
+    },
+    {
       "id": "2026-12-23-en-christmas-food-workers",
       "lang": "en",
       "date": "2026-12-23",
@@ -33,6 +86,24 @@
       ],
       "sourceLang": "en",
       "sourcePublishedAt": "2026-12-21",
+      "contentType": "native-adaptation"
+    },
+    {
+      "id": "2026-12-26-fr-carte-forets-anciennes",
+      "lang": "fr",
+      "date": "2026-12-26",
+      "title": "Une carte pour les forêts de France",
+      "titleZh": "一张帮助保护法国森林的地图",
+      "summaryZh": "一张新地图比较了法国欧洲本土过去和现在的森林区域，帮助理解古老森林为什么值得保护。",
+      "level": "A2",
+      "category": "environment",
+      "topics": [
+        "法国",
+        "森林",
+        "环境保护"
+      ],
+      "sourceLang": "fr",
+      "sourcePublishedAt": "2026-12-17",
       "contentType": "native-adaptation"
     },
     {

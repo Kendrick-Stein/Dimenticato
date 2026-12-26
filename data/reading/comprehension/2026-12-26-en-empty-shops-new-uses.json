@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "articleId": "2026-12-26-en-empty-shops-new-uses",
+  "lang": "en",
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "main-idea",
+      "prompt": "Which idea best describes the government plan?",
+      "options": [
+        "To build more cinemas in shopping streets.",
+        "To find new uses for buildings that are not being used.",
+        "To move local businesses out of town centres.",
+        "To help local people buy tickets for concerts."
+      ],
+      "answerIndex": 1,
+      "evidence": [
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "explanationZh": "基金用于让闲置建筑重新利用；电影院只是其中一个例子，而不是新建影院。"
+    },
+    {
+      "id": "q2",
+      "kind": "cause",
+      "prompt": "Why might an empty building stay closed?",
+      "options": [
+        "It needs costly work and the money is hard to find.",
+        "It is already used by a community group.",
+        "The council has completed work too early.",
+        "Local people have already bought all the homes."
+      ],
+      "answerIndex": 0,
+      "evidence": [
+        "s7",
+        "s8"
+      ],
+      "explanationZh": "原文明确说明维修成本及筹措资金的困难。"
+    },
+    {
+      "id": "q3",
+      "kind": "detail",
+      "prompt": "What will councils be asked to do in April 2027?",
+      "options": [
+        "End all work on the buildings.",
+        "Open a cinema in each town.",
+        "Pay the full £125 million to business owners.",
+        "Report how residents have taken part."
+      ],
+      "answerIndex": 3,
+      "evidence": [
+        "s10",
+        "s11"
+      ],
+      "explanationZh": "四月需汇报当地居民参与计划的方式，并非完成所有项目或付款给企业主。"
+    }
+  ]
+}

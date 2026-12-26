@@ -1,0 +1,284 @@
+{
+  "schema": 1,
+  "id": "2026-12-26-fr-carte-forets-anciennes",
+  "storyId": "inrae-ign-carte-des-forets-anciennes-2026-12-17",
+  "lang": "fr",
+  "date": "2026-12-26",
+  "title": "Une carte pour les forêts de France",
+  "titleZh": "一张帮助保护法国森林的地图",
+  "summaryZh": "一张新地图比较了法国欧洲本土过去和现在的森林区域，帮助理解古老森林为什么值得保护。",
+  "level": "A2",
+  "levelReason": "编辑估计；通过熟悉的树木、地图与历史日期，用常见现在时、复合过去时、比较与因果句介绍科学成果；少数环境词汇有中文注释。",
+  "category": "environment",
+  "topics": [
+    "法国",
+    "森林",
+    "环境保护"
+  ],
+  "contentType": "native-adaptation",
+  "source": {
+    "name": "INRAE (Service médias et opinion) et IGN (Service presse)",
+    "title": "Forêts anciennes : une carte pour mieux protéger l’écosystème forestier français",
+    "url": "https://www.inrae.fr/actualites/forets-anciennes-carte-mieux-proteger-lecosysteme-forestier-francais",
+    "publishedAt": "2026-12-17",
+    "lang": "fr"
+  },
+  "license": {
+    "name": "Licence Ouverte Etalab 2.0",
+    "url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0"
+  },
+  "attribution": "INRAE, Service médias et opinion, et IGN, Service presse, 17 décembre 2026, Licence Ouverte Etalab 2.0 (texte institutionnel). Adaptation en français, traduction chinoise et exercices originaux par Dimenticato, sans approbation des institutions.",
+  "adaptation": "依据 INRAE/IGN 公开法语新闻稿中的机构文字分级改写，保持原报道的地理范围与科学含义；未转载地图、图片、期刊文章或第三方文字。",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "Quand on se promène dans une forêt, il est difficile de connaître son histoire.",
+      "zh": "当我们在森林里散步时，很难了解它的历史。",
+      "glosses": [
+        {
+          "surface": "se promène",
+          "lemma": "se promener",
+          "zh": "散步"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "text": "Des scientifiques français ont créé une nouvelle carte pour mieux comprendre les forêts en France métropolitaine.",
+      "zh": "法国科学家制作了一张新地图，以便更好地了解法国欧洲本土的森林。",
+      "glosses": [
+        {
+          "surface": "carte",
+          "lemma": "carte",
+          "zh": "地图"
+        },
+        {
+          "surface": "métropolitaine",
+          "lemma": "métropolitain",
+          "zh": "欧洲本土的"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "text": "Pour leur travail, ils ont utilisé une ancienne carte réalisée entre 1818 et 1866.",
+      "zh": "为开展研究，他们使用了一张在1818年至1866年间制作的旧地图。",
+      "glosses": []
+    },
+    {
+      "id": "s4",
+      "text": "Ils ont comparé les informations du passé avec les cartes d’aujourd’hui.",
+      "zh": "他们将过去的信息与今天的地图进行了比较。",
+      "glosses": [
+        {
+          "surface": "comparé",
+          "lemma": "comparer",
+          "zh": "比较"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "text": "Vers 1850, la forêt couvrait environ 9,9 millions d’hectares en France métropolitaine.",
+      "zh": "1850年前后，法国欧洲本土的森林面积大约为990万公顷。",
+      "glosses": [
+        {
+          "surface": "hectares",
+          "lemma": "hectare",
+          "zh": "公顷"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "text": "Aujourd’hui, cette surface atteint environ 17,7 millions d’hectares.",
+      "zh": "如今，这一面积达到约1770万公顷。",
+      "glosses": [
+        {
+          "surface": "surface",
+          "lemma": "surface",
+          "zh": "面积"
+        },
+        {
+          "surface": "atteint",
+          "lemma": "atteindre",
+          "zh": "达到"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "text": "Mais près d’un cinquième des forêts de 1850 ont disparu.",
+      "zh": "但1850年已有的森林约有五分之一消失了。",
+      "glosses": [
+        {
+          "surface": "disparu",
+          "lemma": "disparaître",
+          "zh": "消失"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "text": "Une forêt ancienne peut avoir de jeunes arbres : ce qui compte, c’est que le terrain est resté une forêt depuis cette époque.",
+      "zh": "古老森林里也可以有年轻的树木：关键在于土地自那个时期以来一直是森林。",
+      "glosses": [
+        {
+          "surface": "terrain",
+          "lemma": "terrain",
+          "zh": "土地"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "text": "Certaines plantes, comme le muguet, avancent très lentement vers les forêts récentes.",
+      "zh": "一些植物，比如铃兰，向新形成的森林扩散得很慢。",
+      "glosses": [
+        {
+          "surface": "muguet",
+          "lemma": "muguet",
+          "zh": "铃兰"
+        },
+        {
+          "surface": "lentement",
+          "lemma": "lentement",
+          "zh": "缓慢地"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "Si une forêt ancienne disparaît, il peut donc être très difficile de retrouver les mêmes plantes ailleurs.",
+      "zh": "因此，若古老森林消失，可能很难在别处再次找到相同种类的植物。",
+      "glosses": [
+        {
+          "surface": "ailleurs",
+          "lemma": "ailleurs",
+          "zh": "在别处"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "text": "La nouvelle carte aide les personnes responsables de la protection de la nature à choisir les endroits à protéger en priorité.",
+      "zh": "新地图帮助自然保护工作者选择需要优先保护的区域。",
+      "glosses": [
+        {
+          "surface": "priorité",
+          "lemma": "priorité",
+          "zh": "优先；优先事项"
+        }
+      ]
+    }
+  ],
+  "learningSummary": {
+    "words": [
+      {
+        "text": "carte",
+        "lemma": "carte",
+        "zh": "地图",
+        "sentenceId": "s2"
+      },
+      {
+        "text": "comparé",
+        "lemma": "comparer",
+        "zh": "比较过",
+        "sentenceId": "s4"
+      },
+      {
+        "text": "hectares",
+        "lemma": "hectare",
+        "zh": "公顷",
+        "sentenceId": "s5"
+      },
+      {
+        "text": "surface",
+        "lemma": "surface",
+        "zh": "面积",
+        "sentenceId": "s6"
+      },
+      {
+        "text": "disparu",
+        "lemma": "disparaître",
+        "zh": "消失了",
+        "sentenceId": "s7"
+      },
+      {
+        "text": "terrain",
+        "lemma": "terrain",
+        "zh": "土地",
+        "sentenceId": "s8"
+      },
+      {
+        "text": "lentement",
+        "lemma": "lentement",
+        "zh": "缓慢地",
+        "sentenceId": "s9"
+      },
+      {
+        "text": "ailleurs",
+        "lemma": "ailleurs",
+        "zh": "在别处",
+        "sentenceId": "s10"
+      },
+      {
+        "text": "priorité",
+        "lemma": "priorité",
+        "zh": "优先",
+        "sentenceId": "s11"
+      }
+    ],
+    "phrases": [
+      {
+        "text": "pour mieux comprendre",
+        "zh": "为了更好地理解",
+        "sentenceId": "s2"
+      },
+      {
+        "text": "avec les cartes d’aujourd’hui",
+        "zh": "与今天的地图",
+        "sentenceId": "s4"
+      },
+      {
+        "text": "ce qui compte",
+        "zh": "重要的是",
+        "sentenceId": "s8"
+      },
+      {
+        "text": "en priorité",
+        "zh": "优先",
+        "sentenceId": "s11"
+      }
+    ],
+    "sentences": [
+      {
+        "sentenceId": "s4",
+        "note": "ont comparé 是 comparer 的复合过去时；comparer A avec B 表示把 A 和 B 进行比较。"
+      },
+      {
+        "sentenceId": "s10",
+        "note": "si + 现在时用于表达可能的条件；il peut être difficile de + 动词原形表示做某事可能困难。"
+      }
+    ]
+  },
+  "speaking": {
+    "questions": [
+      {
+        "text": "Y a-t-il une forêt près de chez toi ? Vas-tu souvent t’y promener ?",
+        "zh": "你家附近有森林吗？你经常去那里散步吗？"
+      },
+      {
+        "text": "Pourquoi faut-il protéger une forêt ancienne ?",
+        "zh": "为什么需要保护古老森林？"
+      }
+    ],
+    "expressions": [
+      {
+        "text": "Quand je me promène en forêt, j’observe les plantes.",
+        "zh": "在森林里散步时，我观察植物。",
+        "note": "quand 引导时间从句。"
+      }
+    ]
+  }
+}
